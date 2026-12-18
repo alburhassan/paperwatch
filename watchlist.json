@@ -1,9 +1,20 @@
 {
   "site_title": "Paperwatch",
-  "lookback_days": 365,
-  "retention_days": 730,
+  "lookback_days": 3650,
+  "retention_days": 7300,
   "max_pages_per_query": 4,
   "authors": [
+    {
+      "id": "sangjin-kim",
+      "name": "Sangjin Kim",
+      "group": "Transcription & RNA dynamics",
+      "surname": "Kim",
+      "initials": "S",
+      "europe_pmc_query": "AUTH:\"Kim S\"",
+      "openalex_id": "",
+      "orcid": "0000-0002-8444-7891",
+      "collections": ["RNA Research"]
+    }
     {
       "id": "landick",
       "name": "Robert Landick",
