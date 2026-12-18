@@ -109,7 +109,10 @@ class TestUpdate(unittest.TestCase):
     def test_config(self):
         config=json.loads((u.ROOT/"watchlist.json").read_text())
         u.validate(config)
-        self.assertIn("Landick R",u.make_epmc_query(config["authors"][0]))
+        sself.assertEqual(
+            u.make_epmc_query({"europe_pmc_query": 'AUTH:"Landick R"'}),
+            'AUTH:"Landick R"'
+        )
         self.assertEqual(u.make_epmc_query({"orcid":"https://orcid.org/0000-0000-0000-0000"}),'AUTHORID:"0000-0000-0000-0000"')
         config["topics"][0]["id"]=config["authors"][0]["id"]
         with self.assertRaises(ValueError): u.validate(config)
