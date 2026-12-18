@@ -1,1 +1,4492 @@
-{"version":1,"updated_at":null,"last_success_at":null,"queries_successful":0,"queries_attempted":0,"warnings":[],"papers":[]}
+{
+  "version": 1,
+  "updated_at": "2026-12-18T17:48:09.614008+00:00",
+  "last_success_at": "2026-12-18T17:48:09.614008+00:00",
+  "queries_successful": 11,
+  "queries_attempted": 11,
+  "warnings": [],
+  "papers": [
+    {
+      "id": "doi:10.21203/rs.3.rs-11948349/v1",
+      "aliases": [
+        "epmc:PPR:PPR1396663",
+        "doi:10.21203/rs.3.rs-11948349/v1"
+      ],
+      "title": "A xylose-sensing regulatory circuit enables dual metabolic control of cellulosic isobutanol production in Zymomonas mobilis",
+      "date": "2026-12-17",
+      "doi": "10.21203/rs.3.rs-11948349/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11948349/v1",
+      "venue": "Research Square",
+      "type": "preprint",
+      "authors": [
+        "Liu Y",
+        "Kang H",
+        "Landick R"
+      ],
+      "abstract": "Abstract Background Microbially produced lignocellulosic fuels and chemicals hold promise as renewable replacements for fossil fuels and petroleum-derived chemicals. However, industrial-scale programming of microbial metabolism will require new types of control circuits that function with little to no added cost. Zymomonas mobilis , which exhibits among the fastest known glycolytic rates per cell biomass and…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/mbio.02239-26",
+      "aliases": [
+        "epmc:MED:43196681",
+        "doi:10.1128/mbio.02239-26"
+      ],
+      "title": "Role for the prophage-encoded transcriptional regulator YbcM in <i>Escherichia coli</i> cell division.",
+      "date": "2026-12-16",
+      "doi": "10.1128/mbio.02239-26",
+      "url": "https://doi.org/10.1128/mbio.02239-26",
+      "venue": "mBio",
+      "type": "publication",
+      "authors": [
+        "Tronche N",
+        "El Karkouri K",
+        "Derdouri N",
+        "Ginet N",
+        "Fischer N",
+        "Denis Y",
+        "Ansaldi M",
+        "Margolin W",
+        "Maisonneuve E",
+        "Battesti A"
+      ],
+      "abstract": "Transcription initiation is a highly regulated process that can trigger a global reprogramming of gene expression, with major consequences for bacterial physiology. Although many regulators acting on this step have been extensively studied in Escherichia coli, a small number have yet to be characterized. Here, we defined the regulon of YbcM, a transcriptional regulator of the AraC/XylS family encoded on the DLP12…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.12.09.771125",
+      "aliases": [
+        "epmc:PPR:PPR1391412",
+        "doi:10.64898/2026.12.09.771125"
+      ],
+      "title": "RNA polymerase occlusion factors restrict nucleic-acid engagement",
+      "date": "2026-12-12",
+      "doi": "10.64898/2026.12.09.771125",
+      "url": "https://doi.org/10.64898/2026.12.09.771125",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Bryant OJ",
+        "Ciancone AM",
+        "Yakhnin AV",
+        "Longmore KA",
+        "Bubunenko M",
+        "Lubkowska L",
+        "Atallah-Yunes K",
+        "Griffiths T",
+        "Lee K",
+        "Deme JC",
+        "Kashlev M",
+        "Lea SM",
+        "O’Reilly FJ"
+      ],
+      "abstract": "Discovery of regulatory mechanisms is biased toward factors that can be purified or whose loss produces a strong phenotype, obscuring other modes of regulation even in the best-studied molecular machines. Bacterial RNA polymerase (RNAP) binds and releases DNA and RNA, yet how access to its nucleic-acid-binding surfaces is regulated between productive states is unclear. Combining in situ crosslinking mass…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "kashlev",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1126/sciadv.aek4849",
+      "aliases": [
+        "epmc:MED:43171493",
+        "doi:10.1126/sciadv.aek4849"
+      ],
+      "title": "Structural principles of transcriptional collisions.",
+      "date": "2026-12-11",
+      "doi": "10.1126/sciadv.aek4849",
+      "url": "https://doi.org/10.1126/sciadv.aek4849",
+      "venue": "Science advances",
+      "type": "publication",
+      "authors": [
+        "Watters JW",
+        "Mueller AU",
+        "Ju X",
+        "Chuquimarca SJ",
+        "Ye HJ",
+        "Darst SA",
+        "Alushin GM",
+        "Liu S"
+      ],
+      "abstract": "RNA polymerase (RNAP) must navigate crowded genomic tracks to robustly produce transcripts. DNA-bound proteins act as transcription-impeding roadblocks, which can be overcome by RNAPs through unclear mechanisms. Here, we use cryo-electron microscopy to visualize actively transcribing Escherichia coli RNAP upon collision with an inactivated restriction enzyme (EcoRI*) or with another converging RNAP. Both collisions…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.mib.2026.102854",
+      "aliases": [
+        "epmc:MED:43171873",
+        "doi:10.1016/j.mib.2026.102854"
+      ],
+      "title": "Spatial organization of bacterial RNA metabolism by stress-responsive condensates.",
+      "date": "2026-12-11",
+      "doi": "10.1016/j.mib.2026.102854",
+      "url": "https://doi.org/10.1016/j.mib.2026.102854",
+      "venue": "Current opinion in microbiology",
+      "type": "publication",
+      "authors": [
+        "Sun L",
+        "He W",
+        "Pu Y"
+      ],
+      "abstract": "Bacterial RNA transcription, translation, and RNA decay occur on overlapping timescales, but RNA fate also depends on where these processes take place. Under stress, RNA-associated condensates can change which molecules encounter one another and whether RNA-processing enzymes remain active. Bacterial ribonucleoprotein bodies (BR-bodies) illustrate this principle: they concentrate RNA decay machinery during growth,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.ijbiomac.2026.155575",
+      "aliases": [
+        "epmc:MED:43172458",
+        "doi:10.1016/j.ijbiomac.2026.155575"
+      ],
+      "title": "S-adenosylmethionine synthetase interacts with and inhibits DNA gyrase in Escherichia coli.",
+      "date": "2026-12-11",
+      "doi": "10.1016/j.ijbiomac.2026.155575",
+      "url": "https://doi.org/10.1016/j.ijbiomac.2026.155575",
+      "venue": "International journal of biological macromolecules",
+      "type": "publication",
+      "authors": [
+        "Biswas P",
+        "Faheem I",
+        "Nagaraja V",
+        "Sengupta S"
+      ],
+      "abstract": "DNA gyrase is an essential bacterial enzyme that introduces negative supercoils into DNA, thereby maintaining chromosome topology and enabling fundamental processes including DNA replication, transcription, and chromosome segregation. Given its pivotal role in chromosome dynamics, DNA gyrase activity is precisely regulated to maintain genomic integrity as well as to respond to the dynamic metabolic demands. In this…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.12.10.772886",
+      "aliases": [
+        "doi:10.64898/2026.12.10.772886",
+        "epmc:PPR:PPR1390942"
+      ],
+      "title": "RNA Polymerase II and Bacterial RNA Polymerase Respond Differently to RNA Duplex Formation Within the RNA Exit Channel",
+      "date": "2026-12-11",
+      "doi": "10.64898/2026.12.10.772886",
+      "url": "https://doi.org/10.64898/2026.12.10.772886",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Zhu J",
+        "Palo MZ",
+        "White CI",
+        "Hoskins AA",
+        "Landick R"
+      ],
+      "abstract": "Summary Nascent RNA can fold into duplex structures within the RNA exit channel of bacterial RNA polymerase (RNAP) and such structures alter transcription dynamics by modulating pausing and termination. Whether the exit channel itself affects duplex folding, and whether duplexes act on RNAPII and other RNAPs in the same way, remains unclear. Here, we report that RNA duplexes also can form within the eukaryotic…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-12004625/v1",
+      "aliases": [
+        "doi:10.21203/rs.3.rs-12004625/v1",
+        "epmc:PPR:PPR1387780"
+      ],
+      "title": "Rifampicin alternate targets and toxicities:3-D Drug-Enzyme binding study using SWISS-DOCK",
+      "date": "2026-12-08",
+      "doi": "10.21203/rs.3.rs-12004625/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12004625/v1",
+      "venue": "Research Square",
+      "type": "preprint",
+      "authors": [
+        "CHAKRABORTY AK"
+      ],
+      "abstract": "Abstract The main pharmacokinetics of rifampicin is to bind with beta subunit of bacterial RNA polymerase-complex during initiation of transcription. Rifampicin is a versatile drug used in India against TB. An overwhelming rifampicin toxicities and pharmacokinetics were reported suggesting alternate target(s). Rifampicin also prevents cancer cells and reduces tumor growth. We curiously performed Swiss-Dock…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.12.03.770916",
+      "aliases": [
+        "epmc:PPR:PPR1386051",
+        "doi:10.64898/2026.12.03.770916"
+      ],
+      "title": "The small noncoding RNA, GadY, of the glutamate-dependent acid response is a component of the SOS response to DNA damage in Escherichia coli",
+      "date": "2026-12-04",
+      "doi": "10.64898/2026.12.03.770916",
+      "url": "https://doi.org/10.64898/2026.12.03.770916",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Sass TH",
+        "Wimer E",
+        "Dominguez ED",
+        "Murtha LA",
+        "Sutera VA",
+        "Lovett ST"
+      ],
+      "abstract": "The DNA damage response of bacteria allows them to persist in unfavorable environments, including in human hosts. The SOS response of Escherichia coli, controlled by LexA and RecA proteins, is a well-studied stress response involving over 40 genes that promotes survival, acquisition of antibiotic resistance and spread of virulence factors. We identify here through RNA Seq experiments a new member of this response,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1042/bcj20260473",
+      "aliases": [
+        "epmc:MED:43136945",
+        "doi:10.1042/bcj20260473"
+      ],
+      "title": "The omega subunit of RNA polymerase modulates sensitivity to Rho-dependent transcription termination in Escherichia coli.",
+      "date": "2026-12-04",
+      "doi": "10.1042/bcj20260473",
+      "url": "https://doi.org/10.1042/bcj20260473",
+      "venue": "The Biochemical journal",
+      "type": "publication",
+      "authors": [
+        "Khatri A",
+        "Sen R"
+      ],
+      "abstract": "The bacterial RNA-dependent ATPase Rho mediates transcription termination. While the RNA polymerase (RNAP) omega (ω)-subunit participates in the assembly of the RNAP core complex, its precise role(s) during transcription remains elusive. Structural data of the pre-termination elongation complex bound to Rho revealed a close spatial proximity between Rho and the ω-subunit. To investigate the involvement of the…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.20944/preprints202612.0412.v1",
+      "aliases": [
+        "epmc:PPR:PPR1384312",
+        "doi:10.20944/preprints202612.0412.v1"
+      ],
+      "title": "Phase Separation Under Constraint: How Biomolecular Condensates Organize and Actuate Bacterial Cells",
+      "date": "2026-12-03",
+      "doi": "10.20944/preprints202612.0412.v1",
+      "url": "https://doi.org/10.20944/preprints202612.0412.v1",
+      "venue": "Preprints.org",
+      "type": "preprint",
+      "authors": [
+        "Yang P",
+        "Lu L"
+      ],
+      "abstract": "Bacteria were long caricatured as unstructured \"bags of enzymes\", yet they organize their chemistry with exquisite spatial and temporal precision and do so largely without membranes. Over the past decade, biomolecular condensates — compartments assembled by phase separation of proteins and nucleic acids rather than enclosed by a lipid bilayer — have emerged as a central organizing principle of the bacterial…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.12.02.770818",
+      "aliases": [
+        "epmc:PPR:PPR1385187",
+        "doi:10.64898/2026.12.02.770818"
+      ],
+      "title": "Genomic and Proteomic Landscape of dksA Mutants Reveals a Vital Link Between Trans-Translation and Transcription Processivity",
+      "date": "2026-12-03",
+      "doi": "10.64898/2026.12.02.770818",
+      "url": "https://doi.org/10.64898/2026.12.02.770818",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Onder LM",
+        "Kalita A",
+        "Wang B",
+        "Schroeder JW",
+        "Fung DK",
+        "Du S",
+        "Li L",
+        "Zhang Y",
+        "Wang JD"
+      ],
+      "abstract": "The fitness of an organism depends on the coordinated activities of transcription, replication, and translation. The transcription factor DksA regulates gene expression during starvation; however, its role during growth under nutrient-rich conditions remains poorly understood. We performed a Tn-seq screen in Escherichia coli to identify genetic interactions with dksA and found connections to genes involved in genome…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s44319-026-01009-7",
+      "aliases": [
+        "epmc:MED:43120018",
+        "doi:10.1038/s44319-026-01009-7"
+      ],
+      "title": "Transcriptional pausing-associated guanine oxidation is a major source of MutY substrates in E. coli.",
+      "date": "2026-12-01",
+      "doi": "10.1038/s44319-026-01009-7",
+      "url": "https://doi.org/10.1038/s44319-026-01009-7",
+      "venue": "EMBO reports",
+      "type": "publication",
+      "authors": [
+        "Proenca AM",
+        "Lotton C",
+        "Cooke MB",
+        "Matic I"
+      ],
+      "abstract": "7,8-Dihydro-8-oxoguanine (8-oxoG) is the most biologically significant oxidative DNA lesion. Because guanine is more readily oxidized in single- than in double-stranded DNA, transcription-generated single-stranded regions may contribute to increased 8-oxoG damage and mutagenesis. Here, we investigate which transcriptional step-pausing, backtracking, or termination-generates substrates for 8-oxoG repair enzymes at…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.71150/jm.2609013",
+      "aliases": [
+        "epmc:MED:43168273",
+        "doi:10.71150/jm.2609013"
+      ],
+      "title": "Activation of the MazF toxin induces a translation-associated transcriptional response in Pseudomonas putida.",
+      "date": "2026-11-30",
+      "doi": "10.71150/jm.2609013",
+      "url": "https://doi.org/10.71150/jm.2609013",
+      "venue": "Journal of microbiology (Seoul, Korea)",
+      "type": "publication",
+      "authors": [
+        "Lee S",
+        "Ryu S",
+        "Kim J"
+      ],
+      "abstract": "Pseudomonas putida is a promising microbial chassis, yet strategies to control the balance between host functions and heterologous gene expression remain limited. Selective mRNA degradation by MazF offers a potential strategy to reduce translational demand from competing transcripts while preserving engineered genes resistant to MazF cleavage. Here, we investigated how P. putida responds to MazF-mediated RNA…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1080/15476286.2026.2767358",
+      "aliases": [
+        "doi:10.1080/15476286.2026.2767358",
+        "epmc:MED:43070338"
+      ],
+      "title": "Autoregulation of RNase E synthesis: predominant impact of a branched RNA stem-loop to which the nuclease binds.",
+      "date": "2026-11-29",
+      "doi": "10.1080/15476286.2026.2767358",
+      "url": "https://doi.org/10.1080/15476286.2026.2767358",
+      "venue": "RNA biology",
+      "type": "publication",
+      "authors": [
+        "Elkattawy SE",
+        "Banerjee T",
+        "Belasco JG"
+      ],
+      "abstract": "Previous studies have identified a stem-loop (hp2) within the 5' untranslated region of RNase E (rne) mRNA that binds to this essential endonuclease and helps it to autoregulate its synthesis in Escherichia coli. Here we show that another component of the rne 5' untranslated region, the branched stem-loop hp3, makes an even greater contribution to autoregulation and that the effects of hp2 and hp3 are additive,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "belasco",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        },
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.64898/2026.10.07.757400",
+          "type": "preprint",
+          "url": "https://doi.org/10.64898/2026.10.07.757400"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1073/pnas.2533345123",
+      "aliases": [
+        "epmc:MED:43077491",
+        "doi:10.1073/pnas.2533345123"
+      ],
+      "title": "ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements.",
+      "date": "2026-11-24",
+      "doi": "10.1073/pnas.2533345123",
+      "url": "https://doi.org/10.1073/pnas.2533345123",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "type": "publication",
+      "authors": [
+        "Xie W",
+        "Gowder M",
+        "Bazzano D",
+        "Shami AN",
+        "Pandey A",
+        "Frasca M",
+        "Paniker L",
+        "Previato de Almeida L",
+        "Kumar Bharati B",
+        "Liang J",
+        "Jadhav PV",
+        "Finn E",
+        "Tóth A",
+        "DeSantis M",
+        "Nandakumar J",
+        "Nudler E",
+        "Mosalaganti S",
+        "Pezza RJ",
+        "Cole F",
+        "Hammoud SS"
+      ],
+      "abstract": "Proper meiotic homolog pairing requires the coordination of two processes: DNA recombination and chromosome-scale mechanical movements. Here, we identify a dual role in both meiotic processes for the chromatin reader ZCWPW1 in mouse spermatocytes. The current dogma proposes that ZCWPW1 acts downstream of PRDM9, reading the PRDM9-deposited H3K4 and K36me3 modifications at recombination hotspots and promoting DSB…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "nudler",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.64898/2026.01.30.702899",
+          "type": "preprint",
+          "url": "https://doi.org/10.64898/2026.01.30.702899"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.11.19.767904",
+      "aliases": [
+        "epmc:PPR:PPR1373627",
+        "doi:10.64898/2026.11.19.767904"
+      ],
+      "title": "ppGpp regulates NAD-RNA decapping by Escherichia coli NudC and RppH",
+      "date": "2026-11-20",
+      "doi": "10.64898/2026.11.19.767904",
+      "url": "https://doi.org/10.64898/2026.11.19.767904",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Singh Y",
+        "Li L",
+        "George R",
+        "Zhang Y",
+        "Bird JG"
+      ],
+      "abstract": "The regulatory landscape of RNA includes diverse non-canonical 5’ cap structures, including Nicotinamide Adenine Dinucleotide (NAD + ). In E. coli , the NAD cap and its cognate decapping enzyme NudC have provided important insight into NAD + -capped RNA stability; however, broader regulatory control of NAD-capped RNA degradation has remained unclear. Here, we demonstrate that the E. coli Nudix hydrolase RppH, known…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/jb.00421-26",
+      "aliases": [
+        "epmc:MED:43055688",
+        "doi:10.1128/jb.00421-26"
+      ],
+      "title": "Deletion of the ribosomal protein gene <i>rpmJ</i> activates <i>zntA</i> transcription through a translation-dependent mechanism in <i>Escherichia coli</i>.",
+      "date": "2026-11-19",
+      "doi": "10.1128/jb.00421-26",
+      "url": "https://doi.org/10.1128/jb.00421-26",
+      "venue": "Journal of bacteriology",
+      "type": "publication",
+      "authors": [
+        "Shirakawa R",
+        "Ishikawa K",
+        "Furuta K",
+        "Kaito C"
+      ],
+      "abstract": "Bacteria tightly regulate intracellular zinc homeostasis by coordinating zinc uptake and efflux systems. Previous work demonstrated that deletion of the ribosomal protein gene rpmJ confers zinc resistance in Escherichia coli in a manner dependent on the zinc efflux transporter zntA. In this study, we investigated whether rpmJ deletion enhances zntA expression and explored the underlying regulatory mechanism. Under…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.jbc.2026.113774",
+      "aliases": [
+        "doi:10.1016/j.jbc.2026.113774",
+        "epmc:MED:43051590"
+      ],
+      "title": "Rho-dependent transcription termination partitions the vemP-secD2/F2 operon into secretion surveillance and protein export motor programs.",
+      "date": "2026-11-18",
+      "doi": "10.1016/j.jbc.2026.113774",
+      "url": "https://doi.org/10.1016/j.jbc.2026.113774",
+      "venue": "The Journal of biological chemistry",
+      "type": "publication",
+      "authors": [
+        "Ishii E",
+        "Akiyama Y",
+        "Matsuda S",
+        "Iida T",
+        "Mori H"
+      ],
+      "abstract": "Protein export across the bacterial cytoplasmic membrane must be continuously monitored to maintain efficient secretion capacity without overproducing the export machinery. In Vibrio, the secretory protein VemP monitors this activity and upregulates the SecD2/F2 motor through translation arrest when protein export is impaired. This model assumes a single vemP-secD2/F2 mRNA that is synthesized and stably maintained,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.11.17.767251",
+      "aliases": [
+        "epmc:PPR:PPR1371276",
+        "doi:10.64898/2026.11.17.767251"
+      ],
+      "title": "The dynamic expressome of Pseudomonas putida : condition-dependent remodelling of the RNA polymerase interactome",
+      "date": "2026-11-17",
+      "doi": "10.64898/2026.11.17.767251",
+      "url": "https://doi.org/10.64898/2026.11.17.767251",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Pitarch B",
+        "Pazos F",
+        "de Lorenzo V",
+        "Tas H"
+      ],
+      "abstract": "As in many bacteria, the α 2 ββ′ω core RNA polymerase (RNAP) of Pseudomonas putida interacts in vivo with sigma factors, transcriptional regulators and auxiliary proteins whose relative abundance varies with the physiological state. Here, we used an in vivo immunocapture approach to examine condition-dependent changes in the RNAP interactome of P. putida KT2440. His-, Myc- and E-tags were separately introduced at…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.11.13.765983",
+      "aliases": [
+        "epmc:PPR:PPR1368633",
+        "doi:10.64898/2026.11.13.765983"
+      ],
+      "title": "Expanded ME-model analysis capabilities enable genetic recoding, proteostasis, RNA decay, and cofactor essentiality in bacterial models",
+      "date": "2026-11-16",
+      "doi": "10.64898/2026.11.13.765983",
+      "url": "https://doi.org/10.64898/2026.11.13.765983",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Santibáñez-Palominos R",
+        "Tibocha-Bonilla JD",
+        "Tec-Campos D",
+        "Neal MJ",
+        "Zengler K"
+      ],
+      "abstract": "Genome-scale metabolic models (M-models) are widely used to understand and manipulate microbial metabolism in silico , and are characterized by an extensive availability of automated reconstruction, analysis tools, and simulation software. The scope and accuracy of M-models was greatly improved by the development of metabolic and gene expression models (ME-models) aimed to infer the optimal allocation of individual…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1261/rna.081219.126",
+      "aliases": [
+        "epmc:MED:43009282",
+        "doi:10.1261/rna.081219.126"
+      ],
+      "title": "The leader-trailer helix of pre-16S rRNA increases the speed and efficiency of 30S subunit biogenesis in Escherichia coli.",
+      "date": "2026-11-10",
+      "doi": "10.1261/rna.081219.126",
+      "url": "https://doi.org/10.1261/rna.081219.126",
+      "venue": "RNA (New York, N.Y.)",
+      "type": "publication",
+      "authors": [
+        "Warner BR",
+        "Fredrick K"
+      ],
+      "abstract": "Leader-trailer helices of precursor rRNAs are ubiquitous in bacteria and archaea and are crucial for ribosome biogenesis in Escherichia coli. Here, using an orthogonal ribosome system, we investigate whether an engineered protein-aptamer bridge can functionally substitute for the leader-trailer helix (hLT) of pre-16S rRNA in E. coli. We find that components of such a bridge, and even the 3' aptamer array component…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00575",
+      "aliases": [
+        "epmc:MED:43123966",
+        "doi:10.1021/acssynbio.6c00575"
+      ],
+      "title": "Transcription Terminators with Context-Dependent Promoter and Terminator Activities.",
+      "date": "2026-11-03",
+      "doi": "10.1021/acssynbio.6c00575",
+      "url": "https://doi.org/10.1021/acssynbio.6c00575",
+      "venue": "ACS synthetic biology",
+      "type": "publication",
+      "authors": [
+        "Bao L",
+        "Forster AC"
+      ],
+      "abstract": "A dogma of RNA synthesis is that promoter activity and termination are unrelated processes governed by completely different DNA sequences. Serendipitously, we find that two class II (non-hairpin) terminators for bacteriophage T7 RNA polymerase (RNAP), the natural T7 concatemer junction (CJ) and the artificial vesicular stomatitis virus (VSV) terminator, are context-dependent strong promoters for Escherichia coli…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.3390/molecules31213949",
+      "aliases": [
+        "epmc:MED:43029264",
+        "doi:10.3390/molecules31213949"
+      ],
+      "title": "Quinolone Antimicrobials: A Medicinal Chemistry Perspective on Structural Evolution, Pharmacology, and Computational Profiling.",
+      "date": "2026-11-02",
+      "doi": "10.3390/molecules31213949",
+      "url": "https://doi.org/10.3390/molecules31213949",
+      "venue": "Molecules (Basel, Switzerland)",
+      "type": "publication",
+      "authors": [
+        "Machado das Neves G",
+        "de Araújo Lock G",
+        "Gonçalves IL",
+        "Tavares Dalla Costa TC",
+        "Eifler-Lima VL"
+      ],
+      "abstract": "Quinolones are among the most successful antibacterial drugs developed in the last century. These drugs act selectively by inhibiting bacterial type II topoisomerases (DNA gyrase and topoisomerase IV), thereby impairing DNA replication and transcription. In the more than sixty years since the first quinolone entered the market, several others have been developed and classified into four generations according to…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/jb/mvag077",
+      "aliases": [
+        "epmc:MED:42963912",
+        "doi:10.1093/jb/mvag077"
+      ],
+      "title": "RNA recognition and cleavage in archaeal ribosome biogenesis: insights from FAU-1.",
+      "date": "2026-10-31",
+      "doi": "10.1093/jb/mvag077",
+      "url": "https://doi.org/10.1093/jb/mvag077",
+      "venue": "Journal of biochemistry",
+      "type": "publication",
+      "authors": [
+        "Ito T"
+      ],
+      "abstract": "Ribosomal RNA maturation requires nucleases that recognize appropriate precursors and cleave them at defined stages of ribosome assembly. How these activities are organized in archaea remains elusive. Kawai and colleagues determined the crystal structure of the archaeal ribonuclease FAU-1, revealing a homotrimer with peripheral RNA-binding domains and a central assembly formed by its C-terminal domains. The…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/mbio.02180-26",
+      "aliases": [
+        "epmc:MED:42925041",
+        "doi:10.1128/mbio.02180-26"
+      ],
+      "title": "The core interaction network of transcription elongation factors is broadly maintained across diverse bacteria.",
+      "date": "2026-10-23",
+      "doi": "10.1128/mbio.02180-26",
+      "url": "https://doi.org/10.1128/mbio.02180-26",
+      "venue": "mBio",
+      "type": "publication",
+      "authors": [
+        "Tran TNP",
+        "Peterson RE",
+        "Jiang X",
+        "Sevugan SA",
+        "Ranaweera S",
+        "Babitzke P",
+        "Fushman D",
+        "Winkler WC"
+      ],
+      "abstract": "Bacterial transcription elongation has been investigated most thoroughly for the model bacterium Escherichia coli. The E. coli elongation factor NusG associates through its N-terminal domain with the transcription elongation complex (TEC), while its C-terminal domain forms mutually exclusive interactions with either ribosomal protein S10 or Rho termination factor. The E. coli NusG:S10 complex bridges the TEC with a…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.biosystems.2026.105985",
+      "aliases": [
+        "epmc:MED:42906789",
+        "doi:10.1016/j.biosystems.2026.105985"
+      ],
+      "title": "Emergence of bimodal First Passage Time distributions from Transcription Translation Coupling.",
+      "date": "2026-10-21",
+      "doi": "10.1016/j.biosystems.2026.105985",
+      "url": "https://doi.org/10.1016/j.biosystems.2026.105985",
+      "venue": "Bio Systems",
+      "type": "publication",
+      "authors": [
+        "Saha A",
+        "Ghosh A"
+      ],
+      "abstract": "Transcription and translation are fundamentally stochastic processes that drive significant variability in mRNA and protein levels within living cells. In certain cellular environments, these processes occur simultaneously, motivating the Transcription-Translation Coupled (TTC) model. We present a simple model of stochastic gene regulation incorporating TTC that yields bimodality in protein synthesis dynamics. By…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1073/pnas.2621525123",
+      "aliases": [
+        "epmc:MED:42886713",
+        "doi:10.1073/pnas.2621525123"
+      ],
+      "title": "Dynamic partitioning shapes the in vivo organization of the <i>Escherichia coli</i> RNA degradosome.",
+      "date": "2026-10-16",
+      "doi": "10.1073/pnas.2621525123",
+      "url": "https://doi.org/10.1073/pnas.2621525123",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "type": "publication",
+      "authors": [
+        "Troyer L",
+        "Wang YH",
+        "Wu K",
+        "Kim S",
+        "Kim S"
+      ],
+      "abstract": "The bacterial RNA degradosome is a central mediator of RNA turnover, yet how its components are organized and regulated in living cells remains unclear. Using live-cell single-molecule imaging, we quantified the spatial distribution and dynamics of the four major Escherichia coli degradosome components: RNase E, RhlB, PNPase, and enolase. These proteins occupied distinct membrane-associated and cytoplasmic pools…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1007/s44307-026-00134-7",
+      "aliases": [
+        "doi:10.1007/s44307-026-00134-7",
+        "epmc:MED:42886443"
+      ],
+      "title": "Cross-domain signal grammars of transcription termination.",
+      "date": "2026-10-16",
+      "doi": "10.1007/s44307-026-00134-7",
+      "url": "https://doi.org/10.1007/s44307-026-00134-7",
+      "venue": "Advanced biotechnology",
+      "type": "publication",
+      "authors": [
+        "Hou S",
+        "Ma H",
+        "Lang X",
+        "Yao Y"
+      ],
+      "abstract": "Transcription termination establishes gene boundaries, recycles RNA polymerase, and prevents interference between neighboring transcription units. Termination depends on cis-acting elements, trans-acting factors, and the susceptibility of the elongation complex to pausing, cleavage, destabilization, or release. Predicted motifs, stable RNA ends, processing sites, readthrough regions, and polymerase-release regions…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.jmb.2026.170068",
+      "aliases": [
+        "epmc:MED:42869219",
+        "doi:10.1016/j.jmb.2026.170068"
+      ],
+      "title": "Determinants of Etoposide Hypersensitivity Span All of the Top2 Alpha Catalytic Domains.",
+      "date": "2026-10-13",
+      "doi": "10.1016/j.jmb.2026.170068",
+      "url": "https://doi.org/10.1016/j.jmb.2026.170068",
+      "venue": "Journal of molecular biology",
+      "type": "publication",
+      "authors": [
+        "Nitiss KC",
+        "Gilbertson M",
+        "McCoy MN",
+        "Deshpande A",
+        "Cong ATQ",
+        "Miles H",
+        "Shah V",
+        "Cuaresma K",
+        "Schellenberg MJ",
+        "Nitiss JL"
+      ],
+      "abstract": "Type II topoisomerases are found in all kingdoms of life and perform key biological functions during replication, transcription, and other DNA metabolic events. These enzymes are also the targets of important classes of anti-bacterial and anti-cancer drugs. Clinically active drugs targeting topoisomerase II primarily act as poisons rather than as enzyme inhibitors. During the normal enzymatic reaction, topoisomerase…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/mbio.01705-26",
+      "aliases": [
+        "epmc:MED:42852890",
+        "doi:10.1128/mbio.01705-26"
+      ],
+      "title": "BR-bodies link RNA homeostasis to stress tolerance and intracellular fitness in <i>Brucella</i>.",
+      "date": "2026-10-09",
+      "doi": "10.1128/mbio.01705-26",
+      "url": "https://doi.org/10.1128/mbio.01705-26",
+      "venue": "mBio",
+      "type": "publication",
+      "authors": [
+        "Mallikaarachchi KS",
+        "Northcote R",
+        "Kim T",
+        "Alakavuklar MA",
+        "Lawal VA",
+        "Nandana V",
+        "Fiebig A",
+        "Schrader JM",
+        "Crosson S"
+      ],
+      "abstract": "Bacterial gene expression depends on the coordinated regulation of RNA synthesis, processing, and decay. The conserved RNA degradosome scaffold, ribonuclease E (RNase E), assembles into phase-separated bacterial ribonucleoprotein bodies (BR-bodies) through its C-terminal intrinsically disordered region (IDR). This IDR also scaffolds recruitment of degradosome client proteins that carry out post-transcriptional gene…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.10.07.757400",
+      "aliases": [
+        "doi:10.64898/2026.10.07.757400",
+        "epmc:PPR:PPR1337996"
+      ],
+      "title": "Autoregulation of RNase E synthesis: Predominant impact of a branched RNA stem-loop to which the nuclease binds",
+      "date": "2026-10-09",
+      "doi": "10.64898/2026.10.07.757400",
+      "url": "https://doi.org/10.64898/2026.10.07.757400",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Elkattawy SE",
+        "Banerjee T",
+        "Belasco JG"
+      ],
+      "abstract": "ABSTRACT Due to its crucial role in proteobacterial RNA processing and degradation, the synthesis of the endonuclease RNase E is tightly controlled by a post-transcriptional autoregulatory mechanism governed by the 5′ untranslated region of rne mRNA, the transcript that encodes it. Previous studies have identified one structural component of the rne 5′ untranslated region (hp2) that helps to mediate this process in…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "belasco",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        },
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.1080/15476286.2026.2767358",
+          "type": "publication",
+          "url": "https://doi.org/10.1080/15476286.2026.2767358"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00389",
+      "aliases": [
+        "epmc:MED:42916581",
+        "doi:10.1021/acssynbio.6c00389"
+      ],
+      "title": "Mining Phage Genomes for Regulatory Elements to Develop a SynBio Toolbox for Non-Model Pseudomonads.",
+      "date": "2026-10-01",
+      "doi": "10.1021/acssynbio.6c00389",
+      "url": "https://doi.org/10.1021/acssynbio.6c00389",
+      "venue": "ACS synthetic biology",
+      "type": "publication",
+      "authors": [
+        "Poppeliers J",
+        "Boon M",
+        "Kerremens A",
+        "Lavigne R"
+      ],
+      "abstract": "Bacteriophages represent a largely untapped reservoir of regulatory elements that can expand the genetic toolbox for engineering non-model hosts. Using ONT-cappable-sequencing, we mapped full-length primary transcripts across five Pseudomonas phages and identified 232 transcription start sites (TSSs) and 176 transcription termination sites (TTSs), including 38 intrinsic factor-independent terminators. Motif…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.isci.2026.117717",
+      "aliases": [
+        "epmc:MED:42866694",
+        "doi:10.1016/j.isci.2026.117717"
+      ],
+      "title": "Decoding how RNase E membrane targeting controls RNA degradosome activity in <i>Pseudomonas aeruginosa</i>.",
+      "date": "2026-10-01",
+      "doi": "10.1016/j.isci.2026.117717",
+      "url": "https://doi.org/10.1016/j.isci.2026.117717",
+      "venue": "iScience",
+      "type": "publication",
+      "authors": [
+        "Geslain SAM",
+        "Allen GE",
+        "Geiser J",
+        "Redder P",
+        "Valentini M"
+      ],
+      "abstract": "In many Proteobacterial species, transcription and RNA degradation are physically separated through segregation of the main ribonucleolytic machinery-the RNA degradosome-into RNase E-driven membrane-anchored assemblies that form discrete foci. Despite widespread conservation of the amphipathic membrane-targeting sequence (MTS) in RNase E, its function and biological importance remain poorly understood. Here, we have…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.09.18.752654",
+      "aliases": [
+        "doi:10.64898/2026.09.18.752654",
+        "epmc:PPR:PPR1323384"
+      ],
+      "title": "RfaH licenses RNA polymerase for long-range transcription",
+      "date": "2026-09-19",
+      "doi": "10.64898/2026.09.18.752654",
+      "url": "https://doi.org/10.64898/2026.09.18.752654",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Buccolieri L",
+        "Wang B",
+        "America PPB",
+        "Artsimovitch I",
+        "Dulin D"
+      ],
+      "abstract": "Processivity is essential for gene expression: Escherichia coli RNA polymerase (RNAP) must transcribe 10+ kbp operons without failure, yet backtrack-induced long-lived pauses threaten premature termination. Gre factors stimulate transcript cleavage to rescue backtracked RNAP, whereas NusA and NusG, which bridge the expressome, respectively stimulate and suppress pausing. How they cooperate to secure full-length…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1111/mmi.70113",
+      "aliases": [
+        "doi:10.1111/mmi.70113",
+        "epmc:MED:42728679"
+      ],
+      "title": "Rapid Translation of the Early Coding Region Promotes Premature Transcription Termination, Reducing Protein Expression in Escherichia coli.",
+      "date": "2026-09-11",
+      "doi": "10.1111/mmi.70113",
+      "url": "https://doi.org/10.1111/mmi.70113",
+      "venue": "Molecular microbiology",
+      "type": "publication",
+      "authors": [
+        "Pedersen S",
+        "Jepsen AH",
+        "Gummesson B",
+        "Mitarai N",
+        "Sneppen K",
+        "Svenningsen SL"
+      ],
+      "abstract": "Slowly translated codons are overrepresented among the first approximately 30 codons of natural genes across all domains of life, yet the functional basis for this conserved feature remains incompletely understood. Using the Escherichia coli lacZ gene as a model, we previously showed that insertion of fast-translated codons into the early coding region dramatically reduces β-galactosidase production by increasing…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.09.05.749240",
+      "aliases": [
+        "epmc:PPR:PPR1317701",
+        "doi:10.64898/2026.09.05.749240"
+      ],
+      "title": "H-NS silences antiviral immunity through 3D chromatin compaction",
+      "date": "2026-09-11",
+      "doi": "10.64898/2026.09.05.749240",
+      "url": "https://doi.org/10.64898/2026.09.05.749240",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Khvostikov T",
+        "Iarema P",
+        "Gavrilov A",
+        "Shamovsky I",
+        "Epshtein V",
+        "Andriianov A",
+        "Baikuzina P",
+        "Shagimardanova E",
+        "Senko D",
+        "Wood TK",
+        "Severinov K",
+        "Nudler E",
+        "Isaev A"
+      ],
+      "abstract": "Bacterial antiviral immunity systems can be toxic to their hosts and must be tightly regulated. Immunity genes are often encoded by AT-rich mobile genetic elements subjected to silencing by nucleoid binding protein H-NS. Using RNA-seq, ChIP-seq, and chromosome 3D reconstruction with Micro-C, we find that H-NS binds and compacts bacterial immunity loci. H-NS deletion reveals anti-phage activity in model Escherichia…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "nudler",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.09.09.750377",
+      "aliases": [
+        "epmc:PPR:PPR1317840",
+        "doi:10.64898/2026.09.09.750377"
+      ],
+      "title": "Deep shifts in Evolutionary Rate Trajectories of Ancient Bacterial Genes",
+      "date": "2026-09-10",
+      "doi": "10.64898/2026.09.09.750377",
+      "url": "https://doi.org/10.64898/2026.09.09.750377",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Hassler HB",
+        "Gupta T",
+        "Petrov AS",
+        "Williams LD",
+        "Alvarez-Carreño C"
+      ],
+      "abstract": "Reconstruction of ancestral gene repertoires from extant genomes captures only the genes that survived; those lost from the record are invisible. Among the genes that did persist, selective pressures change not only across lineages but across time. Here, we resolve evolutionary rate trajectories across 528 genes in the Last Bacterial Common Ancestor (LBCA). We hypothesized that LBCA genes would show distinct…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/spectrum.02206-26",
+      "aliases": [
+        "epmc:MED:42657898",
+        "doi:10.1128/spectrum.02206-26"
+      ],
+      "title": "Coordinated topoisomerase function shapes the fluoroquinolone response of <i>Chlamydia trachomatis</i>.",
+      "date": "2026-08-27",
+      "doi": "10.1128/spectrum.02206-26",
+      "url": "https://doi.org/10.1128/spectrum.02206-26",
+      "venue": "Microbiology spectrum",
+      "type": "publication",
+      "authors": [
+        "Terrebonne A",
+        "Diggs C",
+        "Ouellette SP",
+        "Gao L",
+        "Tse-Dinh Y-C",
+        "Shen L"
+      ],
+      "abstract": "DNA supercoiling is essential for the developmental cycle of Chlamydia trachomatis, yet its role in shaping antibiotic responses remains poorly understood. We investigated how the fluoroquinolone moxifloxacin (Mox), a potent DNA gyrase inhibitor, affects C. trachomatis by examining developmental progression, DNA replication, topoisomerase expression, and transcriptional response in select genes. Early Mox exposure…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-76859-9",
+      "aliases": [
+        "epmc:MED:42802233",
+        "doi:10.1038/s41467-026-76859-9"
+      ],
+      "title": "Bacterial ribonucleoprotein bodies maintain an acidic pH environment as a mechanism of enzyme regulation.",
+      "date": "2026-08-27",
+      "doi": "10.1038/s41467-026-76859-9",
+      "url": "https://doi.org/10.1038/s41467-026-76859-9",
+      "venue": "Nature communications",
+      "type": "publication",
+      "authors": [
+        "Schnorr WE",
+        "Sasazawa M",
+        "Dzurik KG",
+        "Mallikaarachchi KS",
+        "Yassine H",
+        "Dilrangi KH",
+        "Cho R",
+        "Millheim SL",
+        "Millstone JE",
+        "Schrader JM",
+        "Saurabh S",
+        "Childers WS"
+      ],
+      "abstract": "Biomolecular condensates create distinct subcellular niches, but their chemical environments and impacts on clients remain poorly understood. Using ratiometric fluorescent probes in vivo, we find that bacterial ribonucleoprotein bodies (BR-bodies) exhibit an acidic dense phase (pH ~5.1) due to the scaffold's low pI and negative charge. Single-molecule localization microscopy and fluorescence lifetime imaging reveal…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.08.13.744598",
+      "aliases": [
+        "epmc:PPR:PPR1299147",
+        "doi:10.64898/2026.08.13.744598"
+      ],
+      "title": "DNA gyrase in live bacteria forms liquid condensates through weak multivalent bonding of excess GyrB",
+      "date": "2026-08-14",
+      "doi": "10.64898/2026.08.13.744598",
+      "url": "https://doi.org/10.64898/2026.08.13.744598",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Syeda AH",
+        "Hollands K",
+        "Frame L",
+        "Shepherd J",
+        "Payne-Dwyer A",
+        "Goffee E",
+        "Burton N",
+        "Basu A",
+        "Noy A",
+        "Maxwell A",
+        "Leake MC"
+      ],
+      "abstract": "Type IIA bacterial topoisomerase DNA gyrase, a GyrA/GyrB heterotetramer, has crucial roles maintaining transcription and DNA replication by relaxing positive DNA supercoils through introducing negative supercoils. However, rates of gyrase-catalysed supercoiling in vitro cannot explain much higher rates required in vivo . To address this puzzle, we used high-speed single-molecule fluorescence imaging of GyrA/GyrB…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.08.11.744331",
+      "aliases": [
+        "epmc:PPR:PPR1297415",
+        "doi:10.64898/2026.08.11.744331"
+      ],
+      "title": "The intrinsically disordered AR2 domain of RNase E binds mRNA translation initiation regions",
+      "date": "2026-08-12",
+      "doi": "10.64898/2026.08.11.744331",
+      "url": "https://doi.org/10.64898/2026.08.11.744331",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Mediati DG",
+        "Alquethamy S",
+        "Jin C",
+        "Tree JJ"
+      ],
+      "abstract": "ABSTRACT Intrinsically disordered regions are widespread in RNA-processing machines. In Escherichia coli , RNase E uses its intrinsically disordered C-terminal domain (CTD) to recruit RNAs to the N-terminal catalytic domain, including mRNAs targeted by regulatory small RNAs (sRNAs), but the basis of substrate recognition and specificity is unclear. We engineered a protease-cleavable RNase E and used split-CRAC to…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1073/pnas.2607774123",
+      "aliases": [
+        "epmc:MED:42585009",
+        "doi:10.1073/pnas.2607774123"
+      ],
+      "title": "Hydrophobic unnatural base pair promotes trigger loop closure and catalysis in cellular RNA polymerase independent of hydrogen bonding.",
+      "date": "2026-08-12",
+      "doi": "10.1073/pnas.2607774123",
+      "url": "https://doi.org/10.1073/pnas.2607774123",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "type": "publication",
+      "authors": [
+        "Li Q",
+        "Hou P",
+        "Kimoto M",
+        "Oh J",
+        "Liu Y",
+        "Tan HP",
+        "Chong J",
+        "Hirao I",
+        "Wang D"
+      ],
+      "abstract": "Expanded genetic alphabets based on synthetic nucleotides offer a powerful strategy to increase the chemical diversity and functional potential of nucleic acids. Hydrophobic unnatural base pairs (UBPs) represent a unique class of UBPs that operate without canonical hydrogen bonding and shapes, which are distinct from natural base pairs. However, the molecular mechanisms governing hydrophobic UBP recognition and…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkag801",
+      "aliases": [
+        "epmc:MED:42581758",
+        "doi:10.1093/nar/gkag801"
+      ],
+      "title": "RNase E resolves toxic condensates by counteracting phase separation of Type II RhlB helicases.",
+      "date": "2026-08-01",
+      "doi": "10.1093/nar/gkag801",
+      "url": "https://doi.org/10.1093/nar/gkag801",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Hausmann S",
+        "Geiser J",
+        "Vadas O",
+        "Guex-Crosier S",
+        "Gonzalez D",
+        "Valentini M"
+      ],
+      "abstract": "In many Proteobacteria, the RNA helicase RhlB is a component of the RNA degradosome, a multi-protein complex involved in RNA processing and degradation. Within this complex, RhlB interacts with the scaffold endoribonuclease RNase E. In Escherichia coli, allosteric activation of RhlB by RNase E has defined the current paradigm for RhlB regulation. Here, we identify a distinct clade of RhlB helicases, exemplified by…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.07.20.739707",
+      "aliases": [
+        "epmc:PPR:PPR1286469",
+        "doi:10.64898/2026.07.20.739707"
+      ],
+      "title": "Single-molecule nanopore-tweezers analysis of transcription elongation by intact and “stalk-less” yeast RNA polymerase II",
+      "date": "2026-07-22",
+      "doi": "10.64898/2026.07.20.739707",
+      "url": "https://doi.org/10.64898/2026.07.20.739707",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Yang S",
+        "Chen M",
+        "Laszlo AH",
+        "Craig JM",
+        "Gundlach JH",
+        "Kaplan CD",
+        "Ebright RH"
+      ],
+      "abstract": "S ingle-molecule p icometer- r esolution n anopore tweezers (SPRNT) enables monitoring of translocation of a nucleic-acid motor protein on a nucleic-acid track with sequence registration, sub-nucleotide spatial resolution, sub-millisecond temporal resolution, and the ability to apply forces that assist or oppose translocation. Recently, we used SPRNT to analyze the translocation of single molecules of Escherichia…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.07.20.739429",
+      "aliases": [
+        "epmc:PPR:PPR1284191",
+        "doi:10.64898/2026.07.20.739429"
+      ],
+      "title": "Chromosome topology gates productive RecA homology search",
+      "date": "2026-07-20",
+      "doi": "10.64898/2026.07.20.739429",
+      "url": "https://doi.org/10.64898/2026.07.20.739429",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Tišma M",
+        "Bhattacharyya S",
+        "Chang S",
+        "Ha T",
+        "Badrinarayanan A",
+        "Loparo JJ"
+      ],
+      "abstract": "In homologous recombination, DNA repair depends on recombinase filaments finding homologous templates on chromosomes whose topology is continually remodeled by replication and transcription. How dynamic chromosome topology affects homology search and DNA repair remains unknown. By combining live-cell imaging of RecA-mediated homology search with single-molecule assays on topologically-defined DNA substrates, we show…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.07.11.737834",
+      "aliases": [
+        "epmc:PPR:PPR1279209",
+        "doi:10.64898/2026.07.11.737834"
+      ],
+      "title": "BR-bodies link RNA homeostasis to stress tolerance and intracellular fitness in Brucella",
+      "date": "2026-07-13",
+      "doi": "10.64898/2026.07.11.737834",
+      "url": "https://doi.org/10.64898/2026.07.11.737834",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Mallikaarachchi KS",
+        "Northcote R",
+        "Kim T",
+        "Alakavuklar MA",
+        "Lawal V",
+        "Nandana V",
+        "Fiebig A",
+        "Schrader JM",
+        "Crosson S"
+      ],
+      "abstract": "Bacterial gene expression depends on the coordinated regulation of RNA synthesis, processing, and decay. The conserved RNA degradosome scaffold, Ribonuclease E (RNase E), assembles into phase-separated bacterial ribonucleoprotein bodies (BR-bodies) through its C-terminal intrinsically disordered region (IDR). This IDR also scaffolds recruitment of degradosome client proteins that carry out post-transcriptional gene…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.07.10.737580",
+      "aliases": [
+        "epmc:PPR:PPR1277212",
+        "doi:10.64898/2026.07.10.737580"
+      ],
+      "title": "OLD sentinel: an abortive tRNase surveys phage replication and DNA defects in RecBCD-compromised cells",
+      "date": "2026-07-10",
+      "doi": "10.64898/2026.07.10.737580",
+      "url": "https://doi.org/10.64898/2026.07.10.737580",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Derzhaev A",
+        "Zhang J",
+        "Gavrilov AA",
+        "Belukhina S",
+        "Shenfeld A",
+        "Depardieu F",
+        "Saudemont B",
+        "Shamovsky I",
+        "Epshtein V",
+        "Demkina A",
+        "Song H",
+        "Burenina O",
+        "Skutel M",
+        "Tikhomirova M",
+        "Molodtsov V",
+        "Severinov K",
+        "Nudler E",
+        "Bikard D",
+        "Wang C",
+        "Isaev A"
+      ],
+      "abstract": "OLD, an abortive immunity protein from prophage P2, consists of an ABC ATPase sensor and a TO-PRIM nuclease effector - a core architecture shared by a large protein family, including components of anti-phage systems Gabija, PARIS, Septu, and Lamassu. OLD was originally identified for its lethality in recB-deficient cells and inhibition of bacteriophage λ infection, but the mechanisms governing its activation have…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "nudler",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1002/advs.76334",
+      "aliases": [
+        "epmc:MED:42405926",
+        "doi:10.1002/advs.76334"
+      ],
+      "title": "Single-Molecule Characterization of Bacterial Factor-Dependent Transcription Activation by Rob.",
+      "date": "2026-07-06",
+      "doi": "10.1002/advs.76334",
+      "url": "https://doi.org/10.1002/advs.76334",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "type": "publication",
+      "authors": [
+        "Zhang Y",
+        "Han W",
+        "Shi J",
+        "Wang L",
+        "Teng C",
+        "Lin W",
+        "Fan J",
+        "Wang S"
+      ],
+      "abstract": "Factor-dependent transcription activation is a key process of transcription regulation, involving complex interactions between multiple regulatory factors, RNA polymerase (RNAP), and promoter DNA, whose mechanism remains unclear. Here, we use single-molecule magnetic trapping assays and fluorescence assays to characterize the kinetics of Escherichia coli (E. coli) RNAP transcription under the regulation of a…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.hlife.2026.06.005",
+      "aliases": [
+        "epmc:MED:43195135",
+        "doi:10.1016/j.hlife.2026.06.005"
+      ],
+      "title": "Why do promising preclinical drugs fail in clinical trials? From a trade-off framework to higher-fidelity models.",
+      "date": "2026-07-03",
+      "doi": "10.1016/j.hlife.2026.06.005",
+      "url": "https://doi.org/10.1016/j.hlife.2026.06.005",
+      "venue": "hLife",
+      "type": "publication",
+      "authors": [
+        "Zhou BW",
+        "Jin DJ",
+        "Zhang YP"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "jin",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.3389/fvets.2026.1857970",
+      "aliases": [
+        "epmc:MED:42490906",
+        "doi:10.3389/fvets.2026.1857970"
+      ],
+      "title": "Case Report: Suspected hereditary spontaneous hydrocephalus in a Beagle pedigree.",
+      "date": "2026-07-03",
+      "doi": "10.3389/fvets.2026.1857970",
+      "url": "https://doi.org/10.3389/fvets.2026.1857970",
+      "venue": "Frontiers in veterinary science",
+      "type": "publication",
+      "authors": [
+        "Fu JW",
+        "Liu JY",
+        "Jin DJ",
+        "Huang JJ",
+        "Yang S",
+        "Deng JK",
+        "Gao Y",
+        "Han J",
+        "Liu Y",
+        "Xing Y",
+        "Liu YH",
+        "Zhang YP"
+      ],
+      "abstract": "IntroductionHydrocephalus is one of the most common malformations in dogs and poses considerable treatment challenges in veterinary clinical practice. Ventricular enlargement may represent an early manifestation of hydrocephalus and is commonly quantified by the ventricle-to-brain index (VBI). This report presents a Beagle pedigree with suspected hereditary lateral ventricular enlargement, confirmed by VBI…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "jin",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.20944/preprints202607.0146.v1",
+      "aliases": [
+        "epmc:PPR:PPR1272965",
+        "doi:10.20944/preprints202607.0146.v1"
+      ],
+      "title": "Bicyclomycin Attenuates LPS‐Induced Pro‐Inflammatory Markers While Limiting IkB‐NFkB Pathway in Murine RAW264.7 Macrophages",
+      "date": "2026-07-02",
+      "doi": "10.20944/preprints202607.0146.v1",
+      "url": "https://doi.org/10.20944/preprints202607.0146.v1",
+      "venue": "Preprints.org",
+      "type": "preprint",
+      "authors": [
+        "Jayasingha JACCC",
+        "Hyun C"
+      ],
+      "abstract": "Background: Bicyclomycin (BCM) is a unique antibiotic that selectively inhibits the bacterial transcription termination factor, Rho. Recent genomic analyses have revealed widespread distribution of BCM biosynthetic gene clusters across diverse bacterial species, suggesting additional biological functions beyond antimicrobial activity. We hypothesized that BCM may possess anti-inflammatory properties that contribute…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1073/pnas.2609228123",
+      "aliases": [
+        "epmc:MED:42378287",
+        "doi:10.1073/pnas.2609228123"
+      ],
+      "title": "RNA polymerase inhibitors reveal active-site motions essential for the nucleotide addition cycle.",
+      "date": "2026-06-30",
+      "doi": "10.1073/pnas.2609228123",
+      "url": "https://doi.org/10.1073/pnas.2609228123",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "type": "publication",
+      "authors": [
+        "Dhingra Y",
+        "Landick R",
+        "Campbell EA",
+        "Darst SA"
+      ],
+      "abstract": "The nucleotide addition cycle (NAC) of multisubunit DNA-dependent RNA polymerases (RNAPs) involves coordinated conformational changes in conserved active-site structural elements, including the trigger loop (TL). The TL is open (unfolded) in most RNAP structures but can close (fold) in substrate-bound (post- or pretranslocated) states of the RNAP, promoting catalysis. TL closure has been associated with closure of…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.64898/2026.04.06.716786",
+          "type": "preprint",
+          "url": "https://doi.org/10.64898/2026.04.06.716786"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1111/mmi.70093",
+      "aliases": [
+        "doi:10.1111/mmi.70093",
+        "epmc:MED:42366572"
+      ],
+      "title": "Distinct Spatial Organisation of Rho and RNA Polymerase in Salmonella Cells.",
+      "date": "2026-06-28",
+      "doi": "10.1111/mmi.70093",
+      "url": "https://doi.org/10.1111/mmi.70093",
+      "venue": "Molecular microbiology",
+      "type": "publication",
+      "authors": [
+        "Bossi L",
+        "Le Bars R",
+        "Black JC",
+        "Buggiani J",
+        "Clerté C",
+        "Do TD",
+        "Margeat E",
+        "Boudvillain M",
+        "Figueroa-Bossi N"
+      ],
+      "abstract": "Rho is a conserved, ATP-dependent RNA translocase that terminates transcription at hundreds of sites across bacterial genomes. Although the molecular mechanism of Rho-dependent termination is well characterized, its spatial interplay with RNA polymerase (RNAP) within bacterial cells remains elusive. To address this question, we constructed intragenic, in-frame fusions inserting mCherry or sfGFP 48 amino acid…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.64898/2026.05.02.722398",
+          "type": "preprint",
+          "url": "https://doi.org/10.64898/2026.05.02.722398"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.3390/ani16131987",
+      "aliases": [
+        "epmc:MED:42450693",
+        "doi:10.3390/ani16131987"
+      ],
+      "title": "Integrative MRI and Genomics Analyses Prioritize <i>PACSIN1</i> as a Candidate Gene for Cerebellar Ataxia in Border Collies.",
+      "date": "2026-06-27",
+      "doi": "10.3390/ani16131987",
+      "url": "https://doi.org/10.3390/ani16131987",
+      "venue": "Animals : an open access journal from MDPI",
+      "type": "publication",
+      "authors": [
+        "Jin DJ",
+        "Jiang SC",
+        "Li JX",
+        "Liu YH",
+        "Zhou BW",
+        "Zhang YP"
+      ],
+      "abstract": "Cerebellar ataxia is clinically and genetically heterogeneous, and candidate variant prioritization is particularly difficult when only a single affected animal is available. We combined structural MRI of one affected Border Collie and six controls with whole-genome sequencing of the affected dog and 31 comparison dogs. MRI revealed widened cerebellar folial spaces and reduced bilateral cerebellar gray matter…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "jin",
+          "kind": "author",
+          "method": "name",
+          "position": "first"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/aem.00090-26",
+      "aliases": [
+        "epmc:MED:42383759",
+        "doi:10.1128/aem.00090-26"
+      ],
+      "title": "Synergistic and individual effects of RNase E, II, and R in the regulation of <i>Escherichia coli</i> growth and metabolism.",
+      "date": "2026-06-26",
+      "doi": "10.1128/aem.00090-26",
+      "url": "https://doi.org/10.1128/aem.00090-26",
+      "venue": "Applied and environmental microbiology",
+      "type": "publication",
+      "authors": [
+        "Ramos-Hue M",
+        "Audonnet M",
+        "Dahmani M",
+        "Burck M",
+        "Cocaign-Bousquet M",
+        "Girbal L"
+      ],
+      "abstract": "Messenger RNA levels, crucial for cell survival and adaptation, are regulated through their degradation by ribonucleases (RNases). Although the molecular mechanisms of RNases in Escherichia coli are established, the broader effects of RNases on growth and metabolism remain unclear. Here, the roles of three RNases, E, II, and R, were examined individually and in combination in double and triple mutants. Growth…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.06.19.733364",
+      "aliases": [
+        "epmc:PPR:PPR1256447",
+        "doi:10.64898/2026.06.19.733364"
+      ],
+      "title": "A nucleic acid host factor enables optimal phage replication in Escherichia coli",
+      "date": "2026-06-19",
+      "doi": "10.64898/2026.06.19.733364",
+      "url": "https://doi.org/10.64898/2026.06.19.733364",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Collins AC",
+        "Sprenger M",
+        "McQuail J",
+        "Krautwurst S",
+        "Papenfort K",
+        "Wigneshweraraj S"
+      ],
+      "abstract": "Host acquisition by bacteriophages (phages) often entails modulation, appropriation, or inhibition of components and processes central to bacterial gene expression. Small non-coding RNAs (sRNAs) are major regulators of RNA fate and frequently rely on the conserved RNA chaperone Hfq to engage their cognate targets. Although phages are known to encode specialised proteins and sRNAs to manipulate host gene expression,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/bs.mie.2026.05.043",
+      "aliases": [
+        "epmc:MED:42778283",
+        "doi:10.1016/bs.mie.2026.05.043"
+      ],
+      "title": "Monitoring structural dynamics of nascent bacterial riboswitches responding to TPP within transcriptional complexes.",
+      "date": "2026-06-17",
+      "doi": "10.1016/bs.mie.2026.05.043",
+      "url": "https://doi.org/10.1016/bs.mie.2026.05.043",
+      "venue": "Methods in enzymology",
+      "type": "publication",
+      "authors": [
+        "Hashem M",
+        "St-Pierre P",
+        "Chauvier A",
+        "Penedo JC",
+        "Lafontaine DA"
+      ],
+      "abstract": "This chapter describes a single-molecule fluorescence resonance energy transfer (smFRET) approach to monitor cotranscriptional RNA folding within native transcription complexes. The approach combines stepwise transcription by the Escherichia coli RNA polymerase (RNAP) with site-specific RNA labeling with a Cy3-Cy5 FRET pair via copper-free click chemistry. The chapter also details single molecule approaches to…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.06.16.732720",
+      "aliases": [
+        "epmc:PPR:PPR1255323",
+        "doi:10.64898/2026.06.16.732720"
+      ],
+      "title": "Molecular determinants of Hrp1–RNA recognition underlying yeast RNA Polymerase II transcription attenuation",
+      "date": "2026-06-17",
+      "doi": "10.64898/2026.06.16.732720",
+      "url": "https://doi.org/10.64898/2026.06.16.732720",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Lujan-Rodriguez C",
+        "Popoloski MA",
+        "Couturier LE",
+        "Richa JJ",
+        "Talluto JM",
+        "Lapine ME",
+        "Roche M",
+        "Edouard SJ",
+        "Pavan V",
+        "Kuehner JN"
+      ],
+      "abstract": "ABSTRACT Premature termination of transcription (PTT), also known as attenuation, is a conserved gene regulatory mechanism that operates across all domains of life and in viruses. Attenuation enables rapid cellular responses to environmental and metabolic changes and fine-tunes expression of biosynthetic genes. In Saccharomyces cerevisiae , attenuation of RNA Polymerase II (Pol II) transcription was first linked to…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1073/pnas.2528970123",
+      "aliases": [
+        "doi:10.1073/pnas.2528970123",
+        "epmc:MED:42268877"
+      ],
+      "title": "Structural basis of long-range transcription-translation coupling.",
+      "date": "2026-06-10",
+      "doi": "10.1073/pnas.2528970123",
+      "url": "https://doi.org/10.1073/pnas.2528970123",
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "type": "publication",
+      "authors": [
+        "Wang C",
+        "Molodtsov V",
+        "Shandilya S",
+        "You L",
+        "Zhang J",
+        "Kuznedelov K",
+        "Nickels BE",
+        "Kaelber JT",
+        "Blaha G",
+        "Ebright RH"
+      ],
+      "abstract": "Structures recently have been reported of molecular assemblies that mediate transcription-translation coupling in Escherichia coli. In these molecular assemblies, termed \"coupled transcription-translation complexes\" or \"TTC-B,\" RNA polymerase (RNAP) directly interacts with the ribosome, the transcription elongation factor NusG or its paralog RfaH forms a bridge between RNAP and ribosome, and the transcription…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41587-026-03160-x",
+      "aliases": [
+        "epmc:MED:42230991",
+        "doi:10.1038/s41587-026-03160-x"
+      ],
+      "title": "Programmable, multiplexed and orthogonal gene control in bacteria with attenuated Cas13d systems.",
+      "date": "2026-06-02",
+      "doi": "10.1038/s41587-026-03160-x",
+      "url": "https://doi.org/10.1038/s41587-026-03160-x",
+      "venue": "Nature biotechnology",
+      "type": "publication",
+      "authors": [
+        "Tong S",
+        "Qin Y",
+        "Sun Y",
+        "Gao Y",
+        "Song M",
+        "Fang T",
+        "Tong Y"
+      ],
+      "abstract": "Cas13-based RNA effectors may enable dynamic, multiplexed and reversible gene regulation in bacteria. Yet, their widespread adoption is hindered by inherent cytotoxicity and collateral cleavage. Here we present a rational protein engineering strategy to generate attenuated Cas13d variants with tunable RNase activity through targeted truncation of flexible regions. This permits effective transcript knockdown while…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1080/15476286.2026.2678028",
+      "aliases": [
+        "epmc:MED:42167936",
+        "doi:10.1080/15476286.2026.2678028"
+      ],
+      "title": "Identification of proteins interacting with the N-terminal half of endoribonuclease RNase E in <i>Escherichia coli</i>.",
+      "date": "2026-06-02",
+      "doi": "10.1080/15476286.2026.2678028",
+      "url": "https://doi.org/10.1080/15476286.2026.2678028",
+      "venue": "RNA biology",
+      "type": "publication",
+      "authors": [
+        "Göpel Y",
+        "Durica-Mitic S",
+        "Boyko S",
+        "Dudys P",
+        "Amman F",
+        "Schnetz K",
+        "Görke B"
+      ],
+      "abstract": "In E. coli endoribonuclease RNase E (Rne) plays a central role in RNA processing and decay. Rne consists of an N-terminal catalytic domain (NTD) and a C-terminal scaffolding domain, separated by a membrane targeting sequence (MTS). While the scaffolding domain represents a hub for interaction, only few proteins are known to bind the Rne-NTD. One example is protein RapZ, which forms a transient complex with the…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkag583",
+      "aliases": [
+        "epmc:MED:42268685",
+        "doi:10.1093/nar/gkag583"
+      ],
+      "title": "Selective targeting of a histone-like silencer Sfx to the R6K conjugal transfer operon.",
+      "date": "2026-06-01",
+      "doi": "10.1093/nar/gkag583",
+      "url": "https://doi.org/10.1093/nar/gkag583",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Wang B",
+        "Gupta R",
+        "Blaine N",
+        "Khitiri B",
+        "Jordan C",
+        "Molotievskiy N",
+        "Dunlap D",
+        "Finzi L",
+        "Artsimovitch I"
+      ],
+      "abstract": "Conjugative plasmids drive bacterial evolution and antibiotic resistance spread, yet their gene expression must be silenced to protect the host. A histone-like protein H-NS represses many mobile and sedentary xenogenes but fails to silence the conjugal transfer vir operon of R6K, a prototype IncX plasmid. Instead, R6K encodes its own H-NS homolog, Sfx, to repress the vir operon. Here, we show that, unlike other…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.64898/2026.02.23.707533",
+          "type": "preprint",
+          "url": "https://doi.org/10.64898/2026.02.23.707533"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.29.728758",
+      "aliases": [
+        "epmc:PPR:PPR1243580",
+        "doi:10.64898/2026.05.29.728758"
+      ],
+      "title": "The defining features of intrinsic transcription terminators",
+      "date": "2026-05-31",
+      "doi": "10.64898/2026.05.29.728758",
+      "url": "https://doi.org/10.64898/2026.05.29.728758",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Battaglia RA",
+        "Ermiş E",
+        "Omollo EO",
+        "Li G"
+      ],
+      "abstract": "Transcription terminators are universal landmarks that delimit RNAs and tune downstream gene expression, yet the sequence rules that define them remain elusive. The classical model of bacterial intrinsic termination—an RNA hairpin followed by a uracil-rich tract—is incomplete, as stem-preserving mutations can abolish termination. By precisely mapping termination sites across 10 4 sequences, we uncovered a previously…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.3390/genes17060621",
+      "aliases": [
+        "epmc:MED:42353783",
+        "doi:10.3390/genes17060621"
+      ],
+      "title": "The Roles of Molecular Chaperones Interacting with the σ<sup>70</sup> Factor in Global Transcription of the <i>Escherichia coli</i> Genome.",
+      "date": "2026-05-29",
+      "doi": "10.3390/genes17060621",
+      "url": "https://doi.org/10.3390/genes17060621",
+      "venue": "Genes",
+      "type": "publication",
+      "authors": [
+        "Jiao J",
+        "Wu D",
+        "Lv X",
+        "Morigen M"
+      ],
+      "abstract": "Background/Objectives: The σ factor of bacterial RNA polymerase (RNAP) directs promoter recognition, recruits RNAP to initiate transcription, and is released from the elongation complex to participate in subsequent rounds of initiation. However, the dynamic recycling mechanism of the primary σ factor, σ70 (RpoD), during transcription in Escherichia coli remains poorly understood. Methods: We employed in vivo and in…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.3389/fcimb.2026.1813484",
+      "aliases": [
+        "epmc:MED:42291312",
+        "doi:10.3389/fcimb.2026.1813484"
+      ],
+      "title": "Combined transcriptomic and proteomic analyses define conserved host signatures during innate immune perturbations in DF-1 chicken fibroblasts.",
+      "date": "2026-05-29",
+      "doi": "10.3389/fcimb.2026.1813484",
+      "url": "https://doi.org/10.3389/fcimb.2026.1813484",
+      "venue": "Frontiers in cellular and infection microbiology",
+      "type": "publication",
+      "authors": [
+        "Sorgeloos F",
+        "Giotis ES",
+        "Heesom K",
+        "Skinner MA",
+        "Goodfellow IG"
+      ],
+      "abstract": "The interferon system, first discovered in chicken embryonated eggs, plays a pivotal role in defending vertebrates against pathogens, yet comprehensive multi-omics analyses of immune responses in avian species remain scarce. In this study, we employed an integrative approach combining RNA-Seq transcriptomics with SILAC-based quantitative proteomics to characterize global changes in gene and protein expression…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1155/crpe/8841595",
+      "aliases": [
+        "epmc:MED:42255466",
+        "doi:10.1155/crpe/8841595"
+      ],
+      "title": "Visual Dermatologic Case Report: Juvenile Xanthogranuloma of the Labia Majora in a Pediatric Patient.",
+      "date": "2026-05-28",
+      "doi": "10.1155/crpe/8841595",
+      "url": "https://doi.org/10.1155/crpe/8841595",
+      "venue": "Case reports in pediatrics",
+      "type": "publication",
+      "authors": [
+        "Frasier K",
+        "Gottesman SP",
+        "Shah PR"
+      ],
+      "abstract": "Juvenile xanthogranuloma (JXG), the most common non-Langerhans cell histiocytosis of childhood, typically presents as a benign, self-limited cutaneous nodule on the head, neck, or trunk during early infancy. Genital involvement is exceedingly rare and poses distinct diagnostic challenges due to anatomic concealment and a broad differential diagnosis. A 5-year-old female presented with a solitary, well-demarcated,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.25.727690",
+      "aliases": [
+        "epmc:PPR:PPR1240410",
+        "doi:10.64898/2026.05.25.727690"
+      ],
+      "title": "Dynamic partitioning shapes the in vivo organization of the E. coli RNA degradosome",
+      "date": "2026-05-26",
+      "doi": "10.64898/2026.05.25.727690",
+      "url": "https://doi.org/10.64898/2026.05.25.727690",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Troyer L",
+        "Wang Y",
+        "Wu K",
+        "Kim S",
+        "Kim S"
+      ],
+      "abstract": "The bacterial RNA degradosome is a central mediator of RNA turnover, yet how its components are organized and regulated in living cells remains unclear. Using live-cell single-molecule imaging, we quantified the spatial distribution and dynamics of the four major Escherichia coli degradosome components: RNase E, RhlB, PNPase, and enolase. These proteins occupied distinct membrane-associated and cytoplasmic pools…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-73393-6",
+      "aliases": [
+        "epmc:MED:42177175",
+        "doi:10.1038/s41467-026-73393-6"
+      ],
+      "title": "Human RNA polymerase III termination favors decomposition over facilitated recycling.",
+      "date": "2026-05-23",
+      "doi": "10.1038/s41467-026-73393-6",
+      "url": "https://doi.org/10.1038/s41467-026-73393-6",
+      "venue": "Nature communications",
+      "type": "publication",
+      "authors": [
+        "Han S",
+        "Wang Q",
+        "Song E",
+        "Kang C",
+        "Xu Y",
+        "Hohng S"
+      ],
+      "abstract": "Eukaryotic transcription termination remains incompletely understood. Using single-molecule fluorescence assays, we examined intrinsic termination by human RNA polymerase III (RNAP3) and identified mechanistic trifurcation leading to readthrough and two termination pathways with distinctive dissociation kinetics. The dominant pathway, decomposing termination, involves (near-)simultaneous dissociation of RNA and DNA…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41564-026-02374-8",
+      "aliases": [
+        "doi:10.1038/s41564-026-02374-8",
+        "epmc:MED:42174289"
+      ],
+      "title": "Spatial and genetic constraints govern transcription-translation coupling and mRNA degradation in bacteria.",
+      "date": "2026-05-22",
+      "doi": "10.1038/s41564-026-02374-8",
+      "url": "https://doi.org/10.1038/s41564-026-02374-8",
+      "venue": "Nature microbiology",
+      "type": "publication",
+      "authors": [
+        "Kim S",
+        "Zhang Y",
+        "Ju X",
+        "Hassan A",
+        "Wang YH",
+        "Liu S",
+        "Kim S"
+      ],
+      "abstract": "Bacterial gene expression is thought to involve tightly coupled transcription, translation and mRNA degradation. However, recent work has indicated that this is not always the case, leaving the generality and regulation of this coordination unclear. Here we use genetic, kinetic and spatial analyses in Escherichia coli to show that transcription-translation coupling requires high translational activity and that…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/msystems.01581-25",
+      "aliases": [
+        "epmc:MED:42148773",
+        "doi:10.1128/msystems.01581-25"
+      ],
+      "title": "Canonical transcription termination mechanisms explain a minority of operons in cyanobacteria.",
+      "date": "2026-05-18",
+      "doi": "10.1128/msystems.01581-25",
+      "url": "https://doi.org/10.1128/msystems.01581-25",
+      "venue": "mSystems",
+      "type": "publication",
+      "authors": [
+        "Cascino JA",
+        "Dierksheide KJ",
+        "Vishwakarma RK",
+        "Yuzenkova Y",
+        "Babitzke P",
+        "Murakami KS",
+        "Li G-W"
+      ],
+      "abstract": "Cyanobacteria are abundant phototrophs and hold potential as a carbon-negative platform for bioengineering applications. However, these efforts have been hampered by limited mechanistic understanding of their gene expression, including transcription termination. Unlike most bacteria, cyanobacteria lack the transcription termination factor Rho, raising the speculation that all transcription ends with intrinsic…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.17.725479",
+      "aliases": [
+        "epmc:PPR:PPR1209666",
+        "doi:10.64898/2026.05.17.725479"
+      ],
+      "title": "The ω subunit stabilizes transcribing RNA polymerase to balance processivity and collision resolution",
+      "date": "2026-05-17",
+      "doi": "10.64898/2026.05.17.725479",
+      "url": "https://doi.org/10.64898/2026.05.17.725479",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Khitiri B",
+        "Wang B",
+        "Cooke MB",
+        "Buccolieri L",
+        "Dulin D",
+        "Herman C",
+        "Artsimovitch I"
+      ],
+      "abstract": "The ubiquitous subunit of RNA polymerase (RNAP), ω/RPB6, is traditionally viewed as an assembly chaperone or bacterial σ-factor competition modulator. This study redefines the role of Escherichia coli ω, encoded by the rpoZ gene. Unexpectedly, ΔrpoZ strain does not exhibit major defects in σ S -dependent stress responses, indicating its primary function lies elsewhere. Our CRISPRi screen suggested that losing ω may…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.13.724835",
+      "aliases": [
+        "doi:10.64898/2026.05.13.724835",
+        "epmc:PPR:PPR1209517"
+      ],
+      "title": "ppGpp regulates transcription elongation via direct and indirect inputs to RNA polymerase pausing and nucleotide addition",
+      "date": "2026-05-14",
+      "doi": "10.64898/2026.05.13.724835",
+      "url": "https://doi.org/10.64898/2026.05.13.724835",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Mueller AU",
+        "Mooney RA",
+        "Engstrom MD",
+        "Bao Y",
+        "Wolfe MB",
+        "Sah B",
+        "Buscher J",
+        "Saba J",
+        "Liu J",
+        "Darst SA",
+        "Landick R"
+      ],
+      "abstract": "SUMMARY The signaling molecules guanosine 5′-tri/diphosphate 3′-diphosphate, (p)ppGpp, control bacterial protein synthesis rates and cell growth by targeting transcription, translation, NTP synthesis, and other functions. In lineages like E. coli , (p)ppGpp produced in response to charged-tRNA deficiency directly targets transcribing RNAP polymerase (RNAP) to match its pace to the pioneering ribosome on the nascent…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        },
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41419-026-08830-x",
+      "aliases": [
+        "epmc:MED:42129145",
+        "doi:10.1038/s41419-026-08830-x"
+      ],
+      "title": "A human Staufen1 BAC transgenic mouse exhibits abnormal autophagy and neurodegeneration across the central nervous system.",
+      "date": "2026-05-14",
+      "doi": "10.1038/s41419-026-08830-x",
+      "url": "https://doi.org/10.1038/s41419-026-08830-x",
+      "venue": "Cell death & disease",
+      "type": "publication",
+      "authors": [
+        "Pulst SM",
+        "Paul S",
+        "Nguyen H",
+        "Dansithong W",
+        "Figueroa KP",
+        "Gandelman M",
+        "Bonini NM",
+        "Scoles DR"
+      ],
+      "abstract": "RNA-binding proteins (RBPs) play an essential role in development, normal functioning, and human disease. Staufen1 (STAU1) is an RBP that regulates mRNA degradation and subcellular localization, and is part of the ATXN2 protein complex. Previously, we showed that STAU1 is overabundant in patient fibroblasts and in mouse models of Alzheimer's disease (AD), amyotrophic lateral sclerosis (ALS), and spinocerebellar…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s44318-026-00793-1",
+      "aliases": [
+        "epmc:MED:42115746",
+        "doi:10.1038/s44318-026-00793-1"
+      ],
+      "title": "Short autoinhibitory sequences control phase separation of an essential bacterial transcription termination factor.",
+      "date": "2026-05-11",
+      "doi": "10.1038/s44318-026-00793-1",
+      "url": "https://doi.org/10.1038/s44318-026-00793-1",
+      "venue": "The EMBO journal",
+      "type": "publication",
+      "authors": [
+        "Krypotou E",
+        "Ruff KM",
+        "McKinney LK",
+        "Townsend GE 2nd",
+        "Wang JD",
+        "Pappu RV",
+        "Groisman EA"
+      ],
+      "abstract": "Within cells, across diverse organisms, macromolecular condensation enables spatial and temporal organization of biochemical reactions by organizing proteins and nucleic acids into compositionally distinct membraneless biomolecular condensates. In the gut bacterium Bacteroides thetaiotaomicron, condensate formation by the transcription termination factor Rho (BtRho) increases its termination activity and promotes B.…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.08.723598",
+      "aliases": [
+        "epmc:PPR:PPR1211056",
+        "doi:10.64898/2026.05.08.723598"
+      ],
+      "title": "Structural and functional insights into the Rcs phosphorelay",
+      "date": "2026-05-09",
+      "doi": "10.64898/2026.05.08.723598",
+      "url": "https://doi.org/10.64898/2026.05.08.723598",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Nune M",
+        "Petchiappan A",
+        "Botos I",
+        "Majdalani N",
+        "Shapiro SH",
+        "Ghirlando R",
+        "Tai C",
+        "Abeykoon A",
+        "Stanley AM",
+        "Beach BM",
+        "Gottesman S",
+        "Buchanan SK"
+      ],
+      "abstract": "ABSTRACT The Rcs phosphorelay regulates gene expression in response to cell envelope stress and is critical for the virulence of pathogenic bacteria, including Klebsiella pneumoniae, due to its regulation of genes related to extracellular capsule, cell division, and motility. The RcsC histidine kinase, RcsD phosphotransfer protein and RcsB response regulator, which form the core of the Rcs phosphorelay, are…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.06.723315",
+      "aliases": [
+        "doi:10.64898/2026.05.06.723315",
+        "epmc:PPR:PPR1211302"
+      ],
+      "title": "RNAP-seq: in vitro genome-scale transcription reveals preferential RNA polymerase pausing on Clostridioides difficile antisense DNA",
+      "date": "2026-05-08",
+      "doi": "10.64898/2026.05.06.723315",
+      "url": "https://doi.org/10.64898/2026.05.06.723315",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Shen P",
+        "Wolfe MB",
+        "Saba J",
+        "Mooney R",
+        "Bao Y",
+        "Ahmad E",
+        "Landick R",
+        "Cao X"
+      ],
+      "abstract": "ABSTRACT Mechanistic dissection of gene transcription and its regulation in diverse organisms remains a central challenge for molecular biology. In vivo analyses using high-throughput DNA sequencing readouts (e.g., RNA-seq, Term-seq, and NET-seq) have revealed that transcriptional pausing by RNA polymerase (RNAP) underpins the regulation of gene transcription. However, these in vivo methods are difficult to apply in…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1183/13993003.01171-2025",
+      "aliases": [
+        "epmc:MED:41381228",
+        "doi:10.1183/13993003.01171-2025"
+      ],
+      "title": "Rescue of the CFTR chloride channel with nonsense mutations is markedly improved under inflammatory conditions.",
+      "date": "2026-05-07",
+      "doi": "10.1183/13993003.01171-2025",
+      "url": "https://doi.org/10.1183/13993003.01171-2025",
+      "venue": "The European respiratory journal",
+      "type": "publication",
+      "authors": [
+        "Borrelli A",
+        "Venturini A",
+        "Guidone D",
+        "De Santis M",
+        "Montemitro E",
+        "Alghisi F",
+        "Ciciriello F",
+        "Galietta LJV"
+      ],
+      "abstract": "Loss of cystic fibrosis transmembrane conductance regulator (CFTR) chloride channel function is the basic defect in cystic fibrosis (CF), a genetic disease that particularly affects the respiratory system, with bacterial infection and severe inflammation. People with CF carrying the most frequent mutation (F508del) or many types of missense mutations can be efficiently treated with drugs, named correctors and…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.05.723076",
+      "aliases": [
+        "epmc:PPR:PPR1211546",
+        "doi:10.64898/2026.05.05.723076"
+      ],
+      "title": "Reh1 is Required for Nonfunctional 25S RNA Decay",
+      "date": "2026-05-07",
+      "doi": "10.64898/2026.05.05.723076",
+      "url": "https://doi.org/10.64898/2026.05.05.723076",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Wang C",
+        "Sunder S",
+        "Johnson AW"
+      ],
+      "abstract": "25S nonfunctional RNA decay (NRD) eliminates 60S ribosomal subunits carrying inactivating mutations in the RNA. However, how cells identify defective subunits has not been described. We recently showed that the zinc-finger protein Reh1 is the last assembly factor to be released from a nascent 60S subunit. We now show that in yeast Reh1 is required for the degradation of 25S NRD substrates. 25S rRNAs carrying…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.02.722398",
+      "aliases": [
+        "doi:10.64898/2026.05.02.722398",
+        "epmc:PPR:PPR1212082"
+      ],
+      "title": "Distinct spatial organisation of Rho and RNA Polymerase in Salmonella cells",
+      "date": "2026-05-04",
+      "doi": "10.64898/2026.05.02.722398",
+      "url": "https://doi.org/10.64898/2026.05.02.722398",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Bossi L",
+        "Bars RL",
+        "Black JC",
+        "Buggiani J",
+        "Clerté C",
+        "Do TD",
+        "Margeat E",
+        "Boudvillain M",
+        "Figueroa-Bossi N"
+      ],
+      "abstract": "ABSTRACT Rho is a conserved, ATP-dependent RNA translocase that terminates transcription at hundreds of sites across bacterial genomes. Although the molecular mechanism of Rho-dependent termination is well characterized, its spatial interplay with RNA polymerase (RNAP) within bacterial cells remains elusive. To address this question, we constructed intragenic, in-frame fusions inserting mCherry or sfGFP 48 amino…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.1111/mmi.70093",
+          "type": "publication",
+          "url": "https://doi.org/10.1111/mmi.70093"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkag407",
+      "aliases": [
+        "epmc:MED:42087788",
+        "doi:10.1093/nar/gkag407"
+      ],
+      "title": "Omnivore RNA pyrophosphatase: a versatile enzyme that efficiently removes diverse protecting groups from the 5' end of RNA.",
+      "date": "2026-05-01",
+      "doi": "10.1093/nar/gkag407",
+      "url": "https://doi.org/10.1093/nar/gkag407",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Ingle S",
+        "Belasco JG"
+      ],
+      "abstract": "The 5' ends of messenger RNAs typically are shielded from ribonuclease attack by protecting groups of various kinds, such as a canonical or noncanonical cap or an oligophosphate, which must often be removed to enable laboratory analysis. However, the deprotecting enzymes that currently are commercially available have limitations with regard to the types of protecting groups that they are able to remove efficiently…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "belasco",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1158/1541-7786.mcr-26-0150",
+      "aliases": [
+        "epmc:MED:42076940",
+        "doi:10.1158/1541-7786.mcr-26-0150"
+      ],
+      "title": "Correction: NP-ALT, a Liposomal:Peptide Drug, Blocks p27Kip1 Phosphorylation to Induce Oxidative Stress, Necroptosis, and Regression in Therapy-Resistant Breast Cancer Cells.",
+      "date": "2026-05-01",
+      "doi": "10.1158/1541-7786.mcr-26-0150",
+      "url": "https://doi.org/10.1158/1541-7786.mcr-26-0150",
+      "venue": "Molecular cancer research : MCR",
+      "type": "publication",
+      "authors": [
+        "Jilishitz I",
+        "Quiñones JL",
+        "Patel P",
+        "Chen G",
+        "Pasetsky J",
+        "VanInwegen A",
+        "Schoninger S",
+        "Jogalekar MP",
+        "Tsiperson V",
+        "Yan L",
+        "Wu Y",
+        "Gottesman SRS",
+        "Somma J",
+        "Blain SW"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1158/1541-7786.mcr-26-0146",
+      "aliases": [
+        "epmc:MED:42076942",
+        "doi:10.1158/1541-7786.mcr-26-0146"
+      ],
+      "title": "Correction: Dual Inhibition of CDK4 and CDK2 via Targeting p27 Tyrosine Phosphorylation Induces a Potent and Durable Response in Breast Cancer Cells.",
+      "date": "2026-05-01",
+      "doi": "10.1158/1541-7786.mcr-26-0146",
+      "url": "https://doi.org/10.1158/1541-7786.mcr-26-0146",
+      "venue": "Molecular cancer research : MCR",
+      "type": "publication",
+      "authors": [
+        "Patel P",
+        "Tsiperson V",
+        "Gottesman SRS",
+        "Somma J",
+        "Blain SW"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.ard.2026.03.002",
+      "aliases": [
+        "epmc:MED:42031645",
+        "doi:10.1016/j.ard.2026.03.002"
+      ],
+      "title": "A pathogenic gut lipoglycan drives systemic thromboinflammation in lupus nephritis.",
+      "date": "2026-04-23",
+      "doi": "10.1016/j.ard.2026.03.002",
+      "url": "https://doi.org/10.1016/j.ard.2026.03.002",
+      "venue": "Annals of the rheumatic diseases",
+      "type": "publication",
+      "authors": [
+        "Amarnani A",
+        "Rivera CF",
+        "Cornwell M",
+        "Weinstein T",
+        "Azad Z",
+        "Gottesman SRS",
+        "Loomis C",
+        "Lee A",
+        "Ullah N",
+        "Prasad J",
+        "Yi M",
+        "Cooney L",
+        "Barnes BJ",
+        "Gisch N",
+        "Ruggles KV",
+        "Ramkhelawon B",
+        "Silverman GJ"
+      ],
+      "abstract": "ObjectivesThe gut microbiome plays a crucial role in regulating systemic immunity and has been implicated in several chronic inflammatory diseases. Intestinal expansions of Ruminococcus gnavus (RG), a dominant gut commensal, correlate with disease flares in lupus nephritis (LN), but the underlying mechanism remains unknown.MethodsIn a Pilot cohort of patients with biopsy-proven LN, subsetted by gut microbiota…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1007/s12223-026-01457-7",
+      "aliases": [
+        "epmc:MED:42008076",
+        "doi:10.1007/s12223-026-01457-7"
+      ],
+      "title": "Mesoporous and magnetic nanoparticle-based delivery of 1-hydroxyphenazine extracted from Pseudomonas aeruginosa enhances antimicrobial activity against different bacterial pathogens.",
+      "date": "2026-04-20",
+      "doi": "10.1007/s12223-026-01457-7",
+      "url": "https://doi.org/10.1007/s12223-026-01457-7",
+      "venue": "Folia microbiologica",
+      "type": "publication",
+      "authors": [
+        "El-Mongy MA",
+        "Abuelhaded K",
+        "Faraag AHI"
+      ],
+      "abstract": "Antimicrobial resistance (AMR) remains one of the most critical global health challenges, demanding innovative therapeutics beyond conventional antibiotics. In this study, Pseudomonas aeruginosa strain KAEH25, isolated from rhizospheric soil in Menoufia, Egypt, was identified as a potent producer of 1-hydroxyphenazine (1-HPZ), a redox-active phenazine derivative exhibiting broad-spectrum antimicrobial activity. The…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.04.06.716786",
+      "aliases": [
+        "epmc:PPR:PPR1216131",
+        "doi:10.64898/2026.04.06.716786"
+      ],
+      "title": "RNA polymerase inhibitors reveal active-site motions essential for the nucleotide-addition cycle",
+      "date": "2026-04-07",
+      "doi": "10.64898/2026.04.06.716786",
+      "url": "https://doi.org/10.64898/2026.04.06.716786",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Dhingra Y",
+        "Landick R",
+        "Campbell EA",
+        "Darst SA"
+      ],
+      "abstract": "ABSTRACT The nucleotide-addition cycle (NAC) of multi-subunit DNA-dependent RNA polymerases (RNAPs) involves coordinated conformational changes in conserved active-site structural elements, including the trigger loop (TL). The TL is open (unfolded) in most RNAP structures but can close (fold) in substrate-bound (post- or pre-translocated) states of the RNAP, promoting catalysis. TL closure has been associated with…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.1073/pnas.2609228123",
+          "type": "publication",
+          "url": "https://doi.org/10.1073/pnas.2609228123"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.jmb.2026.169773",
+      "aliases": [
+        "epmc:MED:41932493",
+        "doi:10.1016/j.jmb.2026.169773"
+      ],
+      "title": "RFA1 Inhibits Rifampicin-resistant RNA Polymerase by a Similar Mechanism as Rifampicin.",
+      "date": "2026-04-01",
+      "doi": "10.1016/j.jmb.2026.169773",
+      "url": "https://doi.org/10.1016/j.jmb.2026.169773",
+      "venue": "Journal of molecular biology",
+      "type": "publication",
+      "authors": [
+        "Saha S",
+        "Tewary A",
+        "Majumdar SG",
+        "Cabal MP",
+        "Mukhopadhyay J"
+      ],
+      "abstract": "The anti-tuberculosis agent rifampicin functions by binding to RNA polymerase (RNAP) around the active centre Mg2+ and sterically prevents the synthesis of RNA products greater than 2-3 nt in length. In the rifampicin-resistant TB strains, the amino acid residues at/near the rifampicin-binding site on RNAP are substituted by other residues. RFA1, a rifabutin analogue, shows activity against the rifampicin-resistant…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.jdcr.2026.03.053",
+      "aliases": [
+        "epmc:MED:42125077",
+        "doi:10.1016/j.jdcr.2026.03.053"
+      ],
+      "title": "Adenosine deaminase acting on RNA1 mutation in chilblain lupus treated with tofacitinib.",
+      "date": "2026-03-30",
+      "doi": "10.1016/j.jdcr.2026.03.053",
+      "url": "https://doi.org/10.1016/j.jdcr.2026.03.053",
+      "venue": "JAAD case reports",
+      "type": "publication",
+      "authors": [
+        "Velaoras AT",
+        "Iqbal S",
+        "Silberzweig A",
+        "Frasier K",
+        "Gottesman SP",
+        "Magro CM",
+        "Shaigany S"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1126/science.adv0134",
+      "aliases": [
+        "epmc:MED:41411413",
+        "doi:10.1126/science.adv0134"
+      ],
+      "title": "Chromatin buffers torsional stress during transcription.",
+      "date": "2026-03-26",
+      "doi": "10.1126/science.adv0134",
+      "url": "https://doi.org/10.1126/science.adv0134",
+      "venue": "Science (New York, N.Y.)",
+      "type": "publication",
+      "authors": [
+        "Qian J",
+        "Lubkowska L",
+        "Zhang S",
+        "Tan C",
+        "Hong Y",
+        "Jia X",
+        "Fulbright RM",
+        "Inman JT",
+        "Kay TM",
+        "Jeong J",
+        "Hauk G",
+        "Gotte D",
+        "Berger JM",
+        "Kashlev M",
+        "Wang MD"
+      ],
+      "abstract": "During eukaryotic transcription, RNA polymerase II (Pol II) must overcome nucleosome obstacles and, because of DNA's helical structure, must also rotate relative to DNA, which generates torsional stress. However, there is limited understanding of how Pol II transcribes through nucleosomes while supercoiling DNA. In this work, we determined that Pol II generates a torque of 9 piconewton-nanometers (pN·nm) alone and…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "kashlev",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.03.23.713837",
+      "aliases": [
+        "epmc:PPR:PPR1218186",
+        "doi:10.64898/2026.03.23.713837"
+      ],
+      "title": "RNase E resolves toxic condensates by counteracting phase separation of Type II RhlB helicases",
+      "date": "2026-03-25",
+      "doi": "10.64898/2026.03.23.713837",
+      "url": "https://doi.org/10.64898/2026.03.23.713837",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Stéphane H",
+        "Geiser J",
+        "Vadas O",
+        "Guex-Crosier S",
+        "Gonzalez D",
+        "Valentini M"
+      ],
+      "abstract": "In many Proteobacteria, the RNA helicase RhlB is a component of the RNA degradosome, a multi-protein complex involved in RNA processing and degradation. Within this complex, RhlB interacts with the scaffold endoribonuclease RNase E. In Escherichia coli , allosteric activation of RhlB by RNase E has defined the current paradigm for RhlB regulation. Here we identify a distinct clade of RhlB helicases, exemplified by…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.03.25.714103",
+      "aliases": [
+        "epmc:PPR:PPR1218184",
+        "doi:10.64898/2026.03.25.714103"
+      ],
+      "title": "Intrinsic features of the RNase E membrane targeting sequence specify RNA degradosome organisation and activity",
+      "date": "2026-03-25",
+      "doi": "10.64898/2026.03.25.714103",
+      "url": "https://doi.org/10.64898/2026.03.25.714103",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Geslain SAM",
+        "Allen GE",
+        "Geiser J",
+        "Redder P",
+        "Valentini M"
+      ],
+      "abstract": "In bacteria, transcription and RNA degradation are physically separated via segregation of the main ribonucleolytic machinery - the RNA degradosome - into phase-separated or membrane-anchored molecular assemblies driven by RNase E. Despite the widespread conservation of an amphipathic membrane anchor (MTS) in RNase E, the regulatory information embedded within this sequence and its biological importance remain…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1080/19490976.2026.2647532",
+      "aliases": [
+        "epmc:MED:41873832",
+        "doi:10.1080/19490976.2026.2647532"
+      ],
+      "title": "<i>Porphyromonas gingivalis</i> secreted factors drive epithelial-mesenchymal transition (EMT) through gingipains and an H<sub><b>2</b></sub>S-mediated bacterial defense system.",
+      "date": "2026-03-24",
+      "doi": "10.1080/19490976.2026.2647532",
+      "url": "https://doi.org/10.1080/19490976.2026.2647532",
+      "venue": "Gut microbes",
+      "type": "publication",
+      "authors": [
+        "Kazelnik M",
+        "Masri R",
+        "Caspi M",
+        "Wittenstein A",
+        "Tsarfaty I",
+        "Borenstein E",
+        "Caller T",
+        "Shatalin K",
+        "Nudler E",
+        "Rosin-Arbesfeld R"
+      ],
+      "abstract": "Dysbiosis of the gut microbiota is strongly associated with a wide range of pathologies, including various types of cancer. Porphyromonas gingivalis (P. gingivalis), an oral bacterium, is implicated in the development of colorectal cancer (CRC), and although the exact mechanisms by which P. gingivalis contributes to CRC remain unclear, and emerging evidence suggests that various bacterial elements are involved in…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "nudler",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.03.17.712431",
+      "aliases": [
+        "epmc:PPR:PPR1219240",
+        "doi:10.64898/2026.03.17.712431"
+      ],
+      "title": "Functional coupling between ribosomal RNA transcription and processing guided by stable transcription factor binding",
+      "date": "2026-03-18",
+      "doi": "10.64898/2026.03.17.712431",
+      "url": "https://doi.org/10.64898/2026.03.17.712431",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Chaban A",
+        "Qureshi NS",
+        "Duss O"
+      ],
+      "abstract": "Summary Coordinating ribosomal RNA (rRNA) transcription, folding and processing is essential for bacterial ribosome assembly. Yet, the molecular mechanisms underlying this coordination remain poorly understood. Particularly, whether the rRNA transcription antitermination complex (rrnTAC: NusA, NusG, NusB, NusE, S4, SuhB) orchestrates this coordination remains unclear. Here, we develop a suite of multi-color…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.crmeth.2026.101327",
+      "aliases": [
+        "epmc:MED:41825450",
+        "doi:10.1016/j.crmeth.2026.101327"
+      ],
+      "title": "A streamlined, nanopore-compatible 5PSeq protocol for rapid phenotypic antimicrobial sensitivity testing.",
+      "date": "2026-03-12",
+      "doi": "10.1016/j.crmeth.2026.101327",
+      "url": "https://doi.org/10.1016/j.crmeth.2026.101327",
+      "venue": "Cell reports methods",
+      "type": "publication",
+      "authors": [
+        "Liu H",
+        "Huch S",
+        "Hull R",
+        "Garcia FR",
+        "Nersisyan L",
+        "Yin X",
+        "Chen WH",
+        "Du J",
+        "Pelechano V"
+      ],
+      "abstract": "Antimicrobial resistance (AMR) poses a significant threat to public health. Rapid and accurate antimicrobial sensitivity testing is essential to guide effective treatment. Here, we present \"simplified 5PSeq\" (s5PSeq), a streamlined protocol for profiling 5' monophosphorylated (5'P) mRNA degradation intermediates that reflect ribosome dynamics in vivo. By capturing antibiotic-induced, context-specific ribosome…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1097/dad.0000000000003257",
+      "aliases": [
+        "epmc:MED:41785045",
+        "doi:10.1097/dad.0000000000003257"
+      ],
+      "title": "A Case of Lepromatous Leprosy: Role of Additional Special Stains in Diagnosis.",
+      "date": "2026-03-05",
+      "doi": "10.1097/dad.0000000000003257",
+      "url": "https://doi.org/10.1097/dad.0000000000003257",
+      "venue": "The American Journal of dermatopathology",
+      "type": "publication",
+      "authors": [
+        "Midgette B",
+        "Hwang J",
+        "Gottesman SP"
+      ],
+      "abstract": "AbstractLepromatous leprosy, more commonly seen in endemic areas, is a severe multi-bacillary granulomatous infection of the skin and peripheral nerves, which leads to facial disfigurement and digital auto-amputation. Although treatable with multidrug therapy, diagnosis and early intervention remains of paramount importance. The bacilli are strongly positive with Fite special stain, and to this day this stain…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41586-026-10178-3",
+      "aliases": [
+        "epmc:MED:41781609",
+        "doi:10.1038/s41586-026-10178-3"
+      ],
+      "title": "Structural basis of RNA-guided transcription by a dCas12f-σ<sup>E</sup>-RNAP complex.",
+      "date": "2026-03-04",
+      "doi": "10.1038/s41586-026-10178-3",
+      "url": "https://doi.org/10.1038/s41586-026-10178-3",
+      "venue": "Nature",
+      "type": "publication",
+      "authors": [
+        "Xiao R",
+        "Hoffmann FT",
+        "Xie D",
+        "Wiegand T",
+        "Palmieri AI",
+        "Sternberg SH",
+        "Chang L"
+      ],
+      "abstract": "In both natural and engineered biological systems, RNA-guided proteins have emerged as critical transcriptional regulators by modulating RNA polymerase (RNAP) and its associated factors1-3. In bacteria, diverse clades of repurposed TnpB and CRISPR-associated proteins repress gene expression by blocking transcription initiation or elongation, enabling non-canonical modes of regulatory control and adaptive…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.25251/27mhm173",
+      "aliases": [
+        "epmc:MED:42246339",
+        "doi:10.25251/27mhm173"
+      ],
+      "title": "Mindful approaches: Association between atopic dermatitis and autism spectrum disorder and use of visual storyboards.",
+      "date": "2026-03-02",
+      "doi": "10.25251/27mhm173",
+      "url": "https://doi.org/10.25251/27mhm173",
+      "venue": "Dermatology online journal",
+      "type": "publication",
+      "authors": [
+        "Mumber H",
+        "Strunk A",
+        "Kakwan M",
+        "Finelt N",
+        "Gottesman SP"
+      ],
+      "abstract": "This study compared the prevalence of atopic dermatitis (AD) in pediatric patients with autism spectrum disorder (ASD) versus controls and explored approaches to AD management in children with ASD. We conducted a cross-sectional analysis of the International Business Machines Explorys electronic medical records database in the United States from January 1, 2017, to December 31, 2019. The primary outcome was…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkag238",
+      "aliases": [
+        "doi:10.1093/nar/gkag238",
+        "epmc:MED:41873760"
+      ],
+      "title": "YqeK governs the acquisition and removal of nucleoside tetraphosphate caps in Firmicutes.",
+      "date": "2026-03-01",
+      "doi": "10.1093/nar/gkag238",
+      "url": "https://doi.org/10.1093/nar/gkag238",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Basu D",
+        "Ingle S",
+        "Luciano DJ",
+        "Belasco JG"
+      ],
+      "abstract": "Nucleoside tetraphosphate (Np4) caps have heretofore been reported in only one bacterial species: the model Gram-negative organism Escherichia coli, where RNAs acquire this epitranscriptomic modification during disulfide stress or when the dinucleoside tetraphosphate (Np4A) hydrolase ApaH is eliminated by mutation. Here, we show that caps of this kind also appear on RNA 5' ends in the prototypical Gram-positive…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "belasco",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        },
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/jb.00588-25",
+      "aliases": [
+        "epmc:MED:41738919",
+        "doi:10.1128/jb.00588-25"
+      ],
+      "title": "Mike Cashel: magic spot magician.",
+      "date": "2026-02-25",
+      "doi": "10.1128/jb.00588-25",
+      "url": "https://doi.org/10.1128/jb.00588-25",
+      "venue": "Journal of bacteriology",
+      "type": "publication",
+      "authors": [
+        "Hinton DM",
+        "Gottesman S"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.02.23.707533",
+      "aliases": [
+        "epmc:PPR:PPR1222504",
+        "doi:10.64898/2026.02.23.707533"
+      ],
+      "title": "Selective targeting of a histone-like silencer Sfx to the R6K conjugal transfer operon",
+      "date": "2026-02-24",
+      "doi": "10.64898/2026.02.23.707533",
+      "url": "https://doi.org/10.64898/2026.02.23.707533",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Wang B",
+        "Gupta R",
+        "Blaine N",
+        "Khitiri B",
+        "Jordan C",
+        "Molotievskiy N",
+        "Dunlap D",
+        "Finzi L",
+        "Artsimovitch I"
+      ],
+      "abstract": "ABSTRACT Conjugative plasmids drive bacterial evolution and antibiotic resistance spread, yet their gene expression must be silenced to protect the host. A histone-like protein H-NS represses many mobile and sedentary xenogenes but fails to silence the conjugal transfer vir operon of R6K, a prototype IncX plasmid. Instead, R6K encodes its own H-NS homolog, Sfx, to repress the vir operon. Here, we show that, unlike…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.1093/nar/gkag583",
+          "type": "publication",
+          "url": "https://doi.org/10.1093/nar/gkag583"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/jb.00441-25",
+      "aliases": [
+        "epmc:MED:41700894",
+        "doi:10.1128/jb.00441-25"
+      ],
+      "title": "Harnessing evolution: leveraging bacterial isoprenoid pathway diversity toward improved bioengineering strategies.",
+      "date": "2026-02-17",
+      "doi": "10.1128/jb.00441-25",
+      "url": "https://doi.org/10.1128/jb.00441-25",
+      "venue": "Journal of bacteriology",
+      "type": "publication",
+      "authors": [
+        "Qabar CM",
+        "Marshall BA",
+        "Landick R",
+        "Cox JS"
+      ],
+      "abstract": "Isoprenoids play vital roles in all domains of life, from beta-carotene in bacteria to heme in humans. Two distinct metabolic pathways have evolved to synthesize the critical precursor of all mature isoprenoids: the mevalonate (MEV) and the methylerythritol phosphate (MEP) pathways. Here, we quantify the extensive inter- and intra-genus heterogeneity in the usage of these two pathways with particular emphasis on…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41598-026-39491-7",
+      "aliases": [
+        "epmc:MED:41688635",
+        "doi:10.1038/s41598-026-39491-7"
+      ],
+      "title": "Structural modeling and docking analysis of canonical and novel resistance-associated missense mutations in Sudanese Escherichia coli.",
+      "date": "2026-02-13",
+      "doi": "10.1038/s41598-026-39491-7",
+      "url": "https://doi.org/10.1038/s41598-026-39491-7",
+      "venue": "Scientific reports",
+      "type": "publication",
+      "authors": [
+        "Sage EE",
+        "Ibrahim SAE",
+        "Firdaus-Raih M",
+        "Samhoon SOA",
+        "Mohamed AAM",
+        "Ahmed TME",
+        "Saadaldin MM",
+        "Suliman OH",
+        "Mohamed O",
+        "Mohamed SB",
+        "Ali QM"
+      ],
+      "abstract": "Multidrug-resistant Escherichia coli represents a growing public health challenge in low-resource settings, where therapeutic options and routine genomic surveillance remain limited. Here, we present a structural bioinformatics analysis of resistance-associated missense mutations identified in Sudanese E.coli clinical isolates. Using whole-genome sequencing data from 55 isolates, we performed an integrated in silico…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.synbio.2026.01.020",
+      "aliases": [
+        "epmc:MED:41717495",
+        "doi:10.1016/j.synbio.2026.01.020"
+      ],
+      "title": "Multi-omics analyses of evolved <i>Corynebacterium glutamicum</i> mutants reveal the molecular responses to formaldehyde stress.",
+      "date": "2026-02-10",
+      "doi": "10.1016/j.synbio.2026.01.020",
+      "url": "https://doi.org/10.1016/j.synbio.2026.01.020",
+      "venue": "Synthetic and systems biotechnology",
+      "type": "publication",
+      "authors": [
+        "Fan L",
+        "Cao Q",
+        "Zhang Z",
+        "Ni X",
+        "Lei Y",
+        "Shi T",
+        "Chen J",
+        "Zhang S",
+        "Zhou W",
+        "Wang Y",
+        "Zheng P",
+        "Sun J"
+      ],
+      "abstract": "Formaldehyde serves as a crucial intermediate metabolite during C1 compounds biotransformation. To optimize C1 utilization efficiency, it is essential to identify genes related to formaldehyde tolerance and enhance microbial resistance. Hence, we developed an evolved Corynebacterium glutamicum strain, FM-3, capable of withstanding 2.6 mM formaldehyde-a significant improvement over the parental strain. Integrated…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41467-026-69038-3",
+      "aliases": [
+        "epmc:MED:41634047",
+        "doi:10.1038/s41467-026-69038-3"
+      ],
+      "title": "The bacterial RNA polymerase-associated CarD protein couples promoter activity to DNA supercoiling.",
+      "date": "2026-02-03",
+      "doi": "10.1038/s41467-026-69038-3",
+      "url": "https://doi.org/10.1038/s41467-026-69038-3",
+      "venue": "Nature communications",
+      "type": "publication",
+      "authors": [
+        "Forrest D",
+        "Warman EA",
+        "Grainger DC"
+      ],
+      "abstract": "RNA polymerase (RNAP) must unwind duplex DNA prior to transcription initiation. In bacteria, unwinding starts at a DNA motif called the promoter -10 element. Specifically, non-template strand bases interact with RNAP to trigger the process. A protein called CarD can support -10 element opening in many microbes. Whilst this most often activates transcription, CarD may repress if the DNA open complex is too stable.…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.01.30.702899",
+      "aliases": [
+        "epmc:PPR:PPR1226758",
+        "doi:10.64898/2026.01.30.702899"
+      ],
+      "title": "ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements",
+      "date": "2026-02-02",
+      "doi": "10.64898/2026.01.30.702899",
+      "url": "https://doi.org/10.64898/2026.01.30.702899",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Xie W",
+        "Gowder M",
+        "Bazzano D",
+        "Shami AN",
+        "Pandey A",
+        "Frasca M",
+        "Paniker L",
+        "de Almeida LP",
+        "Bharati BK",
+        "Liang J",
+        "Tóth A",
+        "DeSantis M",
+        "Nandakumar J",
+        "Nudler E",
+        "Mosalaganti S",
+        "Pezza R",
+        "Cole F",
+        "Hammoud SS"
+      ],
+      "abstract": "Meiotic homolog pairing relies on programmed DNA recombination and large-scale chromosome movements, yet, how these genetic and mechanical events are coordinated remains unclear. ZCWPW1 is a histone reader that recognizes PRDM9-deposited chromatin marks. We identify an unexpected role for ZCWPW1 as a regulator of rapid prophase movements (RPMs). Using super-resolution imaging, we show that ZCWPW1 is strongly…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "nudler",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [
+        {
+          "id": "doi:10.1073/pnas.2533345123",
+          "type": "publication",
+          "url": "https://doi.org/10.1073/pnas.2533345123"
+        }
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkag200",
+      "aliases": [
+        "epmc:MED:41830327",
+        "doi:10.1093/nar/gkag200"
+      ],
+      "title": "Mycobacterium tuberculosis MutT4/RppH is an RNA pyrophosphohydrolase that forms condensate-like bodies and impacts mRNA degradation.",
+      "date": "2026-02-01",
+      "doi": "10.1093/nar/gkag200",
+      "url": "https://doi.org/10.1093/nar/gkag200",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Cafiero JH",
+        "Xiao J",
+        "Lepori I",
+        "Rapiejko AR",
+        "Reddy M",
+        "Ibitoye OI",
+        "Roberts LA",
+        "Sacchettini JC",
+        "Siegrist MS",
+        "Shell SS"
+      ],
+      "abstract": "Bacterial adaptation to stress involves changes in transcription and messenger RNA (mRNA) degradation. In Escherichia coli, the Nudix hydrolase RppH initiates mRNA degradation by removing pyrophosphate from mRNA 5'-ends, converting 5'-triphosphates to 5'-monophosphates. We aimed to identify the RppH homolog in the globally important pathogen Mycobacterium tuberculosis (Mtb). We identified the protein encoded by…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1099/mic.0.001667",
+      "aliases": [
+        "epmc:MED:41686857",
+        "doi:10.1099/mic.0.001667"
+      ],
+      "title": "Microbial Primer: Bacterial DNA supercoiling.",
+      "date": "2026-02-01",
+      "doi": "10.1099/mic.0.001667",
+      "url": "https://doi.org/10.1099/mic.0.001667",
+      "venue": "Microbiology (Reading, England)",
+      "type": "publication",
+      "authors": [
+        "Dorman CJ"
+      ],
+      "abstract": "DNA in most bacterial cells is maintained in an underwound state. The DNA double helix responds to underwinding by adopting a minimum energy conformation through the supercoiling of the duplex, the formation of local single-stranded bubbles or a combination of both. This Microbiology Primer summarizes the key topological features of DNA and describes the topoisomerase enzymes that manage bacterial DNA topology. The…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.molcel.2026.01.028",
+      "aliases": [
+        "epmc:MED:41720075",
+        "doi:10.1016/j.molcel.2026.01.028"
+      ],
+      "title": "Cell-free genomics reveals fundamental regulatory principles of the Mycobacterium tuberculosis transcription cycle.",
+      "date": "2026-02-01",
+      "doi": "10.1016/j.molcel.2026.01.028",
+      "url": "https://doi.org/10.1016/j.molcel.2026.01.028",
+      "venue": "Molecular cell",
+      "type": "publication",
+      "authors": [
+        "Froom R",
+        "Wolfe MB",
+        "Eckartt KN",
+        "Mooney RA",
+        "Delbeau M",
+        "Lilic M",
+        "Jaramillo Cartagena A",
+        "Rock JM",
+        "Darst SA",
+        "Landick R",
+        "Campbell EA"
+      ],
+      "abstract": "Tiers of gene regulation govern cellular life. The intrinsic activities of RNA polymerase (RNAP) constitute a primary tier, while direct modulation by accessory transcription factors (TFs) constitutes a secondary tier. Cellular signaling cascades and feedback loops generate tertiary and higher-order tiers. Dissecting gene regulation requires distinguishing direct TF targets at the genome scale from indirect network…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "landick",
+          "kind": "author",
+          "method": "name",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1371/journal.pcbi.1013898",
+      "aliases": [
+        "epmc:MED:41592128",
+        "doi:10.1371/journal.pcbi.1013898"
+      ],
+      "title": "Abundant positively-charged proteins underlie JCVI-Syn3A's expanded nucleoid and ribosome distribution.",
+      "date": "2026-01-27",
+      "doi": "10.1371/journal.pcbi.1013898",
+      "url": "https://doi.org/10.1371/journal.pcbi.1013898",
+      "venue": "PLoS computational biology",
+      "type": "publication",
+      "authors": [
+        "Roure G",
+        "Sivasankar VS",
+        "Zia RN"
+      ],
+      "abstract": "Nucleoid compaction in bacteria is commonly attributed to cytoplasmic crowding, DNA supercoiling, and nucleoid-associated proteins (NAPs). In most bacterial species, including E. coli, these effects condense the chromosome into a subcellular region and largely exclude ribosomes to the surrounding cytoplasm. In contrast, many Mycoplasma-including the Mycoplasma-derived synthetic cell JCVI-Syn3A-exhibit a…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "topology",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.01.23.701399",
+      "aliases": [
+        "doi:10.64898/2026.01.23.701399",
+        "epmc:PPR:PPR1227951"
+      ],
+      "title": "Escherichia coli transcription factors RapA and SspA play opposing roles in tolerance to replication/ transcription conflicts after DNA damage",
+      "date": "2026-01-24",
+      "doi": "10.64898/2026.01.23.701399",
+      "url": "https://doi.org/10.64898/2026.01.23.701399",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Sass TH",
+        "Dominguez ED",
+        "Lovett ST"
+      ],
+      "abstract": "ABSTRACT The ability to clear transcription complexes from DNA is especially important after DNA damage that produces replication stress. Using the bacterium E. coli, we show here that mutations in RNA polymerase that reduce termination, inhibitors of Rho-dependent termination, and inversion of a highly transcribed ribosomal RNA operon both enhance sensitivity to the quinolone ciprofloxacin (CPX); and identify two…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/bs.ctdb.2026.01.001",
+      "aliases": [
+        "epmc:MED:42097817",
+        "doi:10.1016/bs.ctdb.2026.01.001"
+      ],
+      "title": "Protein synthesis during mouse spermatogenesis.",
+      "date": "2026-01-22",
+      "doi": "10.1016/bs.ctdb.2026.01.001",
+      "url": "https://doi.org/10.1016/bs.ctdb.2026.01.001",
+      "venue": "Current topics in developmental biology",
+      "type": "publication",
+      "authors": [
+        "Yang L",
+        "Hou K",
+        "Lee TL",
+        "Qi H"
+      ],
+      "abstract": "Spermatogenesis is composed of three consecutive stages, mitosis, meiosis and spermiogenesis, during which spermatogenic cells undergo continuous molecular and cellular transformation. Regulation of gene expression has been underlying major molecular mechanisms that govern the progressive cell fate determination during spermatogenesis. Besides epigenetic and transcriptional controls, the un-coupled transcription and…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1111/mmi.70051",
+      "aliases": [
+        "epmc:MED:41559857",
+        "doi:10.1111/mmi.70051"
+      ],
+      "title": "Rop-Mediated Suppression of RpoS Production Increases Resistance to Nitric Oxide.",
+      "date": "2026-01-20",
+      "doi": "10.1111/mmi.70051",
+      "url": "https://doi.org/10.1111/mmi.70051",
+      "venue": "Molecular microbiology",
+      "type": "publication",
+      "authors": [
+        "Shimizu T",
+        "Suzuki S",
+        "Fukumoto I",
+        "Hamabata T"
+      ],
+      "abstract": "We identified the RNA-binding protein Rop, encoded on the pOSAK1 plasmid of enterohaemorrhagic Escherichia coli (EHEC), as a novel factor that enhances nitric oxide (NO) resistance, although it has previously been reported to regulate plasmid copy number. The Rop-induced increase in NO resistance was significantly reduced in several small noncoding RNA (sRNA) gene-deficient EHEC mutants. Among these sRNAs, DsrA,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1261/rna.080735.125",
+      "aliases": [
+        "epmc:MED:41271433",
+        "doi:10.1261/rna.080735.125"
+      ],
+      "title": "A <i>Mycobacterium tuberculosis</i> Mbox controls a conserved, small upstream ORF via a translational expression platform and Rho-dependent termination of transcription.",
+      "date": "2026-01-16",
+      "doi": "10.1261/rna.080735.125",
+      "url": "https://doi.org/10.1261/rna.080735.125",
+      "venue": "RNA (New York, N.Y.)",
+      "type": "publication",
+      "authors": [
+        "D'Halluin A",
+        "Kipkorir T",
+        "Hubert C",
+        "Barker D",
+        "Arnvig KB"
+      ],
+      "abstract": "Magnesium is vital for bacterial survival, and its homeostasis is tightly regulated. Intracellular pathogens like Mycobacterium tuberculosis (Mtb) often face host-mediated magnesium limitation, which can be counteracted by upregulating the expression of Mg2+ transporters. This upregulation may be via Mg2+-sensing regulatory RNA such as the Bacillus subtilis ykoK Mbox riboswitch, which acts as a transcriptional…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1111/febs.70396",
+      "aliases": [
+        "epmc:MED:41518044",
+        "doi:10.1111/febs.70396"
+      ],
+      "title": "Bridging the gap: When transcription meets translation.",
+      "date": "2026-01-10",
+      "doi": "10.1111/febs.70396",
+      "url": "https://doi.org/10.1111/febs.70396",
+      "venue": "The FEBS journal",
+      "type": "publication",
+      "authors": [
+        "Rahil H",
+        "Weixlbaumer A"
+      ],
+      "abstract": "Recruitment of the small ribosomal subunit (30S) to messenger RNA (mRNA) marks a key step in bacterial translation initiation. Recruitment begins with a 30S standby site binding single-stranded mRNA regions at or near the translation initiation region (TIR). Subsequently, the mRNA is accommodated into the 30S mRNA binding channel to initiate translation. An essential part of accommodation is the recognition and…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkag001",
+      "aliases": [
+        "epmc:MED:41533562",
+        "doi:10.1093/nar/gkag001"
+      ],
+      "title": "Single-molecule experiments reveal NusG displaces transcription initiation factor σ70 from mature elongation complexes.",
+      "date": "2026-01-01",
+      "doi": "10.1093/nar/gkag001",
+      "url": "https://doi.org/10.1093/nar/gkag001",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Mukherjee P",
+        "Alim S",
+        "Shahu S",
+        "Mondal S",
+        "Chattopadhyay K",
+        "Ganji M",
+        "Mazumder A"
+      ],
+      "abstract": "The Escherichia coli transcription initiation factor σ70 was long believed to dissociate from RNA polymerase after promoter escape, following synthesis of short ~9-11 nt RNAs. However, recent evidence indicates σ70 is retained in elongation complexes (ECs), where it enhances pausing-implying that stochastic or factor-mediated displacement is required for processive elongation. Using fluorescence correlation…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1097/dad.0000000000003105",
+      "aliases": [
+        "epmc:MED:41459826",
+        "doi:10.1097/dad.0000000000003105"
+      ],
+      "title": "Scaly Erythematous Cutaneous Eruption in a 70-Year-Old Woman With a History of Ovarian Cancer: Challenge.",
+      "date": "2026-01-01",
+      "doi": "10.1097/dad.0000000000003105",
+      "url": "https://doi.org/10.1097/dad.0000000000003105",
+      "venue": "The American Journal of dermatopathology",
+      "type": "publication",
+      "authors": [
+        "Frasier K",
+        "Alloo A",
+        "Gottesman SP"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1097/dad.0000000000003106",
+      "aliases": [
+        "epmc:MED:41459821",
+        "doi:10.1097/dad.0000000000003106"
+      ],
+      "title": "Scaly Erythematous Cutaneous Eruption in a 70-Year-Old Woman With a History of Ovarian Cancer: Answer.",
+      "date": "2026-01-01",
+      "doi": "10.1097/dad.0000000000003106",
+      "url": "https://doi.org/10.1097/dad.0000000000003106",
+      "venue": "The American Journal of dermatopathology",
+      "type": "publication",
+      "authors": [
+        "Frasier K",
+        "Alloo A",
+        "Gottesman SP"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gottesman",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1007/978-3-032-26629-3_8",
+      "aliases": [
+        "epmc:MED:42334542",
+        "doi:10.1007/978-3-032-26629-3_8"
+      ],
+      "title": "Regulation of the Anti-termination RNA Transcription Complex by Lon-Mediated Lambda N Degradation.",
+      "date": "2026-01-01",
+      "doi": "10.1007/978-3-032-26629-3_8",
+      "url": "https://doi.org/10.1007/978-3-032-26629-3_8",
+      "venue": "Advances in experimental medicine and biology",
+      "type": "publication",
+      "authors": [
+        "Castro M",
+        "Lee S",
+        "Lee I"
+      ],
+      "abstract": "The lambda N protein (λN) is an intrinsically unstructured protein functioning to mediate anti-termination transcription of lambda phage RNA during the infection of Escherichia coli (E. coli) host by interacting with the host's macromolecular transcription machinery. In E. coli host, λN is primarily turned over by the ATP-dependent protease Lon. While it has been demonstrated that Escherichia coli Lon (ELon) readily…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5304-3_18",
+      "aliases": [
+        "epmc:MED:42420738",
+        "doi:10.1007/978-1-0716-5304-3_18"
+      ],
+      "title": "Gene Expression Across Growth Stages (GEAGS): Modeling Circuit Dynamics in Batch Cultures.",
+      "date": "2026-01-01",
+      "doi": "10.1007/978-1-0716-5304-3_18",
+      "url": "https://doi.org/10.1007/978-1-0716-5304-3_18",
+      "venue": "Methods in molecular biology (Clifton, N.J.)",
+      "type": "publication",
+      "authors": [
+        "Hu CY",
+        "Namboothiri HR"
+      ],
+      "abstract": "The dynamics of recombinant gene expression in bacterial systems are often modeled under the assumption of constant growth. However, most synthetic gene circuit assays are performed in enclosed batch cultures, where nutrient depletion and physiological transitions from exponential to stationary phase substantially influence transcription, translation, mRNA degradation, and protein dilution. This chapter introduces…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkaf1459",
+      "aliases": [
+        "epmc:MED:41505100",
+        "doi:10.1093/nar/gkaf1459"
+      ],
+      "title": "Differential association of primary and alternative σ factors with RNA polymerase of Mycobacterium tuberculosis during transcription elongation.",
+      "date": "2026-01-01",
+      "doi": "10.1093/nar/gkaf1459",
+      "url": "https://doi.org/10.1093/nar/gkaf1459",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Hazra N",
+        "Mukhopadhyay J"
+      ],
+      "abstract": "In response to environmental cues, bacteria alter gene expression by switching σ factor(s) that recognize a specific set of promoters. This 'σ-cycle', in which σ binds to RNA polymerase (RNAP) to initiate transcription and is released during transcription elongation, is thought to be an essential step for σ-switching. Studies in Escherichia coli provide evidence that σ70 is stochastically released from the…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41586-025-09780-8",
+      "aliases": [
+        "epmc:MED:41388205",
+        "doi:10.1038/s41586-025-09780-8"
+      ],
+      "title": "Author Correction: Unravelling cysteine-deficiency-associated rapid weight loss.",
+      "date": "2026-01-01",
+      "doi": "10.1038/s41586-025-09780-8",
+      "url": "https://doi.org/10.1038/s41586-025-09780-8",
+      "venue": "Nature",
+      "type": "publication",
+      "authors": [
+        "Varghese A",
+        "Gusarov I",
+        "Gamallo-Lana B",
+        "Dolgonos D",
+        "Mankan Y",
+        "Shamovsky I",
+        "Phan M",
+        "Jones R",
+        "Gomez-Jenkins M",
+        "White E",
+        "Wang R",
+        "Jones DR",
+        "Papagiannakopoulos T",
+        "Pacold ME",
+        "Mar AC",
+        "Littman DR",
+        "Nudler E"
+      ],
+      "abstract": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "nudler",
+          "kind": "author",
+          "method": "name",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2025.12.25.696493",
+      "aliases": [
+        "epmc:PPR:PPR1229686",
+        "doi:10.64898/2025.12.25.696493"
+      ],
+      "title": "Intrinsic RNA hairpin-mediated transcription termination at high temperature in Thermus aquaticus",
+      "date": "2025-12-25",
+      "doi": "10.64898/2025.12.25.696493",
+      "url": "https://doi.org/10.64898/2025.12.25.696493",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Bailey NP",
+        "Riaz-Bradley A",
+        "Yuzenkova Y"
+      ],
+      "abstract": "ABSTRACT Transcription termination establishes gene boundaries and limits regulatory interference. In bacteria, intrinsic termination, mediated by an RNA hairpin followed by a polyuridine tract (polyU), is a principal mechanism. Because RNA secondary structures are destabilized at high temperature, whether intrinsic termination functions effectively in thermophiles has been uncertain. We mapped RNA 3′ termini…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    }
+  ]
+}

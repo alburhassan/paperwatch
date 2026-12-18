@@ -91,5 +91,7 @@
       "name": "DNA topology",
       "query": "TITLE_ABS:(\"DNA supercoiling\" OR topoisomerase) AND TITLE_ABS:(transcription OR \"RNA polymerase\") AND TITLE_ABS:(bacterial OR \"Escherichia coli\")"
     }
-  ]
+  ],
+  "repository_url": "https://github.com/alburhassan/paperwatch",
+  "site_url": "https://alburhassan.github.io/paperwatch"
 }
