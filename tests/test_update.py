@@ -109,7 +109,7 @@ class TestUpdate(unittest.TestCase):
     def test_config(self):
         config=json.loads((u.ROOT/"watchlist.json").read_text())
         u.validate(config)
-        sself.assertEqual(
+        self.assertEqual(
             u.make_epmc_query({"europe_pmc_query": 'AUTH:"Landick R"'}),
             'AUTH:"Landick R"'
         )
