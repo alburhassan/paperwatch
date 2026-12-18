@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Track publications and preprints from your research watchlist.">
+  <title>Paperwatch — Research feed</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Paperwatch RSS" href="feed.xml">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to feed</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo" aria-hidden="true">P<span>.</span></span><div><strong id="brand-name">Paperwatch</strong><span>Publication tracker</span></div></div>
+      <div class="sidebar-block">
+        <div class="nav-label">Library</div>
+        <nav id="nav" aria-label="Paper views">
+          <button class="nav-item active" data-view="all"><span class="nav-icon">▤</span> All papers <span class="nav-count" data-count="all">0</span></button>
+          <button class="nav-item" data-view="unread"><span class="nav-icon">◉</span> Unread <span class="nav-count" data-count="unread">0</span></button>
+          <button class="nav-item" data-view="saved"><span class="nav-icon">☆</span> Saved <span class="nav-count" data-count="saved">0</span></button>
+          <button class="nav-item" data-view="preprints"><span class="nav-icon">◇</span> Preprints <span class="nav-count" data-count="preprints">0</span></button>
+          <button class="nav-item" data-view="following"><span class="nav-icon">◎</span> Following <span class="nav-count" data-count="following">0</span></button>
+          <button class="nav-item" data-view="topics"><span class="nav-icon">#</span> Topics <span class="nav-count" data-count="topics">0</span></button>
+        </nav>
+      </div>
+      <div class="sidebar-block watches">
+        <div class="nav-label">Watchlist <button class="icon-button mini" id="open-config" title="Manage watchlist" aria-label="Manage watchlist">⚙</button></div>
+        <div id="watch-nav"></div>
+      </div>
+      <div class="sidebar-bottom">
+        <a class="rss-link" href="feed.xml" target="_blank" rel="noopener"><span class="rss-mark">◔</span> Subscribe via RSS <span aria-hidden="true">↗</span></a>
+        <button class="theme-button" id="theme" type="button">◐ &nbsp; Switch appearance</button>
+        <div class="data-credit">Data: Europe PMC · OpenAlex (optional)</div>
+      </div>
+    </aside>
+    <main id="main">
+      <div class="topbar"><button id="mobile-menu" class="button mobile-menu" type="button" aria-label="Toggle navigation">☰</button><span class="crumb">Research feed <span>/</span> <b id="crumb">All papers</b></span><span class="status" id="status"><span class="status-dot"></span> Not yet synced</span></div>
+      <section class="head">
+        <div><h1 id="heading">Latest papers</h1><p class="subtitle" id="subtitle">Publications and preprints from the researchers and topics you follow.</p></div>
+        <div class="header-actions"><button class="button" id="config-button">Manage watchlist</button><a class="button primary" href="feed.xml" target="_blank" rel="noopener">RSS feed <span>↗</span></a></div>
+      </section>
+      <div class="metrics" aria-label="Feed overview">
+        <button class="metric" data-metric="unread"><span>Unread papers</span><strong id="metric-unread">—</strong><small>In your feed</small></button>
+        <button class="metric" data-metric="recent"><span>Published this week</span><strong id="metric-new">—</strong><small>Past 7 days</small></button>
+        <button class="metric" data-metric="preprints"><span>Preprints</span><strong id="metric-preprints">—</strong><small>Preprint records</small></button>
+        <button class="metric" id="metric-watch"><span>Following</span><strong id="metric-authors">—</strong><small id="metric-topic-detail">Authors · topics</small></button>
+      </div>
+      <div id="notice" class="notice" hidden></div>
+      <section class="feed" aria-label="Publication feed">
+        <div class="toolbar">
+          <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search titles, authors, journals…" aria-label="Search papers"></label>
+          <div class="sort-wrap"><label class="sr-only" for="sort">Sort papers</label><select id="sort"><option value="date">Newest published</option><option value="discovery">Recently discovered</option><option value="title">Title A–Z</option><option value="oldest">Oldest published</option></select></div>
+        </div>
+        <div class="filters">
+          <label><span>Type</span><select id="type"><option value="">All types</option><option value="publication">Publications</option><option value="preprint">Preprints</option></select></label>
+          <label><span>Time range</span><select id="range"><option value="">All dates</option><option value="7">Past 7 days</option><option value="30">Past 30 days</option><option value="90">Past 90 days</option><option value="365">Past year</option></select></label>
+          <label><span>Author</span><select id="author"><option value="">All tracked authors</option></select></label>
+          <label><span>Author position</span><select id="position"><option value="">Any position</option><option value="first">First / sole</option><option value="last">Last / sole</option><option value="middle">Middle</option></select></label>
+          <label><span>Topic</span><select id="topic"><option value="">All topics</option></select></label>
+          <button id="clear" class="text-button">Clear filters</button>
+        </div>
+        <div class="results-bar"><div id="result-count" role="status" aria-live="polite">Loading papers…</div><div class="results-actions"><button class="text-button" id="mark-all">Mark results read</button><button id="csv" class="button small">CSV ↓</button><button id="bib" class="button small">BibTeX ↓</button></div></div>
+        <div id="papers"></div>
+        <button id="load-more" class="button more" hidden>Show more papers</button>
+      </section>
+      <footer>Paperwatch · <a href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a> · <a href="https://openalex.org/" target="_blank" rel="noopener">OpenAlex</a> · <span id="foot-status">Awaiting first sync</span></footer>
+    </main>
+  </div>
+  <dialog id="config-dialog">
+    <div class="dialog-head"><div><h2>Manage watchlist</h2><p>Track the people and research topics that matter to you.</p></div><button class="icon-button" id="close-config" aria-label="Close watchlist">×</button></div>
+    <div id="config-content"></div>
+    <div class="dialog-foot"><button class="button" id="download-config">Download watchlist JSON</button><a class="button primary" id="edit-config" href="https://github.com/" target="_blank" rel="noopener" hidden>Edit on GitHub ↗</a></div>
+  </dialog>
+  <noscript>JavaScript is required for the interactive dashboard. You can still subscribe to <a href="feed.xml">the RSS feed</a>.</noscript>
+</body>
+</html>

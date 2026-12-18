@@ -1,0 +1,95 @@
+{
+  "site_title": "Paperwatch",
+  "lookback_days": 365,
+  "retention_days": 730,
+  "max_pages_per_query": 4,
+  "authors": [
+    {
+      "id": "landick",
+      "name": "Robert Landick",
+      "group": "Transcription & termination",
+      "surname": "Landick",
+      "initials": "R",
+      "europe_pmc_query": "AUTH:\"Landick R\"",
+      "openalex_id": "",
+      "orcid": ""
+    },
+    {
+      "id": "nudler",
+      "name": "Evgeny Nudler",
+      "group": "Transcription & termination",
+      "surname": "Nudler",
+      "initials": "E",
+      "europe_pmc_query": "AUTH:\"Nudler E\"",
+      "openalex_id": "",
+      "orcid": ""
+    },
+    {
+      "id": "jin",
+      "name": "Ding Jun Jin",
+      "group": "Transcription & termination",
+      "surname": "Jin",
+      "initials": "DJ",
+      "europe_pmc_query": "AUTH:\"Jin DJ\"",
+      "openalex_id": "",
+      "orcid": ""
+    },
+    {
+      "id": "belasco",
+      "name": "Joel G. Belasco",
+      "group": "RNA stability & decay",
+      "surname": "Belasco",
+      "initials": "JG",
+      "europe_pmc_query": "AUTH:\"Belasco JG\"",
+      "openalex_id": "",
+      "orcid": ""
+    },
+    {
+      "id": "gottesman",
+      "name": "Susan Gottesman",
+      "group": "RNA stability & decay",
+      "surname": "Gottesman",
+      "initials": "S",
+      "europe_pmc_query": "AUTH:\"Gottesman S\"",
+      "openalex_id": "",
+      "orcid": ""
+    },
+    {
+      "id": "kashlev",
+      "name": "Mikhail Kashlev",
+      "group": "Transcription & termination",
+      "surname": "Kashlev",
+      "initials": "M",
+      "europe_pmc_query": "AUTH:\"Kashlev M\"",
+      "openalex_id": "",
+      "orcid": ""
+    }
+  ],
+  "topics": [
+    {
+      "id": "rho",
+      "name": "Rho termination",
+      "query": "TITLE_ABS:(\"Rho-dependent termination\" OR \"Rho factor\" OR \"transcription termination factor Rho\")"
+    },
+    {
+      "id": "coupling",
+      "name": "Transcription–translation coupling",
+      "query": "TITLE_ABS:(\"transcription-translation coupling\" OR expressome OR \"coupled transcription and translation\")"
+    },
+    {
+      "id": "rnase",
+      "name": "Bacterial RNA decay",
+      "query": "TITLE_ABS:(\"RNase E\" OR \"mRNA degradation\" OR \"RNA decay\") AND TITLE_ABS:(\"Escherichia coli\" OR \"E. coli\" OR bacterial)"
+    },
+    {
+      "id": "rnap",
+      "name": "RNAP dynamics",
+      "query": "TITLE_ABS:(\"RNA polymerase\" OR RNAP) AND TITLE_ABS:(\"Escherichia coli\" OR bacterial) AND TITLE_ABS:(elongation OR pausing OR termination)"
+    },
+    {
+      "id": "topology",
+      "name": "DNA topology",
+      "query": "TITLE_ABS:(\"DNA supercoiling\" OR topoisomerase) AND TITLE_ABS:(transcription OR \"RNA polymerase\") AND TITLE_ABS:(bacterial OR \"Escherichia coli\")"
+    }
+  ]
+}
