@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:54:45.315637+00:00",
-  "last_success_at": "2026-12-18T17:54:45.315637+00:00",
-  "queries_successful": 11,
-  "queries_attempted": 11,
+  "updated_at": "2026-12-18T18:11:39.108893+00:00",
+  "last_success_at": "2026-12-18T18:11:39.108893+00:00",
+  "queries_successful": 20,
+  "queries_attempted": 20,
   "warnings": [],
   "papers": [
     {
@@ -146,6 +146,12 @@
         "Europe PMC"
       ],
       "matches": [
+        {
+          "id": "shixin-liu",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        },
         {
           "id": "rnap",
           "kind": "topic",
@@ -460,6 +466,37 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1063/5.0358810",
+      "aliases": [
+        "epmc:MED:43196558",
+        "doi:10.1063/5.0358810"
+      ],
+      "title": "Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit.",
+      "date": "2026-12-01",
+      "doi": "10.1063/5.0358810",
+      "url": "https://doi.org/10.1063/5.0358810",
+      "venue": "The Journal of chemical physics",
+      "type": "publication",
+      "authors": [
+        "Li X",
+        "Chou T"
+      ],
+      "abstract": "In many canonical biophysical and biochemical contexts, complex diffusing DNA-binding proteins undergoing nonspecific adsorption and desorption can exist in different conformational states. Equilibrium binding theories and kinetic models of competing ligands provide a basis for describing these systems. Coupling the internal conformational kinetics of bound proteins to exclusion and diffusion requires tracking both…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "chou",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
         }
       ],
       "related": [],
@@ -867,6 +904,39 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1021/acs.bioconjchem.6c00355",
+      "aliases": [
+        "epmc:MED:43046841",
+        "doi:10.1021/acs.bioconjchem.6c00355"
+      ],
+      "title": "Digestion and Orthogonal Click Conjugation Enables Nanopore Reading of Proteins.",
+      "date": "2026-11-01",
+      "doi": "10.1021/acs.bioconjchem.6c00355",
+      "url": "https://doi.org/10.1021/acs.bioconjchem.6c00355",
+      "venue": "Bioconjugate chemistry",
+      "type": "publication",
+      "authors": [
+        "van de Sande JW",
+        "Chen X",
+        "Dekker C",
+        "Albada B"
+      ],
+      "abstract": "Accurate characterization of bioactive peptides and proteins is needed to fully understand the origin of their activity. Nanopore reading enables polypeptide characterization at the single-molecule level. Here we describe a digestion-ligation method based on readily available reagents and benchtop equipment to convert peptides and proteins into DNA-peptide-DNA conjugates that can be analyzed by nanopores.…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.1093/jb/mvag077",
       "aliases": [
         "doi:10.1093/jb/mvag077",
@@ -891,6 +961,38 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.10.26.761753",
+      "aliases": [
+        "epmc:PPR:PPR1351771",
+        "doi:10.64898/2026.10.26.761753"
+      ],
+      "title": "Intercalator effects on DNA loop extrusion by SMC proteins",
+      "date": "2026-10-26",
+      "doi": "10.64898/2026.10.26.761753",
+      "url": "https://doi.org/10.64898/2026.10.26.761753",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Analikwu BT",
+        "van der Torre J",
+        "Dekker C"
+      ],
+      "abstract": "Intercalating dyes are widely used to visualize DNA in single-molecule experiments, but their effects on DNA-processing proteins remain incompletely characterized. Here, we study the effects of intercalators on DNA loop extrusion by SMC complexes. Intercalating dyes become fluorescent upon DNA binding, enabling direct visualization of extruded DNA loops. As dye intercalation alters the biophysical properties of DNA…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
         }
       ],
       "related": [],
@@ -959,6 +1061,38 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.10.14.759229",
+      "aliases": [
+        "epmc:PPR:PPR1344242",
+        "doi:10.64898/2026.10.14.759229"
+      ],
+      "title": "Resolving functional mRNA units clarifies the decay landscape of the bacterial transcriptome",
+      "date": "2026-10-16",
+      "doi": "10.64898/2026.10.14.759229",
+      "url": "https://doi.org/10.64898/2026.10.14.759229",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "LeBlanc HJ",
+        "Tien MZ",
+        "Li G"
+      ],
+      "abstract": "The lifetime of an mRNA is a critical determinant of protein output. In bacteria, mRNA decay is commonly assayed by arresting transcription and quantifying the remaining transcripts. However, the resulting decay time-courses often deviate from first-order kinetics, suggesting a fundamental gap in our understanding of mRNA turnover. Here, we demonstrate that this kinetic inconsistency arises from the prevalence of…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gene-wei-li",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
         }
       ],
       "related": [],
@@ -1071,6 +1205,81 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.10.09.757949",
+      "aliases": [
+        "epmc:PPR:PPR1338941",
+        "doi:10.64898/2026.10.09.757949"
+      ],
+      "title": "EF-P-resolved ribosome stalling and collision trigger Rae1-mediated mRNA decay",
+      "date": "2026-10-10",
+      "doi": "10.64898/2026.10.09.757949",
+      "url": "https://doi.org/10.64898/2026.10.09.757949",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "D’Halluin A",
+        "LeBlanc HJ",
+        "Gilet L",
+        "Kazan R",
+        "Tisné C",
+        "Li G",
+        "Condon C",
+        "Braun F"
+      ],
+      "abstract": "Ribosome stalling compromises proteome integrity and cellular fitness, and requires efficient mechanisms to eliminate problematic mRNAs and rescue blocked ribosomes. We previously identified Rae1 as an endoribonuclease that cleaves mRNAs at the tail end of stalled ribosomes to promote mRNA degradation in Bacillus subtilis . Here, we show that Rae1 has a broader role in the quality control of mRNAs that encounter…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gene-wei-li",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.10.09.757888",
+      "aliases": [
+        "epmc:PPR:PPR1338430",
+        "doi:10.64898/2026.10.09.757888"
+      ],
+      "title": "A modular DNA toolkit for single-molecule biophysics",
+      "date": "2026-10-10",
+      "doi": "10.64898/2026.10.09.757888",
+      "url": "https://doi.org/10.64898/2026.10.09.757888",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "van der Torre J",
+        "Barth R",
+        "Majszczyk K",
+        "Satheesh T",
+        "Analikwu BT",
+        "Rouillon C",
+        "Bertosin E",
+        "Rowland BD",
+        "Dekker C"
+      ],
+      "abstract": "Long, customizable DNA molecules are an essential tool for in vitro single-molecule biophysics. Most studies still rely on the λ-phage genome, which has a fixed sequence, a non-uniform GC distribution, and limited options for modification. To overcome these limitations, we developed a modular DNA (ModDNA) toolkit that integrates in silico sequence design with cloning, to create long (up to 100 kb) DNA molecules with…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
         }
       ],
       "related": [],
@@ -1226,6 +1435,111 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1038/s41467-026-77818-0",
+      "aliases": [
+        "epmc:MED:42982848",
+        "doi:10.1038/s41467-026-77818-0"
+      ],
+      "title": "Spatial control of karyopherin binding avidity within NPC mimics revealed by designer FG-nucleoporins.",
+      "date": "2026-09-28",
+      "doi": "10.1038/s41467-026-77818-0",
+      "url": "https://doi.org/10.1038/s41467-026-77818-0",
+      "venue": "Nature communications",
+      "type": "publication",
+      "authors": [
+        "de Vries HW",
+        "Barth A",
+        "Fragasso A",
+        "Otto TA",
+        "van den Berg A",
+        "van der Sluis EO",
+        "van der Giessen E",
+        "Veenhoff LM",
+        "Dekker C",
+        "Onck PR"
+      ],
+      "abstract": "Nucleocytoplasmic transport occurs via nuclear pore complexes (NPCs), ~40-60 nm wide pores lined with intrinsically disordered proteins that are rich in Phe-Gly motifs (FG-Nups) that form a selective barrier. Molecules larger than ~50 kDa are increasingly blocked for transport unless they are bound to a nuclear transport receptor such as the karyopherin (Kap) family of proteins. How the amino acid sequence of…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1002/advs.77965",
+      "aliases": [
+        "epmc:MED:42801651",
+        "doi:10.1002/advs.77965"
+      ],
+      "title": "Thermal Shifts Dominate Single-Gene Responses to Transcription-Targeting Antibiotics.",
+      "date": "2026-09-27",
+      "doi": "10.1002/advs.77965",
+      "url": "https://doi.org/10.1002/advs.77965",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "type": "publication",
+      "authors": [
+        "Jagadeesan R",
+        "Arsh AM",
+        "Chauhan V",
+        "Dash S",
+        "Ravaria P",
+        "Ribeiro AS"
+      ],
+      "abstract": "Combined exposure to thermal and antibiotic stresses is ubiquitous. How cells adapt to these concurrent cues at the single-gene level remains unresolved. Here, we show that in Escherichia coli, both cold and heat shock responses dominate antibiotic stress responses across multiple levels of physiology. Using RNA-seq, we demonstrate that combined exposure produces transcriptomes that are largely indistinguishable…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "ribeiro",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.sbi.2026.103389",
+      "aliases": [
+        "epmc:MED:42785160",
+        "doi:10.1016/j.sbi.2026.103389"
+      ],
+      "title": "Lights, machines, action! Watching gene expression unfold at the single-molecule level.",
+      "date": "2026-09-24",
+      "doi": "10.1016/j.sbi.2026.103389",
+      "url": "https://doi.org/10.1016/j.sbi.2026.103389",
+      "venue": "Current opinion in structural biology",
+      "type": "publication",
+      "authors": [
+        "Qureshi NS",
+        "Duss O"
+      ],
+      "abstract": "Macromolecular machines, such as RNA polymerase and the ribosome, are part of complex interconnected processes. Due to their complexity and dynamic nature, coupled processes are difficult to capture, making single-molecule imaging best suited to watch the involved machines in action. Recent advances push single-molecule techniques toward more complex in vitro systems, employing multiple colors and even watching…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "duss",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.64898/2026.09.18.752654",
       "aliases": [
         "doi:10.64898/2026.09.18.752654",
@@ -1260,6 +1574,46 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.09.17.752289",
+      "aliases": [
+        "epmc:PPR:PPR1322581",
+        "doi:10.64898/2026.09.17.752289"
+      ],
+      "title": "A bacterial nucleolus for cold adaptation",
+      "date": "2026-09-18",
+      "doi": "10.64898/2026.09.17.752289",
+      "url": "https://doi.org/10.64898/2026.09.17.752289",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Gut MJ",
+        "Dörner K",
+        "Abegg S",
+        "Qureshi NS",
+        "Ramachandran K",
+        "Ferrand A",
+        "Schmidt A",
+        "Prakapaite R",
+        "Williams TA",
+        "Duss O",
+        "Hondele M"
+      ],
+      "abstract": "Compartmentalisation enables cells to spatially organise essential biochemical processes. This is exemplified by the eukaryotic nucleolus, which concentrates the machinery for ribosome biogenesis 1,2 . Bacteria are generally thought to lack an equivalent compartment. Here we discover a nucleolus-like condensate in Escherichia coli that emerges at rDNA loci during cold adaptation to spatially organise and promote…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "duss",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
         }
       ],
       "related": [],
@@ -1377,6 +1731,151 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1016/j.molcel.2026.08.014",
+      "aliases": [
+        "epmc:MED:42710496",
+        "doi:10.1016/j.molcel.2026.08.014"
+      ],
+      "title": "Long-range mRNA folding shapes expression and sequence of bacterial genes.",
+      "date": "2026-09-08",
+      "doi": "10.1016/j.molcel.2026.08.014",
+      "url": "https://doi.org/10.1016/j.molcel.2026.08.014",
+      "venue": "Molecular cell",
+      "type": "publication",
+      "authors": [
+        "Gill MS",
+        "Kim IA",
+        "Xue JR",
+        "Thappeta Y",
+        "Taggart JC",
+        "Li GW"
+      ],
+      "abstract": "Bacterial gene expression is strongly influenced by local mRNA secondary structure, yet the impact of long-range folding remains poorly understood. Here, we show that sequences hundreds of nucleotides from the mRNA 5' end can act as potent repressors of gene expression through long-range base pairing to the ribosome binding site (RBS), subjecting anti-RBS sequences to negative selection. Using massively parallel…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gene-wei-li",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1128/msystems.00808-26",
+      "aliases": [
+        "epmc:MED:42684906",
+        "doi:10.1128/msystems.00808-26"
+      ],
+      "title": "Distinct transcription factor network dynamics underlie early and long-term adaptation to rifampicin in <i>Escherichia coli</i>.",
+      "date": "2026-09-02",
+      "doi": "10.1128/msystems.00808-26",
+      "url": "https://doi.org/10.1128/msystems.00808-26",
+      "venue": "mSystems",
+      "type": "publication",
+      "authors": [
+        "Azevedo MM",
+        "Arsh AM",
+        "Jagadeesan R",
+        "Ravaria P",
+        "Ribeiro AS"
+      ],
+      "abstract": "When subject to sublethal rifampicin stress, susceptible Escherichia coli cells quickly adapt to increase survival. We investigated whether the transcription factor network contributes to this adaptation. First, a responsive cohort of 709 genes diverged from the control, suggesting strong disturbance. While this was largely a direct effect of rifampicin, we show evidence that RNAP, σ70, σ38, Fnr, and (p)ppGpp were…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "ribeiro",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1021/acschembio.6c00475",
+      "aliases": [
+        "epmc:MED:42690615",
+        "doi:10.1021/acschembio.6c00475"
+      ],
+      "title": "Linker Histone H1 Phosphorylation Promotes DNA Damage Repair during Replication Stress.",
+      "date": "2026-09-01",
+      "doi": "10.1021/acschembio.6c00475",
+      "url": "https://doi.org/10.1021/acschembio.6c00475",
+      "venue": "ACS chemical biology",
+      "type": "publication",
+      "authors": [
+        "Bobowski BD",
+        "Faulkner SC",
+        "Pinto HB",
+        "Durmaz C",
+        "Li Y",
+        "Teater MR",
+        "Chua GNL",
+        "Beckwitt EC",
+        "Walker NS",
+        "Biaco T",
+        "Chan C",
+        "O'Donnell ME",
+        "Liu S",
+        "Melnick AM",
+        "Skoultchi AI",
+        "David Y"
+      ],
+      "abstract": "DNA replication fidelity depends on the integrity of the replication fork to prevent DNA damage and preserve genome stability. Disruptions to this process can trigger replication stress, leading to the accumulation of single-strand DNA (ssDNA) and double-strand breaks (DSBs), which drive mutagenesis and ultimately contribute to disease. While the roles of core histones and their post-translational modifications in…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "shixin-liu",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1042/bcj20250251",
+      "aliases": [
+        "epmc:MED:42615180",
+        "doi:10.1042/bcj20250251"
+      ],
+      "title": "High-resolution profiling of bacterial transcriptomes by SEnd-seq.",
+      "date": "2026-09-01",
+      "doi": "10.1042/bcj20250251",
+      "url": "https://doi.org/10.1042/bcj20250251",
+      "venue": "The Biochemical journal",
+      "type": "publication",
+      "authors": [
+        "Ju X",
+        "Liu S"
+      ],
+      "abstract": "Transcription-the process by which genomic DNA is converted into RNA-is a highly dynamic and tightly controlled process across all domains of life. Although bacteria were once regarded as relatively simple organisms, their transcriptomes are now recognized to be remarkably complex, heterogeneous, and subject to multilayered regulation. Despite the availability of an abundance of sequenced bacterial genomes, a…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "shixin-liu",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
         }
       ],
       "related": [],
@@ -1605,6 +2104,80 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1021/acsnano.6c03241",
+      "aliases": [
+        "epmc:MED:42579423",
+        "doi:10.1021/acsnano.6c03241"
+      ],
+      "title": "Flip Flop-Associated Growth and Division of Synthetic Cells.",
+      "date": "2026-08-01",
+      "doi": "10.1021/acsnano.6c03241",
+      "url": "https://doi.org/10.1021/acsnano.6c03241",
+      "venue": "ACS nano",
+      "type": "publication",
+      "authors": [
+        "Lira RB",
+        "Van Tilburg M",
+        "Marrink SJ",
+        "Dekker C"
+      ],
+      "abstract": "Cells grow their boundaries by incorporating newly synthesized lipids into their membranes as well as through fusion of intracellular vesicles. As these processes yield trans-bilayer imbalances in lipid numbers, cells must redistribute lipids across the bilayer to enable sustained growth. Using giant and large unilamellar vesicles (GUVs and LUVs, respectively), we here recapitulate cellular growth and division under…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1093/nar/gkag850",
+      "aliases": [
+        "epmc:MED:42689414",
+        "doi:10.1093/nar/gkag850"
+      ],
+      "title": "Bridging-driven condensation by eukaryotic SMC complexes is a conserved feature of genome organization.",
+      "date": "2026-08-01",
+      "doi": "10.1093/nar/gkag850",
+      "url": "https://doi.org/10.1093/nar/gkag850",
+      "venue": "Nucleic acids research",
+      "type": "publication",
+      "authors": [
+        "Jang JW",
+        "Higashi TL",
+        "Tang M",
+        "Kim C",
+        "Kinoshita Y",
+        "Myeong H",
+        "Lee J",
+        "Nishiyama T",
+        "Cho WK",
+        "Uhlmann F",
+        "Dekker C",
+        "Ryu JK"
+      ],
+      "abstract": "The Structural Maintenance of Chromosome (SMC) protein family plays a central role in higher-order genome organization through ATP-dependent DNA loop extrusion by cohesin and condensin and other processes. Whether these activities fully account for the complexity of chromosome architecture remains unknown. Here, we uncover a conserved ATP-independent mechanism of chromatin condensation by SMC complexes, occurring…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.64898/2026.07.20.739707",
       "aliases": [
         "doi:10.64898/2026.07.20.739707",
@@ -1641,6 +2214,87 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.64898/2026.07.21.739846",
+      "aliases": [
+        "epmc:PPR:PPR1283476",
+        "doi:10.64898/2026.07.21.739846"
+      ],
+      "title": "Division of Synthetic Cells Using a Genomically Encoded One-Protein Divisome",
+      "date": "2026-07-22",
+      "doi": "10.64898/2026.07.21.739846",
+      "url": "https://doi.org/10.64898/2026.07.21.739846",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Sharma C",
+        "Nafar N",
+        "Kerssemakers J",
+        "Fernández JÁ",
+        "Koenderink GH",
+        "Dekker C"
+      ],
+      "abstract": "Synthetic biology is emerging as a powerful tool to understand life by building minimal synthetic cells whose functions are encoded within their genome. An essential function of cells is abscission, the final step of cell division that breaks the last connection between two emerging daughter cells. Abscission is challenging to reconstitute as it is energetically unfavorable to rearrange the cell membrane. Here, we…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41564-026-02416-1",
+      "aliases": [
+        "epmc:MED:42477070",
+        "doi:10.1038/s41564-026-02416-1"
+      ],
+      "title": "Mapping in-cell protein contact sites reveals hijacking of paraspeckles during influenza A virus infection.",
+      "date": "2026-07-20",
+      "doi": "10.1038/s41564-026-02416-1",
+      "url": "https://doi.org/10.1038/s41564-026-02416-1",
+      "venue": "Nature microbiology",
+      "type": "publication",
+      "authors": [
+        "Kotova I",
+        "Mühlberg L",
+        "Gilep K",
+        "Burtscher ML",
+        "Becher I",
+        "Yu D",
+        "Ziemianowicz D",
+        "Stanelle-Bertram S",
+        "Beck S",
+        "Baeg K",
+        "Grba A",
+        "Duss O",
+        "Gabriel G",
+        "Savitski MM",
+        "Liu F",
+        "Bogdanow B",
+        "Kosinski J"
+      ],
+      "abstract": "Influenza A virus (IAV) hijacks host cellular machinery during infection but many host-virus protein interactions remain uncharacterized, particularly in their native context. Here, we applied in-cell cross-linking mass spectrometry, integrated with structural modelling and functional assays, to map protein-protein contact sites in IAV-infected human cells. This revealed previously unrecognized virus-host…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "duss",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.64898/2026.07.20.739429",
       "aliases": [
         "doi:10.64898/2026.07.20.739429",
@@ -1670,6 +2324,38 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41570-026-00848-1",
+      "aliases": [
+        "epmc:MED:42443379",
+        "doi:10.1038/s41570-026-00848-1"
+      ],
+      "title": "Devising a divisome for synthetic cells.",
+      "date": "2026-07-13",
+      "doi": "10.1038/s41570-026-00848-1",
+      "url": "https://doi.org/10.1038/s41570-026-00848-1",
+      "venue": "Nature reviews. Chemistry",
+      "type": "publication",
+      "authors": [
+        "Dommisse J",
+        "Lira RB",
+        "Dekker C"
+      ],
+      "abstract": "Cell division is a fundamental process essential for life, underpinning reproduction, development and tissue maintenance across all organisms and enabling population growth and evolutionary adaptation. Recreating this capability is, therefore, a central challenge in bottom-up synthetic biology, wherein the aim is to construct functional synthetic cells. In recent years, substantial progress has been made toward…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
         }
       ],
       "related": [],
@@ -2171,6 +2857,39 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1038/s41564-026-02389-1",
+      "aliases": [
+        "epmc:MED:42298183",
+        "doi:10.1038/s41564-026-02389-1"
+      ],
+      "title": "Purine bias in bacterial genes is driven by runaway transcription.",
+      "date": "2026-06-15",
+      "doi": "10.1038/s41564-026-02389-1",
+      "url": "https://doi.org/10.1038/s41564-026-02389-1",
+      "venue": "Nature microbiology",
+      "type": "publication",
+      "authors": [
+        "Dierksheide KJ",
+        "Taggart JC",
+        "Johnson GE",
+        "Li GW"
+      ],
+      "abstract": "Genes in many bacteria are rich in purine nucleotides (A and G), but the origin of this preference is unclear. Here, using a large-scale reporter assay in Bacillus subtilis, we show that this purine bias is critical for gene expression. It prevents premature transcription termination in species that exhibit runaway transcription, in which RNA polymerases outpace ribosomes, leaving nascent mRNA exposed to the…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gene-wei-li",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.1073/pnas.2528970123",
       "aliases": [
         "doi:10.1073/pnas.2528970123",
@@ -2365,6 +3084,39 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1038/s41467-026-73867-7",
+      "aliases": [
+        "epmc:MED:42218155",
+        "doi:10.1038/s41467-026-73867-7"
+      ],
+      "title": "Single-phage profiling illuminates viral individuality during bacterial cell fate determination.",
+      "date": "2026-05-30",
+      "doi": "10.1038/s41467-026-73867-7",
+      "url": "https://doi.org/10.1038/s41467-026-73867-7",
+      "venue": "Nature communications",
+      "type": "publication",
+      "authors": [
+        "Homaee E",
+        "Zhu W",
+        "Yao T",
+        "Golding I"
+      ],
+      "abstract": "The choice between cell death (lysis) and viral dormancy (lysogeny) following bacteriophage infection serves as a founding paradigm for the emergence of cellular heterogeneity in a genetically uniform population. The determination of host fate arises through the stochastic transcription from multiple viral genomes present within each cell, but this activity remains hidden from empirical interrogation, which…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "golding",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.3390/genes17060621",
       "aliases": [
         "doi:10.3390/genes17060621",
@@ -2392,6 +3144,44 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.64898/2026.05.27.728192",
+      "aliases": [
+        "epmc:PPR:PPR1242064",
+        "doi:10.64898/2026.05.27.728192"
+      ],
+      "title": "RNase J2 is a specificity factor that governs global mRNA stability in Bacillus subtilis",
+      "date": "2026-05-29",
+      "doi": "10.64898/2026.05.27.728192",
+      "url": "https://doi.org/10.64898/2026.05.27.728192",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Christol N",
+        "Goujout M",
+        "Maes A",
+        "Kamwouo T",
+        "LeBlanc H",
+        "Noirot-Gros M",
+        "Briandet R",
+        "Condon C",
+        "Durand S"
+      ],
+      "abstract": "Ribonucleases (RNases) play a key role in modulating gene expression at the post-transcriptional level, enabling bacteria to rapidly adapt to their environment. The B. subtilis genome encodes more than 20 RNases and understanding the role of each of these enzymes is crucial for a comprehensive knowledge of bacterial post-transcriptional adaptation mechanisms. Among these, RNase J1 and J2, belonging to the…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "gene-wei-li",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
         }
       ],
       "related": [],
@@ -2559,6 +3349,18 @@
       ],
       "matches": [
         {
+          "id": "shixin-liu",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        },
+        {
+          "id": "yan-zhang",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        },
+        {
           "id": "coupling",
           "kind": "topic",
           "method": "keyword",
@@ -2569,6 +3371,42 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41564-026-02357-9",
+      "aliases": [
+        "epmc:MED:42156950",
+        "doi:10.1038/s41564-026-02357-9"
+      ],
+      "title": "Transcription attenuation amplifies collateral vulnerabilities in rifampicin-resistant Mycobacterium tuberculosis.",
+      "date": "2026-05-19",
+      "doi": "10.1038/s41564-026-02357-9",
+      "url": "https://doi.org/10.1038/s41564-026-02357-9",
+      "venue": "Nature microbiology",
+      "type": "publication",
+      "authors": [
+        "Eckartt KA",
+        "Munsamy-Govender V",
+        "Quiñones-Garcia S",
+        "DeJesus MA",
+        "Ju X",
+        "Liu S",
+        "Rock JM"
+      ],
+      "abstract": "Mycobacterium tuberculosis (Mtb) acquires resistance to rifampicin (Rif) through mutations in the β-subunit of RNA polymerase (RNAP) that prevent the drug from binding. The most common mutation is a single amino acid substitution, βS450L, that confers antibiotic resistance. This mutation also results in collateral effects that impact bacterial physiology and fitness, although the mechanisms underlying many of these…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "shixin-liu",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
         }
       ],
       "related": [],
@@ -2600,6 +3438,12 @@
         "Europe PMC"
       ],
       "matches": [
+        {
+          "id": "gene-wei-li",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        },
         {
           "id": "rho",
           "kind": "topic",
@@ -2641,6 +3485,41 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1126/sciadv.aed0831",
+      "aliases": [
+        "epmc:MED:42139344",
+        "doi:10.1126/sciadv.aed0831"
+      ],
+      "title": "Premature transcription termination modulates stochastic gene expression in bacteria.",
+      "date": "2026-05-15",
+      "doi": "10.1126/sciadv.aed0831",
+      "url": "https://doi.org/10.1126/sciadv.aed0831",
+      "venue": "Science advances",
+      "type": "publication",
+      "authors": [
+        "Moradian S",
+        "Ali N",
+        "Jagadeesan R",
+        "Behrends V",
+        "Sanches Ribeiro A",
+        "Engl C"
+      ],
+      "abstract": "Bacteria regulate transcription by controlling its initiation and prematurely terminating it through attenuation. Transcriptional regulation produces RNA bursts defined by size and frequency. While bursting via regulated initiation is well characterized, how attenuation shapes burst dynamics remains poorly understood. We show that in Escherichia coli, attenuation combined with regulated initiation in the tryptophan…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "ribeiro",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
         }
       ],
       "related": [],
@@ -3234,6 +4113,41 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.64898/2026.03.30.715215",
+      "aliases": [
+        "epmc:PPR:PPR1217429",
+        "doi:10.64898/2026.03.30.715215"
+      ],
+      "title": "Lipid-conjugated DNA enables on-demand delivery of lipids and proteins to synthetic cells",
+      "date": "2026-03-30",
+      "doi": "10.64898/2026.03.30.715215",
+      "url": "https://doi.org/10.64898/2026.03.30.715215",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Van Herck B",
+        "Kerssemakers J",
+        "Risgaard NA",
+        "Vogel S",
+        "Dekker C",
+        "Koenderink GH"
+      ],
+      "abstract": "The bottom-up construction of synthetic cells based on giant unilamellar vesicles (GUVs) is a central goal in synthetic biology. Achieving targeted changes in membrane and cytoplasmic composition with temporal control remains challenging however. DNA-mediated fusion with small vesicles (∼100 nm large unilamellar vesicles; LUVs) has been proposed as a strategy to deliver lipids and cytosolic contents in a…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.1016/j.jdcr.2026.03.053",
       "aliases": [
         "doi:10.1016/j.jdcr.2026.03.053",
@@ -3422,6 +4336,92 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1126/sciadv.aec4037",
+      "aliases": [
+        "epmc:MED:41861015",
+        "doi:10.1126/sciadv.aec4037"
+      ],
+      "title": "Functional characterization of dynamic nascent RNA folding ensembles in real time.",
+      "date": "2026-03-20",
+      "doi": "10.1126/sciadv.aec4037",
+      "url": "https://doi.org/10.1126/sciadv.aec4037",
+      "venue": "Science advances",
+      "type": "publication",
+      "authors": [
+        "Gor K",
+        "Geissen EM",
+        "Duss O"
+      ],
+      "abstract": "RNA structure starts forming cotranscriptionally as the nascent RNA emerges from the RNA polymerase and is dynamically modulated by cellular factors. How individual RNA conformations, out of an ensemble of RNA molecules, relate to function is not well understood. Here, developing multicolor single-molecule fluorescence microscopy experiments, we track in real time nascent RNA structure formation, functionally…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "duss",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1038/s41556-026-01895-y",
+      "aliases": [
+        "epmc:MED:41851271",
+        "doi:10.1038/s41556-026-01895-y"
+      ],
+      "title": "Paraspeckle condensation is controlled via TDP-43 polymerization and linked to neuroprotection.",
+      "date": "2026-03-18",
+      "doi": "10.1038/s41556-026-01895-y",
+      "url": "https://doi.org/10.1038/s41556-026-01895-y",
+      "venue": "Nature cell biology",
+      "type": "publication",
+      "authors": [
+        "Hodgson RE",
+        "Huang WP",
+        "Lang R",
+        "Kumar V",
+        "An H",
+        "Stender EGP",
+        "Chalakova ZP",
+        "Driver MD",
+        "Sanchez Avila A",
+        "Ellis BCS",
+        "Day E",
+        "Rayment JA",
+        "Baeg K",
+        "Strange A",
+        "Moll T",
+        "Wright GSA",
+        "van Vugt JJFA",
+        "Allen SP",
+        "Locker N",
+        "Pitout I",
+        "Fletcher S",
+        "Onck PR",
+        "Duss O",
+        "Cooper-Knock J",
+        "Shelkovnikova TA"
+      ],
+      "abstract": "The paraspeckle is a disease-relevant biomolecular condensate assembled from long non-coding RNA (lncRNA) NEAT1_2 ribonucleoprotein particles. Paraspeckle biogenesis is suppressed in normal tissues, yet it can be rapidly upregulated under stress. Here we demonstrate that a neurodegeneration-linked RNA-binding protein TDP-43 inhibits NEAT1_2 ribonucleoprotein particle condensation into the paraspeckle, in a…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "duss",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.64898/2026.03.17.712431",
       "aliases": [
         "doi:10.64898/2026.03.17.712431",
@@ -3443,6 +4443,12 @@
         "Europe PMC"
       ],
       "matches": [
+        {
+          "id": "duss",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
+        },
         {
           "id": "rnap",
           "kind": "topic",
@@ -4152,6 +5158,45 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1038/s41467-025-67999-5",
+      "aliases": [
+        "epmc:MED:41547900",
+        "doi:10.1038/s41467-025-67999-5"
+      ],
+      "title": "Molecular determinants of Smc5/6 association with DNA junctions.",
+      "date": "2026-01-17",
+      "doi": "10.1038/s41467-025-67999-5",
+      "url": "https://doi.org/10.1038/s41467-025-67999-5",
+      "venue": "Nature communications",
+      "type": "publication",
+      "authors": [
+        "Chang JT",
+        "Miller-Browne V",
+        "Chua GNL",
+        "Zheng J",
+        "Beckwitt EC",
+        "Li S",
+        "Katch BJ",
+        "O'Donnell ME",
+        "Liu S",
+        "Zhao X"
+      ],
+      "abstract": "Smc5/6 is an essential genome maintenance complex that interacts with double-stranded (ds) DNA, single-stranded (ss) DNA, and ss-dsDNA junctions. DNA association underlies Smc5/6's functions in managing intermediates generated during genome replication and repair. However, the mechanisms of this activity are not fully understood. Here, we report a single-molecule study examining Smc5/6 association with a dsDNA…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "shixin-liu",
+          "kind": "author",
+          "method": "id",
+          "position": "middle"
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.1261/rna.080735.125",
       "aliases": [
         "doi:10.1261/rna.080735.125",
@@ -4211,6 +5256,39 @@
           "kind": "topic",
           "method": "keyword",
           "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1021/jacs.5c18813",
+      "aliases": [
+        "epmc:MED:41508648",
+        "doi:10.1021/jacs.5c18813"
+      ],
+      "title": "Terminal Conjugation Enables Nanopore Sequencing of Peptides.",
+      "date": "2026-01-08",
+      "doi": "10.1021/jacs.5c18813",
+      "url": "https://doi.org/10.1021/jacs.5c18813",
+      "venue": "Journal of the American Chemical Society",
+      "type": "publication",
+      "authors": [
+        "Ritmejeris J",
+        "Chen X",
+        "Albada B",
+        "Dekker C"
+      ],
+      "abstract": "Nanopore sequencing of peptides holds great promise for single-molecule proteomics, but robust conjugation strategies to adapt native peptides for motor-enzyme-driven translocation have yet to be developed. Here, we establish terminally directed DNA-peptide conjugation chemistry strategies that expand the applicability of nanopore sequencing beyond synthetic model systems to natural peptides. At the N terminus,…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "dekker",
+          "kind": "author",
+          "method": "id",
+          "position": "last"
         }
       ],
       "related": [],
@@ -4449,7 +5527,7 @@
         {
           "id": "nudler",
           "kind": "author",
-          "method": "name",
+          "method": "id",
           "position": "last"
         }
       ],

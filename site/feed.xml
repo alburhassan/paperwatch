@@ -4,7 +4,7 @@
     <title>Paperwatch</title>
     <link>https://alburhassan.github.io/paperwatch</link>
     <description>Recent tracked research publications and preprints</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:54:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:11:39 +0000</lastBuildDate>
     <atom:link href="https://alburhassan.github.io/paperwatch/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>A xylose-sensing regulatory circuit enables dual metabolic control of cellulosic isobutanol production in Zymomonas mobilis</title>
@@ -111,6 +111,14 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit.</title>
+      <link>https://doi.org/10.1063/5.0358810</link>
+      <guid isPermaLink="false">doi:10.1063/5.0358810</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-12-01 · The Journal of chemical physics · Li X, Chou T. In many canonical biophysical and biochemical contexts, complex diffusing DNA-binding proteins undergoing nonspecific adsorption and desorption can exist in different conformational states. Equilibrium binding theories and kinetic models of competing ligands provide a basis for describing these systems. Coupling the internal conformational kinetics of bound proteins to exclusion and diffusion requires tracking both…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>Activation of the MazF toxin induces a translation-associated transcriptional response in Pseudomonas putida.</title>
       <link>https://doi.org/10.71150/jm.2609013</link>
       <guid isPermaLink="false">doi:10.71150/jm.2609013</guid>
@@ -199,12 +207,28 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Digestion and Orthogonal Click Conjugation Enables Nanopore Reading of Proteins.</title>
+      <link>https://doi.org/10.1021/acs.bioconjchem.6c00355</link>
+      <guid isPermaLink="false">doi:10.1021/acs.bioconjchem.6c00355</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-11-01 · Bioconjugate chemistry · van de Sande JW, Chen X, Dekker C, Albada B. Accurate characterization of bioactive peptides and proteins is needed to fully understand the origin of their activity. Nanopore reading enables polypeptide characterization at the single-molecule level. Here we describe a digestion-ligation method based on readily available reagents and benchtop equipment to convert peptides and proteins into DNA-peptide-DNA conjugates that can be analyzed by nanopores.…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>RNA recognition and cleavage in archaeal ribosome biogenesis: insights from FAU-1.</title>
       <link>https://doi.org/10.1093/jb/mvag077</link>
       <guid isPermaLink="false">doi:10.1093/jb/mvag077</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-10-31 · Journal of biochemistry · Ito T. Ribosomal RNA maturation requires nucleases that recognize appropriate precursors and cleave them at defined stages of ribosome assembly. How these activities are organized in archaea remains elusive. Kawai and colleagues determined the crystal structure of the archaeal ribonuclease FAU-1, revealing a homotrimer with peripheral RNA-binding domains and a central assembly formed by its C-terminal domains. The…</description>
       <category>publication</category>
+    </item>
+    <item>
+      <title>Intercalator effects on DNA loop extrusion by SMC proteins</title>
+      <link>https://doi.org/10.64898/2026.10.26.761753</link>
+      <guid isPermaLink="false">doi:10.64898/2026.10.26.761753</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-10-26 · bioRxiv · Analikwu BT, van der Torre J, Dekker C. Intercalating dyes are widely used to visualize DNA in single-molecule experiments, but their effects on DNA-processing proteins remain incompletely characterized. Here, we study the effects of intercalators on DNA loop extrusion by SMC complexes. Intercalating dyes become fluorescent upon DNA binding, enabling direct visualization of extruded DNA loops. As dye intercalation alters the biophysical properties of DNA…</description>
+      <category>preprint</category>
     </item>
     <item>
       <title>The core interaction network of transcription elongation factors is broadly maintained across diverse bacteria.</title>
@@ -221,6 +245,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-10-21 · Bio Systems · Saha A, Ghosh A. Transcription and translation are fundamentally stochastic processes that drive significant variability in mRNA and protein levels within living cells. In certain cellular environments, these processes occur simultaneously, motivating the Transcription-Translation Coupled (TTC) model. We present a simple model of stochastic gene regulation incorporating TTC that yields bimodality in protein synthesis dynamics. By…</description>
       <category>publication</category>
+    </item>
+    <item>
+      <title>Resolving functional mRNA units clarifies the decay landscape of the bacterial transcriptome</title>
+      <link>https://doi.org/10.64898/2026.10.14.759229</link>
+      <guid isPermaLink="false">doi:10.64898/2026.10.14.759229</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-10-16 · bioRxiv · LeBlanc HJ, Tien MZ, Li G. The lifetime of an mRNA is a critical determinant of protein output. In bacteria, mRNA decay is commonly assayed by arresting transcription and quantifying the remaining transcripts. However, the resulting decay time-courses often deviate from first-order kinetics, suggesting a fundamental gap in our understanding of mRNA turnover. Here, we demonstrate that this kinetic inconsistency arises from the prevalence of…</description>
+      <category>preprint</category>
     </item>
     <item>
       <title>Dynamic partitioning shapes the in vivo organization of the &lt;i&gt;Escherichia coli&lt;/i&gt; RNA degradosome.</title>
@@ -245,6 +277,22 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-10-13 · Journal of molecular biology · Nitiss KC, Gilbertson M, McCoy MN, Deshpande A, Cong ATQ, Miles H, Shah V, Cuaresma K, Schellenberg MJ, Nitiss JL. Type II topoisomerases are found in all kingdoms of life and perform key biological functions during replication, transcription, and other DNA metabolic events. These enzymes are also the targets of important classes of anti-bacterial and anti-cancer drugs. Clinically active drugs targeting topoisomerase II primarily act as poisons rather than as enzyme inhibitors. During the normal enzymatic reaction, topoisomerase…</description>
       <category>publication</category>
+    </item>
+    <item>
+      <title>EF-P-resolved ribosome stalling and collision trigger Rae1-mediated mRNA decay</title>
+      <link>https://doi.org/10.64898/2026.10.09.757949</link>
+      <guid isPermaLink="false">doi:10.64898/2026.10.09.757949</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-10-10 · bioRxiv · D’Halluin A, LeBlanc HJ, Gilet L, Kazan R, Tisné C, Li G, Condon C, Braun F. Ribosome stalling compromises proteome integrity and cellular fitness, and requires efficient mechanisms to eliminate problematic mRNAs and rescue blocked ribosomes. We previously identified Rae1 as an endoribonuclease that cleaves mRNAs at the tail end of stalled ribosomes to promote mRNA degradation in Bacillus subtilis . Here, we show that Rae1 has a broader role in the quality control of mRNAs that encounter…</description>
+      <category>preprint</category>
+    </item>
+    <item>
+      <title>A modular DNA toolkit for single-molecule biophysics</title>
+      <link>https://doi.org/10.64898/2026.10.09.757888</link>
+      <guid isPermaLink="false">doi:10.64898/2026.10.09.757888</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-10-10 · bioRxiv · van der Torre J, Barth R, Majszczyk K, Satheesh T, Analikwu BT, Rouillon C, Bertosin E, Rowland BD, Dekker C. Long, customizable DNA molecules are an essential tool for in vitro single-molecule biophysics. Most studies still rely on the λ-phage genome, which has a fixed sequence, a non-uniform GC distribution, and limited options for modification. To overcome these limitations, we developed a modular DNA (ModDNA) toolkit that integrates in silico sequence design with cloning, to create long (up to 100 kb) DNA molecules with…</description>
+      <category>preprint</category>
     </item>
     <item>
       <title>BR-bodies link RNA homeostasis to stress tolerance and intracellular fitness in &lt;i&gt;Brucella&lt;/i&gt;.</title>
@@ -279,11 +327,43 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Spatial control of karyopherin binding avidity within NPC mimics revealed by designer FG-nucleoporins.</title>
+      <link>https://doi.org/10.1038/s41467-026-77818-0</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-77818-0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-28 · Nature communications · de Vries HW, Barth A, Fragasso A, Otto TA, van den Berg A, van der Sluis EO, van der Giessen E, Veenhoff LM, Dekker C, Onck PR. Nucleocytoplasmic transport occurs via nuclear pore complexes (NPCs), ~40-60 nm wide pores lined with intrinsically disordered proteins that are rich in Phe-Gly motifs (FG-Nups) that form a selective barrier. Molecules larger than ~50 kDa are increasingly blocked for transport unless they are bound to a nuclear transport receptor such as the karyopherin (Kap) family of proteins. How the amino acid sequence of…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Thermal Shifts Dominate Single-Gene Responses to Transcription-Targeting Antibiotics.</title>
+      <link>https://doi.org/10.1002/advs.77965</link>
+      <guid isPermaLink="false">doi:10.1002/advs.77965</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-27 · Advanced science (Weinheim, Baden-Wurttemberg, Germany) · Jagadeesan R, Arsh AM, Chauhan V, Dash S, Ravaria P, Ribeiro AS. Combined exposure to thermal and antibiotic stresses is ubiquitous. How cells adapt to these concurrent cues at the single-gene level remains unresolved. Here, we show that in Escherichia coli, both cold and heat shock responses dominate antibiotic stress responses across multiple levels of physiology. Using RNA-seq, we demonstrate that combined exposure produces transcriptomes that are largely indistinguishable…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Lights, machines, action! Watching gene expression unfold at the single-molecule level.</title>
+      <link>https://doi.org/10.1016/j.sbi.2026.103389</link>
+      <guid isPermaLink="false">doi:10.1016/j.sbi.2026.103389</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-24 · Current opinion in structural biology · Qureshi NS, Duss O. Macromolecular machines, such as RNA polymerase and the ribosome, are part of complex interconnected processes. Due to their complexity and dynamic nature, coupled processes are difficult to capture, making single-molecule imaging best suited to watch the involved machines in action. Recent advances push single-molecule techniques toward more complex in vitro systems, employing multiple colors and even watching…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>RfaH licenses RNA polymerase for long-range transcription</title>
       <link>https://doi.org/10.64898/2026.09.18.752654</link>
       <guid isPermaLink="false">doi:10.64898/2026.09.18.752654</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-09-19 · bioRxiv · Buccolieri L, Wang B, America PPB, Artsimovitch I, Dulin D. Processivity is essential for gene expression: Escherichia coli RNA polymerase (RNAP) must transcribe 10+ kbp operons without failure, yet backtrack-induced long-lived pauses threaten premature termination. Gre factors stimulate transcript cleavage to rescue backtracked RNAP, whereas NusA and NusG, which bridge the expressome, respectively stimulate and suppress pausing. How they cooperate to secure full-length…</description>
+      <category>preprint</category>
+    </item>
+    <item>
+      <title>A bacterial nucleolus for cold adaptation</title>
+      <link>https://doi.org/10.64898/2026.09.17.752289</link>
+      <guid isPermaLink="false">doi:10.64898/2026.09.17.752289</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-18 · bioRxiv · Gut MJ, Dörner K, Abegg S, Qureshi NS, Ramachandran K, Ferrand A, Schmidt A, Prakapaite R, Williams TA, Duss O, Hondele M. Compartmentalisation enables cells to spatially organise essential biochemical processes. This is exemplified by the eukaryotic nucleolus, which concentrates the machinery for ribosome biogenesis 1,2 . Bacteria are generally thought to lack an equivalent compartment. Here we discover a nucleolus-like condensate in Escherichia coli that emerges at rDNA loci during cold adaptation to spatially organise and promote…</description>
       <category>preprint</category>
     </item>
     <item>
@@ -309,6 +389,38 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-09-10 · bioRxiv · Hassler HB, Gupta T, Petrov AS, Williams LD, Alvarez-Carreño C. Reconstruction of ancestral gene repertoires from extant genomes captures only the genes that survived; those lost from the record are invisible. Among the genes that did persist, selective pressures change not only across lineages but across time. Here, we resolve evolutionary rate trajectories across 528 genes in the Last Bacterial Common Ancestor (LBCA). We hypothesized that LBCA genes would show distinct…</description>
       <category>preprint</category>
+    </item>
+    <item>
+      <title>Long-range mRNA folding shapes expression and sequence of bacterial genes.</title>
+      <link>https://doi.org/10.1016/j.molcel.2026.08.014</link>
+      <guid isPermaLink="false">doi:10.1016/j.molcel.2026.08.014</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-08 · Molecular cell · Gill MS, Kim IA, Xue JR, Thappeta Y, Taggart JC, Li GW. Bacterial gene expression is strongly influenced by local mRNA secondary structure, yet the impact of long-range folding remains poorly understood. Here, we show that sequences hundreds of nucleotides from the mRNA 5' end can act as potent repressors of gene expression through long-range base pairing to the ribosome binding site (RBS), subjecting anti-RBS sequences to negative selection. Using massively parallel…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Distinct transcription factor network dynamics underlie early and long-term adaptation to rifampicin in &lt;i&gt;Escherichia coli&lt;/i&gt;.</title>
+      <link>https://doi.org/10.1128/msystems.00808-26</link>
+      <guid isPermaLink="false">doi:10.1128/msystems.00808-26</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-02 · mSystems · Azevedo MM, Arsh AM, Jagadeesan R, Ravaria P, Ribeiro AS. When subject to sublethal rifampicin stress, susceptible Escherichia coli cells quickly adapt to increase survival. We investigated whether the transcription factor network contributes to this adaptation. First, a responsive cohort of 709 genes diverged from the control, suggesting strong disturbance. While this was largely a direct effect of rifampicin, we show evidence that RNAP, σ70, σ38, Fnr, and (p)ppGpp were…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Linker Histone H1 Phosphorylation Promotes DNA Damage Repair during Replication Stress.</title>
+      <link>https://doi.org/10.1021/acschembio.6c00475</link>
+      <guid isPermaLink="false">doi:10.1021/acschembio.6c00475</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-01 · ACS chemical biology · Bobowski BD, Faulkner SC, Pinto HB, Durmaz C, Li Y, Teater MR, Chua GNL, Beckwitt EC, Walker NS, Biaco T, Chan C, O'Donnell ME, Liu S, Melnick AM, Skoultchi AI, David Y. DNA replication fidelity depends on the integrity of the replication fork to prevent DNA damage and preserve genome stability. Disruptions to this process can trigger replication stress, leading to the accumulation of single-strand DNA (ssDNA) and double-strand breaks (DSBs), which drive mutagenesis and ultimately contribute to disease. While the roles of core histones and their post-translational modifications in…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>High-resolution profiling of bacterial transcriptomes by SEnd-seq.</title>
+      <link>https://doi.org/10.1042/bcj20250251</link>
+      <guid isPermaLink="false">doi:10.1042/bcj20250251</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-09-01 · The Biochemical journal · Ju X, Liu S. Transcription-the process by which genomic DNA is converted into RNA-is a highly dynamic and tightly controlled process across all domains of life. Although bacteria were once regarded as relatively simple organisms, their transcriptomes are now recognized to be remarkably complex, heterogeneous, and subject to multilayered regulation. Despite the availability of an abundance of sequenced bacterial genomes, a…</description>
+      <category>publication</category>
     </item>
     <item>
       <title>Coordinated topoisomerase function shapes the fluoroquinolone response of &lt;i&gt;Chlamydia trachomatis&lt;/i&gt;.</title>
@@ -359,6 +471,22 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Flip Flop-Associated Growth and Division of Synthetic Cells.</title>
+      <link>https://doi.org/10.1021/acsnano.6c03241</link>
+      <guid isPermaLink="false">doi:10.1021/acsnano.6c03241</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-08-01 · ACS nano · Lira RB, Van Tilburg M, Marrink SJ, Dekker C. Cells grow their boundaries by incorporating newly synthesized lipids into their membranes as well as through fusion of intracellular vesicles. As these processes yield trans-bilayer imbalances in lipid numbers, cells must redistribute lipids across the bilayer to enable sustained growth. Using giant and large unilamellar vesicles (GUVs and LUVs, respectively), we here recapitulate cellular growth and division under…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Bridging-driven condensation by eukaryotic SMC complexes is a conserved feature of genome organization.</title>
+      <link>https://doi.org/10.1093/nar/gkag850</link>
+      <guid isPermaLink="false">doi:10.1093/nar/gkag850</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-08-01 · Nucleic acids research · Jang JW, Higashi TL, Tang M, Kim C, Kinoshita Y, Myeong H, Lee J, Nishiyama T, Cho WK, Uhlmann F, Dekker C, Ryu JK. The Structural Maintenance of Chromosome (SMC) protein family plays a central role in higher-order genome organization through ATP-dependent DNA loop extrusion by cohesin and condensin and other processes. Whether these activities fully account for the complexity of chromosome architecture remains unknown. Here, we uncover a conserved ATP-independent mechanism of chromatin condensation by SMC complexes, occurring…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>Single-molecule nanopore-tweezers analysis of transcription elongation by intact and “stalk-less” yeast RNA polymerase II</title>
       <link>https://doi.org/10.64898/2026.07.20.739707</link>
       <guid isPermaLink="false">doi:10.64898/2026.07.20.739707</guid>
@@ -367,12 +495,36 @@
       <category>preprint</category>
     </item>
     <item>
+      <title>Division of Synthetic Cells Using a Genomically Encoded One-Protein Divisome</title>
+      <link>https://doi.org/10.64898/2026.07.21.739846</link>
+      <guid isPermaLink="false">doi:10.64898/2026.07.21.739846</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-07-22 · bioRxiv · Sharma C, Nafar N, Kerssemakers J, Fernández JÁ, Koenderink GH, Dekker C. Synthetic biology is emerging as a powerful tool to understand life by building minimal synthetic cells whose functions are encoded within their genome. An essential function of cells is abscission, the final step of cell division that breaks the last connection between two emerging daughter cells. Abscission is challenging to reconstitute as it is energetically unfavorable to rearrange the cell membrane. Here, we…</description>
+      <category>preprint</category>
+    </item>
+    <item>
+      <title>Mapping in-cell protein contact sites reveals hijacking of paraspeckles during influenza A virus infection.</title>
+      <link>https://doi.org/10.1038/s41564-026-02416-1</link>
+      <guid isPermaLink="false">doi:10.1038/s41564-026-02416-1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-07-20 · Nature microbiology · Kotova I, Mühlberg L, Gilep K, Burtscher ML, Becher I, Yu D, Ziemianowicz D, Stanelle-Bertram S, Beck S, Baeg K, Grba A, Duss O, Gabriel G, Savitski MM, Liu F, Bogdanow B, Kosinski J. Influenza A virus (IAV) hijacks host cellular machinery during infection but many host-virus protein interactions remain uncharacterized, particularly in their native context. Here, we applied in-cell cross-linking mass spectrometry, integrated with structural modelling and functional assays, to map protein-protein contact sites in IAV-infected human cells. This revealed previously unrecognized virus-host…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>Chromosome topology gates productive RecA homology search</title>
       <link>https://doi.org/10.64898/2026.07.20.739429</link>
       <guid isPermaLink="false">doi:10.64898/2026.07.20.739429</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-07-20 · bioRxiv · Tišma M, Bhattacharyya S, Chang S, Ha T, Badrinarayanan A, Loparo JJ. In homologous recombination, DNA repair depends on recombinase filaments finding homologous templates on chromosomes whose topology is continually remodeled by replication and transcription. How dynamic chromosome topology affects homology search and DNA repair remains unknown. By combining live-cell imaging of RecA-mediated homology search with single-molecule assays on topologically-defined DNA substrates, we show…</description>
       <category>preprint</category>
+    </item>
+    <item>
+      <title>Devising a divisome for synthetic cells.</title>
+      <link>https://doi.org/10.1038/s41570-026-00848-1</link>
+      <guid isPermaLink="false">doi:10.1038/s41570-026-00848-1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-07-13 · Nature reviews. Chemistry · Dommisse J, Lira RB, Dekker C. Cell division is a fundamental process essential for life, underpinning reproduction, development and tissue maintenance across all organisms and enabling population growth and evolutionary adaptation. Recreating this capability is, therefore, a central challenge in bottom-up synthetic biology, wherein the aim is to construct functional synthetic cells. In recent years, substantial progress has been made toward…</description>
+      <category>publication</category>
     </item>
     <item>
       <title>BR-bodies link RNA homeostasis to stress tolerance and intracellular fitness in Brucella</title>
@@ -479,6 +631,14 @@
       <category>preprint</category>
     </item>
     <item>
+      <title>Purine bias in bacterial genes is driven by runaway transcription.</title>
+      <link>https://doi.org/10.1038/s41564-026-02389-1</link>
+      <guid isPermaLink="false">doi:10.1038/s41564-026-02389-1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-06-15 · Nature microbiology · Dierksheide KJ, Taggart JC, Johnson GE, Li GW. Genes in many bacteria are rich in purine nucleotides (A and G), but the origin of this preference is unclear. Here, using a large-scale reporter assay in Bacillus subtilis, we show that this purine bias is critical for gene expression. It prevents premature transcription termination in species that exhibit runaway transcription, in which RNA polymerases outpace ribosomes, leaving nascent mRNA exposed to the…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>Structural basis of long-range transcription-translation coupling.</title>
       <link>https://doi.org/10.1073/pnas.2528970123</link>
       <guid isPermaLink="false">doi:10.1073/pnas.2528970123</guid>
@@ -519,12 +679,28 @@
       <category>preprint</category>
     </item>
     <item>
+      <title>Single-phage profiling illuminates viral individuality during bacterial cell fate determination.</title>
+      <link>https://doi.org/10.1038/s41467-026-73867-7</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-73867-7</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-05-30 · Nature communications · Homaee E, Zhu W, Yao T, Golding I. The choice between cell death (lysis) and viral dormancy (lysogeny) following bacteriophage infection serves as a founding paradigm for the emergence of cellular heterogeneity in a genetically uniform population. The determination of host fate arises through the stochastic transcription from multiple viral genomes present within each cell, but this activity remains hidden from empirical interrogation, which…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>The Roles of Molecular Chaperones Interacting with the σ&lt;sup&gt;70&lt;/sup&gt; Factor in Global Transcription of the &lt;i&gt;Escherichia coli&lt;/i&gt; Genome.</title>
       <link>https://doi.org/10.3390/genes17060621</link>
       <guid isPermaLink="false">doi:10.3390/genes17060621</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-05-29 · Genes · Jiao J, Wu D, Lv X, Morigen M. Background/Objectives: The σ factor of bacterial RNA polymerase (RNAP) directs promoter recognition, recruits RNAP to initiate transcription, and is released from the elongation complex to participate in subsequent rounds of initiation. However, the dynamic recycling mechanism of the primary σ factor, σ70 (RpoD), during transcription in Escherichia coli remains poorly understood. Methods: We employed in vivo and in…</description>
       <category>publication</category>
+    </item>
+    <item>
+      <title>RNase J2 is a specificity factor that governs global mRNA stability in Bacillus subtilis</title>
+      <link>https://doi.org/10.64898/2026.05.27.728192</link>
+      <guid isPermaLink="false">doi:10.64898/2026.05.27.728192</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-05-29 · bioRxiv · Christol N, Goujout M, Maes A, Kamwouo T, LeBlanc H, Noirot-Gros M, Briandet R, Condon C, Durand S. Ribonucleases (RNases) play a key role in modulating gene expression at the post-transcriptional level, enabling bacteria to rapidly adapt to their environment. The B. subtilis genome encodes more than 20 RNases and understanding the role of each of these enzymes is crucial for a comprehensive knowledge of bacterial post-transcriptional adaptation mechanisms. Among these, RNase J1 and J2, belonging to the…</description>
+      <category>preprint</category>
     </item>
     <item>
       <title>Combined transcriptomic and proteomic analyses define conserved host signatures during innate immune perturbations in DF-1 chicken fibroblasts.</title>
@@ -567,6 +743,14 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Transcription attenuation amplifies collateral vulnerabilities in rifampicin-resistant Mycobacterium tuberculosis.</title>
+      <link>https://doi.org/10.1038/s41564-026-02357-9</link>
+      <guid isPermaLink="false">doi:10.1038/s41564-026-02357-9</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-05-19 · Nature microbiology · Eckartt KA, Munsamy-Govender V, Quiñones-Garcia S, DeJesus MA, Ju X, Liu S, Rock JM. Mycobacterium tuberculosis (Mtb) acquires resistance to rifampicin (Rif) through mutations in the β-subunit of RNA polymerase (RNAP) that prevent the drug from binding. The most common mutation is a single amino acid substitution, βS450L, that confers antibiotic resistance. This mutation also results in collateral effects that impact bacterial physiology and fitness, although the mechanisms underlying many of these…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>Canonical transcription termination mechanisms explain a minority of operons in cyanobacteria.</title>
       <link>https://doi.org/10.1128/msystems.01581-25</link>
       <guid isPermaLink="false">doi:10.1128/msystems.01581-25</guid>
@@ -581,6 +765,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-05-17 · bioRxiv · Khitiri B, Wang B, Cooke MB, Buccolieri L, Dulin D, Herman C, Artsimovitch I. The ubiquitous subunit of RNA polymerase (RNAP), ω/RPB6, is traditionally viewed as an assembly chaperone or bacterial σ-factor competition modulator. This study redefines the role of Escherichia coli ω, encoded by the rpoZ gene. Unexpectedly, ΔrpoZ strain does not exhibit major defects in σ S -dependent stress responses, indicating its primary function lies elsewhere. Our CRISPRi screen suggested that losing ω may…</description>
       <category>preprint</category>
+    </item>
+    <item>
+      <title>Premature transcription termination modulates stochastic gene expression in bacteria.</title>
+      <link>https://doi.org/10.1126/sciadv.aed0831</link>
+      <guid isPermaLink="false">doi:10.1126/sciadv.aed0831</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-05-15 · Science advances · Moradian S, Ali N, Jagadeesan R, Behrends V, Sanches Ribeiro A, Engl C. Bacteria regulate transcription by controlling its initiation and prematurely terminating it through attenuation. Transcriptional regulation produces RNA bursts defined by size and frequency. While bursting via regulated initiation is well characterized, how attenuation shapes burst dynamics remains poorly understood. We show that in Escherichia coli, attenuation combined with regulated initiation in the tryptophan…</description>
+      <category>publication</category>
     </item>
     <item>
       <title>ppGpp regulates transcription elongation via direct and indirect inputs to RNA polymerase pausing and nucleotide addition</title>
@@ -703,6 +895,14 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Lipid-conjugated DNA enables on-demand delivery of lipids and proteins to synthetic cells</title>
+      <link>https://doi.org/10.64898/2026.03.30.715215</link>
+      <guid isPermaLink="false">doi:10.64898/2026.03.30.715215</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-03-30 · bioRxiv · Van Herck B, Kerssemakers J, Risgaard NA, Vogel S, Dekker C, Koenderink GH. The bottom-up construction of synthetic cells based on giant unilamellar vesicles (GUVs) is a central goal in synthetic biology. Achieving targeted changes in membrane and cytoplasmic composition with temporal control remains challenging however. DNA-mediated fusion with small vesicles (∼100 nm large unilamellar vesicles; LUVs) has been proposed as a strategy to deliver lipids and cytosolic contents in a…</description>
+      <category>preprint</category>
+    </item>
+    <item>
       <title>Adenosine deaminase acting on RNA1 mutation in chilblain lupus treated with tofacitinib.</title>
       <link>https://doi.org/10.1016/j.jdcr.2026.03.053</link>
       <guid isPermaLink="false">doi:10.1016/j.jdcr.2026.03.053</guid>
@@ -743,228 +943,28 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Functional characterization of dynamic nascent RNA folding ensembles in real time.</title>
+      <link>https://doi.org/10.1126/sciadv.aec4037</link>
+      <guid isPermaLink="false">doi:10.1126/sciadv.aec4037</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-03-20 · Science advances · Gor K, Geissen EM, Duss O. RNA structure starts forming cotranscriptionally as the nascent RNA emerges from the RNA polymerase and is dynamically modulated by cellular factors. How individual RNA conformations, out of an ensemble of RNA molecules, relate to function is not well understood. Here, developing multicolor single-molecule fluorescence microscopy experiments, we track in real time nascent RNA structure formation, functionally…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Paraspeckle condensation is controlled via TDP-43 polymerization and linked to neuroprotection.</title>
+      <link>https://doi.org/10.1038/s41556-026-01895-y</link>
+      <guid isPermaLink="false">doi:10.1038/s41556-026-01895-y</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-03-18 · Nature cell biology · Hodgson RE, Huang WP, Lang R, Kumar V, An H, Stender EGP, Chalakova ZP, Driver MD, Sanchez Avila A, Ellis BCS, Day E, Rayment JA, Baeg K, Strange A, Moll T, Wright GSA, van Vugt JJFA, Allen SP, Locker N, Pitout I, Fletcher S, Onck PR, Duss O, Cooper-Knock J, Shelkovnikova TA. The paraspeckle is a disease-relevant biomolecular condensate assembled from long non-coding RNA (lncRNA) NEAT1_2 ribonucleoprotein particles. Paraspeckle biogenesis is suppressed in normal tissues, yet it can be rapidly upregulated under stress. Here we demonstrate that a neurodegeneration-linked RNA-binding protein TDP-43 inhibits NEAT1_2 ribonucleoprotein particle condensation into the paraspeckle, in a…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>Functional coupling between ribosomal RNA transcription and processing guided by stable transcription factor binding</title>
       <link>https://doi.org/10.64898/2026.03.17.712431</link>
       <guid isPermaLink="false">doi:10.64898/2026.03.17.712431</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-03-18 · bioRxiv · Chaban A, Qureshi NS, Duss O. Summary Coordinating ribosomal RNA (rRNA) transcription, folding and processing is essential for bacterial ribosome assembly. Yet, the molecular mechanisms underlying this coordination remain poorly understood. Particularly, whether the rRNA transcription antitermination complex (rrnTAC: NusA, NusG, NusB, NusE, S4, SuhB) orchestrates this coordination remains unclear. Here, we develop a suite of multi-color…</description>
       <category>preprint</category>
-    </item>
-    <item>
-      <title>A streamlined, nanopore-compatible 5PSeq protocol for rapid phenotypic antimicrobial sensitivity testing.</title>
-      <link>https://doi.org/10.1016/j.crmeth.2026.101327</link>
-      <guid isPermaLink="false">doi:10.1016/j.crmeth.2026.101327</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-12 · Cell reports methods · Liu H, Huch S, Hull R, Garcia FR, Nersisyan L, Yin X, Chen WH, Du J, Pelechano V. Antimicrobial resistance (AMR) poses a significant threat to public health. Rapid and accurate antimicrobial sensitivity testing is essential to guide effective treatment. Here, we present "simplified 5PSeq" (s5PSeq), a streamlined protocol for profiling 5' monophosphorylated (5'P) mRNA degradation intermediates that reflect ribosome dynamics in vivo. By capturing antibiotic-induced, context-specific ribosome…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>A Case of Lepromatous Leprosy: Role of Additional Special Stains in Diagnosis.</title>
-      <link>https://doi.org/10.1097/dad.0000000000003257</link>
-      <guid isPermaLink="false">doi:10.1097/dad.0000000000003257</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-05 · The American Journal of dermatopathology · Midgette B, Hwang J, Gottesman SP. AbstractLepromatous leprosy, more commonly seen in endemic areas, is a severe multi-bacillary granulomatous infection of the skin and peripheral nerves, which leads to facial disfigurement and digital auto-amputation. Although treatable with multidrug therapy, diagnosis and early intervention remains of paramount importance. The bacilli are strongly positive with Fite special stain, and to this day this stain…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Structural basis of RNA-guided transcription by a dCas12f-σ&lt;sup&gt;E&lt;/sup&gt;-RNAP complex.</title>
-      <link>https://doi.org/10.1038/s41586-026-10178-3</link>
-      <guid isPermaLink="false">doi:10.1038/s41586-026-10178-3</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-04 · Nature · Xiao R, Hoffmann FT, Xie D, Wiegand T, Palmieri AI, Sternberg SH, Chang L. In both natural and engineered biological systems, RNA-guided proteins have emerged as critical transcriptional regulators by modulating RNA polymerase (RNAP) and its associated factors1-3. In bacteria, diverse clades of repurposed TnpB and CRISPR-associated proteins repress gene expression by blocking transcription initiation or elongation, enabling non-canonical modes of regulatory control and adaptive…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Mindful approaches: Association between atopic dermatitis and autism spectrum disorder and use of visual storyboards.</title>
-      <link>https://doi.org/10.25251/27mhm173</link>
-      <guid isPermaLink="false">doi:10.25251/27mhm173</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-02 · Dermatology online journal · Mumber H, Strunk A, Kakwan M, Finelt N, Gottesman SP. This study compared the prevalence of atopic dermatitis (AD) in pediatric patients with autism spectrum disorder (ASD) versus controls and explored approaches to AD management in children with ASD. We conducted a cross-sectional analysis of the International Business Machines Explorys electronic medical records database in the United States from January 1, 2017, to December 31, 2019. The primary outcome was…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>YqeK governs the acquisition and removal of nucleoside tetraphosphate caps in Firmicutes.</title>
-      <link>https://doi.org/10.1093/nar/gkag238</link>
-      <guid isPermaLink="false">doi:10.1093/nar/gkag238</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-01 · Nucleic acids research · Basu D, Ingle S, Luciano DJ, Belasco JG. Nucleoside tetraphosphate (Np4) caps have heretofore been reported in only one bacterial species: the model Gram-negative organism Escherichia coli, where RNAs acquire this epitranscriptomic modification during disulfide stress or when the dinucleoside tetraphosphate (Np4A) hydrolase ApaH is eliminated by mutation. Here, we show that caps of this kind also appear on RNA 5' ends in the prototypical Gram-positive…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Mike Cashel: magic spot magician.</title>
-      <link>https://doi.org/10.1128/jb.00588-25</link>
-      <guid isPermaLink="false">doi:10.1128/jb.00588-25</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-25 · Journal of bacteriology · Hinton DM, Gottesman S. </description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Selective targeting of a histone-like silencer Sfx to the R6K conjugal transfer operon</title>
-      <link>https://doi.org/10.64898/2026.02.23.707533</link>
-      <guid isPermaLink="false">doi:10.64898/2026.02.23.707533</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-24 · bioRxiv · Wang B, Gupta R, Blaine N, Khitiri B, Jordan C, Molotievskiy N, Dunlap D, Finzi L, Artsimovitch I. ABSTRACT Conjugative plasmids drive bacterial evolution and antibiotic resistance spread, yet their gene expression must be silenced to protect the host. A histone-like protein H-NS represses many mobile and sedentary xenogenes but fails to silence the conjugal transfer vir operon of R6K, a prototype IncX plasmid. Instead, R6K encodes its own H-NS homolog, Sfx, to repress the vir operon. Here, we show that, unlike…</description>
-      <category>preprint</category>
-    </item>
-    <item>
-      <title>Harnessing evolution: leveraging bacterial isoprenoid pathway diversity toward improved bioengineering strategies.</title>
-      <link>https://doi.org/10.1128/jb.00441-25</link>
-      <guid isPermaLink="false">doi:10.1128/jb.00441-25</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-17 · Journal of bacteriology · Qabar CM, Marshall BA, Landick R, Cox JS. Isoprenoids play vital roles in all domains of life, from beta-carotene in bacteria to heme in humans. Two distinct metabolic pathways have evolved to synthesize the critical precursor of all mature isoprenoids: the mevalonate (MEV) and the methylerythritol phosphate (MEP) pathways. Here, we quantify the extensive inter- and intra-genus heterogeneity in the usage of these two pathways with particular emphasis on…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Structural modeling and docking analysis of canonical and novel resistance-associated missense mutations in Sudanese Escherichia coli.</title>
-      <link>https://doi.org/10.1038/s41598-026-39491-7</link>
-      <guid isPermaLink="false">doi:10.1038/s41598-026-39491-7</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-13 · Scientific reports · Sage EE, Ibrahim SAE, Firdaus-Raih M, Samhoon SOA, Mohamed AAM, Ahmed TME, Saadaldin MM, Suliman OH, Mohamed O, Mohamed SB, Ali QM. Multidrug-resistant Escherichia coli represents a growing public health challenge in low-resource settings, where therapeutic options and routine genomic surveillance remain limited. Here, we present a structural bioinformatics analysis of resistance-associated missense mutations identified in Sudanese E.coli clinical isolates. Using whole-genome sequencing data from 55 isolates, we performed an integrated in silico…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Multi-omics analyses of evolved &lt;i&gt;Corynebacterium glutamicum&lt;/i&gt; mutants reveal the molecular responses to formaldehyde stress.</title>
-      <link>https://doi.org/10.1016/j.synbio.2026.01.020</link>
-      <guid isPermaLink="false">doi:10.1016/j.synbio.2026.01.020</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-10 · Synthetic and systems biotechnology · Fan L, Cao Q, Zhang Z, Ni X, Lei Y, Shi T, Chen J, Zhang S, Zhou W, Wang Y, Zheng P, Sun J. Formaldehyde serves as a crucial intermediate metabolite during C1 compounds biotransformation. To optimize C1 utilization efficiency, it is essential to identify genes related to formaldehyde tolerance and enhance microbial resistance. Hence, we developed an evolved Corynebacterium glutamicum strain, FM-3, capable of withstanding 2.6 mM formaldehyde-a significant improvement over the parental strain. Integrated…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>The bacterial RNA polymerase-associated CarD protein couples promoter activity to DNA supercoiling.</title>
-      <link>https://doi.org/10.1038/s41467-026-69038-3</link>
-      <guid isPermaLink="false">doi:10.1038/s41467-026-69038-3</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-03 · Nature communications · Forrest D, Warman EA, Grainger DC. RNA polymerase (RNAP) must unwind duplex DNA prior to transcription initiation. In bacteria, unwinding starts at a DNA motif called the promoter -10 element. Specifically, non-template strand bases interact with RNAP to trigger the process. A protein called CarD can support -10 element opening in many microbes. Whilst this most often activates transcription, CarD may repress if the DNA open complex is too stable.…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements</title>
-      <link>https://doi.org/10.64898/2026.01.30.702899</link>
-      <guid isPermaLink="false">doi:10.64898/2026.01.30.702899</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-02 · bioRxiv · Xie W, Gowder M, Bazzano D, Shami AN, Pandey A, Frasca M, Paniker L, de Almeida LP, Bharati BK, Liang J, Tóth A, DeSantis M, Nandakumar J, Nudler E, Mosalaganti S, Pezza R, Cole F, Hammoud SS. Meiotic homolog pairing relies on programmed DNA recombination and large-scale chromosome movements, yet, how these genetic and mechanical events are coordinated remains unclear. ZCWPW1 is a histone reader that recognizes PRDM9-deposited chromatin marks. We identify an unexpected role for ZCWPW1 as a regulator of rapid prophase movements (RPMs). Using super-resolution imaging, we show that ZCWPW1 is strongly…</description>
-      <category>preprint</category>
-    </item>
-    <item>
-      <title>Mycobacterium tuberculosis MutT4/RppH is an RNA pyrophosphohydrolase that forms condensate-like bodies and impacts mRNA degradation.</title>
-      <link>https://doi.org/10.1093/nar/gkag200</link>
-      <guid isPermaLink="false">doi:10.1093/nar/gkag200</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-01 · Nucleic acids research · Cafiero JH, Xiao J, Lepori I, Rapiejko AR, Reddy M, Ibitoye OI, Roberts LA, Sacchettini JC, Siegrist MS, Shell SS. Bacterial adaptation to stress involves changes in transcription and messenger RNA (mRNA) degradation. In Escherichia coli, the Nudix hydrolase RppH initiates mRNA degradation by removing pyrophosphate from mRNA 5'-ends, converting 5'-triphosphates to 5'-monophosphates. We aimed to identify the RppH homolog in the globally important pathogen Mycobacterium tuberculosis (Mtb). We identified the protein encoded by…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Microbial Primer: Bacterial DNA supercoiling.</title>
-      <link>https://doi.org/10.1099/mic.0.001667</link>
-      <guid isPermaLink="false">doi:10.1099/mic.0.001667</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-01 · Microbiology (Reading, England) · Dorman CJ. DNA in most bacterial cells is maintained in an underwound state. The DNA double helix responds to underwinding by adopting a minimum energy conformation through the supercoiling of the duplex, the formation of local single-stranded bubbles or a combination of both. This Microbiology Primer summarizes the key topological features of DNA and describes the topoisomerase enzymes that manage bacterial DNA topology. The…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Cell-free genomics reveals fundamental regulatory principles of the Mycobacterium tuberculosis transcription cycle.</title>
-      <link>https://doi.org/10.1016/j.molcel.2026.01.028</link>
-      <guid isPermaLink="false">doi:10.1016/j.molcel.2026.01.028</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-02-01 · Molecular cell · Froom R, Wolfe MB, Eckartt KN, Mooney RA, Delbeau M, Lilic M, Jaramillo Cartagena A, Rock JM, Darst SA, Landick R, Campbell EA. Tiers of gene regulation govern cellular life. The intrinsic activities of RNA polymerase (RNAP) constitute a primary tier, while direct modulation by accessory transcription factors (TFs) constitutes a secondary tier. Cellular signaling cascades and feedback loops generate tertiary and higher-order tiers. Dissecting gene regulation requires distinguishing direct TF targets at the genome scale from indirect network…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Abundant positively-charged proteins underlie JCVI-Syn3A's expanded nucleoid and ribosome distribution.</title>
-      <link>https://doi.org/10.1371/journal.pcbi.1013898</link>
-      <guid isPermaLink="false">doi:10.1371/journal.pcbi.1013898</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-27 · PLoS computational biology · Roure G, Sivasankar VS, Zia RN. Nucleoid compaction in bacteria is commonly attributed to cytoplasmic crowding, DNA supercoiling, and nucleoid-associated proteins (NAPs). In most bacterial species, including E. coli, these effects condense the chromosome into a subcellular region and largely exclude ribosomes to the surrounding cytoplasm. In contrast, many Mycoplasma-including the Mycoplasma-derived synthetic cell JCVI-Syn3A-exhibit a…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Escherichia coli transcription factors RapA and SspA play opposing roles in tolerance to replication/ transcription conflicts after DNA damage</title>
-      <link>https://doi.org/10.64898/2026.01.23.701399</link>
-      <guid isPermaLink="false">doi:10.64898/2026.01.23.701399</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-24 · bioRxiv · Sass TH, Dominguez ED, Lovett ST. ABSTRACT The ability to clear transcription complexes from DNA is especially important after DNA damage that produces replication stress. Using the bacterium E. coli, we show here that mutations in RNA polymerase that reduce termination, inhibitors of Rho-dependent termination, and inversion of a highly transcribed ribosomal RNA operon both enhance sensitivity to the quinolone ciprofloxacin (CPX); and identify two…</description>
-      <category>preprint</category>
-    </item>
-    <item>
-      <title>Protein synthesis during mouse spermatogenesis.</title>
-      <link>https://doi.org/10.1016/bs.ctdb.2026.01.001</link>
-      <guid isPermaLink="false">doi:10.1016/bs.ctdb.2026.01.001</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-22 · Current topics in developmental biology · Yang L, Hou K, Lee TL, Qi H. Spermatogenesis is composed of three consecutive stages, mitosis, meiosis and spermiogenesis, during which spermatogenic cells undergo continuous molecular and cellular transformation. Regulation of gene expression has been underlying major molecular mechanisms that govern the progressive cell fate determination during spermatogenesis. Besides epigenetic and transcriptional controls, the un-coupled transcription and…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Rop-Mediated Suppression of RpoS Production Increases Resistance to Nitric Oxide.</title>
-      <link>https://doi.org/10.1111/mmi.70051</link>
-      <guid isPermaLink="false">doi:10.1111/mmi.70051</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-20 · Molecular microbiology · Shimizu T, Suzuki S, Fukumoto I, Hamabata T. We identified the RNA-binding protein Rop, encoded on the pOSAK1 plasmid of enterohaemorrhagic Escherichia coli (EHEC), as a novel factor that enhances nitric oxide (NO) resistance, although it has previously been reported to regulate plasmid copy number. The Rop-induced increase in NO resistance was significantly reduced in several small noncoding RNA (sRNA) gene-deficient EHEC mutants. Among these sRNAs, DsrA,…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>A &lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt; Mbox controls a conserved, small upstream ORF via a translational expression platform and Rho-dependent termination of transcription.</title>
-      <link>https://doi.org/10.1261/rna.080735.125</link>
-      <guid isPermaLink="false">doi:10.1261/rna.080735.125</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-16 · RNA (New York, N.Y.) · D'Halluin A, Kipkorir T, Hubert C, Barker D, Arnvig KB. Magnesium is vital for bacterial survival, and its homeostasis is tightly regulated. Intracellular pathogens like Mycobacterium tuberculosis (Mtb) often face host-mediated magnesium limitation, which can be counteracted by upregulating the expression of Mg2+ transporters. This upregulation may be via Mg2+-sensing regulatory RNA such as the Bacillus subtilis ykoK Mbox riboswitch, which acts as a transcriptional…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Bridging the gap: When transcription meets translation.</title>
-      <link>https://doi.org/10.1111/febs.70396</link>
-      <guid isPermaLink="false">doi:10.1111/febs.70396</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-10 · The FEBS journal · Rahil H, Weixlbaumer A. Recruitment of the small ribosomal subunit (30S) to messenger RNA (mRNA) marks a key step in bacterial translation initiation. Recruitment begins with a 30S standby site binding single-stranded mRNA regions at or near the translation initiation region (TIR). Subsequently, the mRNA is accommodated into the 30S mRNA binding channel to initiate translation. An essential part of accommodation is the recognition and…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Single-molecule experiments reveal NusG displaces transcription initiation factor σ70 from mature elongation complexes.</title>
-      <link>https://doi.org/10.1093/nar/gkag001</link>
-      <guid isPermaLink="false">doi:10.1093/nar/gkag001</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-01 · Nucleic acids research · Mukherjee P, Alim S, Shahu S, Mondal S, Chattopadhyay K, Ganji M, Mazumder A. The Escherichia coli transcription initiation factor σ70 was long believed to dissociate from RNA polymerase after promoter escape, following synthesis of short ~9-11 nt RNAs. However, recent evidence indicates σ70 is retained in elongation complexes (ECs), where it enhances pausing-implying that stochastic or factor-mediated displacement is required for processive elongation. Using fluorescence correlation…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Scaly Erythematous Cutaneous Eruption in a 70-Year-Old Woman With a History of Ovarian Cancer: Challenge.</title>
-      <link>https://doi.org/10.1097/dad.0000000000003105</link>
-      <guid isPermaLink="false">doi:10.1097/dad.0000000000003105</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-01 · The American Journal of dermatopathology · Frasier K, Alloo A, Gottesman SP. </description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Scaly Erythematous Cutaneous Eruption in a 70-Year-Old Woman With a History of Ovarian Cancer: Answer.</title>
-      <link>https://doi.org/10.1097/dad.0000000000003106</link>
-      <guid isPermaLink="false">doi:10.1097/dad.0000000000003106</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-01 · The American Journal of dermatopathology · Frasier K, Alloo A, Gottesman SP. </description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Regulation of the Anti-termination RNA Transcription Complex by Lon-Mediated Lambda N Degradation.</title>
-      <link>https://doi.org/10.1007/978-3-032-26629-3_8</link>
-      <guid isPermaLink="false">doi:10.1007/978-3-032-26629-3_8</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-01 · Advances in experimental medicine and biology · Castro M, Lee S, Lee I. The lambda N protein (λN) is an intrinsically unstructured protein functioning to mediate anti-termination transcription of lambda phage RNA during the infection of Escherichia coli (E. coli) host by interacting with the host's macromolecular transcription machinery. In E. coli host, λN is primarily turned over by the ATP-dependent protease Lon. While it has been demonstrated that Escherichia coli Lon (ELon) readily…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Gene Expression Across Growth Stages (GEAGS): Modeling Circuit Dynamics in Batch Cultures.</title>
-      <link>https://doi.org/10.1007/978-1-0716-5304-3_18</link>
-      <guid isPermaLink="false">doi:10.1007/978-1-0716-5304-3_18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-01 · Methods in molecular biology (Clifton, N.J.) · Hu CY, Namboothiri HR. The dynamics of recombinant gene expression in bacterial systems are often modeled under the assumption of constant growth. However, most synthetic gene circuit assays are performed in enclosed batch cultures, where nutrient depletion and physiological transitions from exponential to stationary phase substantially influence transcription, translation, mRNA degradation, and protein dilution. This chapter introduces…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Differential association of primary and alternative σ factors with RNA polymerase of Mycobacterium tuberculosis during transcription elongation.</title>
-      <link>https://doi.org/10.1093/nar/gkaf1459</link>
-      <guid isPermaLink="false">doi:10.1093/nar/gkaf1459</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-01-01 · Nucleic acids research · Hazra N, Mukhopadhyay J. In response to environmental cues, bacteria alter gene expression by switching σ factor(s) that recognize a specific set of promoters. This 'σ-cycle', in which σ binds to RNA polymerase (RNAP) to initiate transcription and is released during transcription elongation, is thought to be an essential step for σ-switching. Studies in Escherichia coli provide evidence that σ70 is stochastically released from the…</description>
-      <category>publication</category>
     </item>
   </channel>
 </rss>
