@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:48:09.614008+00:00",
-  "last_success_at": "2026-12-18T17:48:09.614008+00:00",
+  "updated_at": "2026-12-18T17:54:45.315637+00:00",
+  "last_success_at": "2026-12-18T17:54:45.315637+00:00",
   "queries_successful": 11,
   "queries_attempted": 11,
   "warnings": [],
@@ -9,8 +9,8 @@
     {
       "id": "doi:10.21203/rs.3.rs-11948349/v1",
       "aliases": [
-        "epmc:PPR:PPR1396663",
-        "doi:10.21203/rs.3.rs-11948349/v1"
+        "doi:10.21203/rs.3.rs-11948349/v1",
+        "epmc:PPR:PPR1396663"
       ],
       "title": "A xylose-sensing regulatory circuit enables dual metabolic control of cellulosic isobutanol production in Zymomonas mobilis",
       "date": "2026-12-17",
@@ -41,8 +41,8 @@
     {
       "id": "doi:10.1128/mbio.02239-26",
       "aliases": [
-        "epmc:MED:43196681",
-        "doi:10.1128/mbio.02239-26"
+        "doi:10.1128/mbio.02239-26",
+        "epmc:MED:43196681"
       ],
       "title": "Role for the prophage-encoded transcriptional regulator YbcM in <i>Escherichia coli</i> cell division.",
       "date": "2026-12-16",
@@ -80,8 +80,8 @@
     {
       "id": "doi:10.64898/2026.12.09.771125",
       "aliases": [
-        "epmc:PPR:PPR1391412",
-        "doi:10.64898/2026.12.09.771125"
+        "doi:10.64898/2026.12.09.771125",
+        "epmc:PPR:PPR1391412"
       ],
       "title": "RNA polymerase occlusion factors restrict nucleic-acid engagement",
       "date": "2026-12-12",
@@ -122,8 +122,8 @@
     {
       "id": "doi:10.1126/sciadv.aek4849",
       "aliases": [
-        "epmc:MED:43171493",
-        "doi:10.1126/sciadv.aek4849"
+        "doi:10.1126/sciadv.aek4849",
+        "epmc:MED:43171493"
       ],
       "title": "Structural principles of transcriptional collisions.",
       "date": "2026-12-11",
@@ -159,8 +159,8 @@
     {
       "id": "doi:10.1016/j.mib.2026.102854",
       "aliases": [
-        "epmc:MED:43171873",
-        "doi:10.1016/j.mib.2026.102854"
+        "doi:10.1016/j.mib.2026.102854",
+        "epmc:MED:43171873"
       ],
       "title": "Spatial organization of bacterial RNA metabolism by stress-responsive condensates.",
       "date": "2026-12-11",
@@ -191,8 +191,8 @@
     {
       "id": "doi:10.1016/j.ijbiomac.2026.155575",
       "aliases": [
-        "epmc:MED:43172458",
-        "doi:10.1016/j.ijbiomac.2026.155575"
+        "doi:10.1016/j.ijbiomac.2026.155575",
+        "epmc:MED:43172458"
       ],
       "title": "S-adenosylmethionine synthetase interacts with and inhibits DNA gyrase in Escherichia coli.",
       "date": "2026-12-11",
@@ -300,8 +300,8 @@
     {
       "id": "doi:10.64898/2026.12.03.770916",
       "aliases": [
-        "epmc:PPR:PPR1386051",
-        "doi:10.64898/2026.12.03.770916"
+        "doi:10.64898/2026.12.03.770916",
+        "epmc:PPR:PPR1386051"
       ],
       "title": "The small noncoding RNA, GadY, of the glutamate-dependent acid response is a component of the SOS response to DNA damage in Escherichia coli",
       "date": "2026-12-04",
@@ -335,8 +335,8 @@
     {
       "id": "doi:10.1042/bcj20260473",
       "aliases": [
-        "epmc:MED:43136945",
-        "doi:10.1042/bcj20260473"
+        "doi:10.1042/bcj20260473",
+        "epmc:MED:43136945"
       ],
       "title": "The omega subunit of RNA polymerase modulates sensitivity to Rho-dependent transcription termination in Escherichia coli.",
       "date": "2026-12-04",
@@ -366,8 +366,8 @@
     {
       "id": "doi:10.20944/preprints202612.0412.v1",
       "aliases": [
-        "epmc:PPR:PPR1384312",
-        "doi:10.20944/preprints202612.0412.v1"
+        "doi:10.20944/preprints202612.0412.v1",
+        "epmc:PPR:PPR1384312"
       ],
       "title": "Phase Separation Under Constraint: How Biomolecular Condensates Organize and Actuate Bacterial Cells",
       "date": "2026-12-03",
@@ -397,8 +397,8 @@
     {
       "id": "doi:10.64898/2026.12.02.770818",
       "aliases": [
-        "epmc:PPR:PPR1385187",
-        "doi:10.64898/2026.12.02.770818"
+        "doi:10.64898/2026.12.02.770818",
+        "epmc:PPR:PPR1385187"
       ],
       "title": "Genomic and Proteomic Landscape of dksA Mutants Reveals a Vital Link Between Trans-Translation and Transcription Processivity",
       "date": "2026-12-03",
@@ -435,8 +435,8 @@
     {
       "id": "doi:10.1038/s44319-026-01009-7",
       "aliases": [
-        "epmc:MED:43120018",
-        "doi:10.1038/s44319-026-01009-7"
+        "doi:10.1038/s44319-026-01009-7",
+        "epmc:MED:43120018"
       ],
       "title": "Transcriptional pausing-associated guanine oxidation is a major source of MutY substrates in E. coli.",
       "date": "2026-12-01",
@@ -468,8 +468,8 @@
     {
       "id": "doi:10.71150/jm.2609013",
       "aliases": [
-        "epmc:MED:43168273",
-        "doi:10.71150/jm.2609013"
+        "doi:10.71150/jm.2609013",
+        "epmc:MED:43168273"
       ],
       "title": "Activation of the MazF toxin induces a translation-associated transcriptional response in Pseudomonas putida.",
       "date": "2026-11-30",
@@ -544,8 +544,8 @@
     {
       "id": "doi:10.1073/pnas.2533345123",
       "aliases": [
-        "epmc:MED:43077491",
-        "doi:10.1073/pnas.2533345123"
+        "doi:10.1073/pnas.2533345123",
+        "epmc:MED:43077491"
       ],
       "title": "ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements.",
       "date": "2026-11-24",
@@ -599,8 +599,8 @@
     {
       "id": "doi:10.64898/2026.11.19.767904",
       "aliases": [
-        "epmc:PPR:PPR1373627",
-        "doi:10.64898/2026.11.19.767904"
+        "doi:10.64898/2026.11.19.767904",
+        "epmc:PPR:PPR1373627"
       ],
       "title": "ppGpp regulates NAD-RNA decapping by Escherichia coli NudC and RppH",
       "date": "2026-11-20",
@@ -633,8 +633,8 @@
     {
       "id": "doi:10.1128/jb.00421-26",
       "aliases": [
-        "epmc:MED:43055688",
-        "doi:10.1128/jb.00421-26"
+        "doi:10.1128/jb.00421-26",
+        "epmc:MED:43055688"
       ],
       "title": "Deletion of the ribosomal protein gene <i>rpmJ</i> activates <i>zntA</i> transcription through a translation-dependent mechanism in <i>Escherichia coli</i>.",
       "date": "2026-11-19",
@@ -706,8 +706,8 @@
     {
       "id": "doi:10.64898/2026.11.17.767251",
       "aliases": [
-        "epmc:PPR:PPR1371276",
-        "doi:10.64898/2026.11.17.767251"
+        "doi:10.64898/2026.11.17.767251",
+        "epmc:PPR:PPR1371276"
       ],
       "title": "The dynamic expressome of Pseudomonas putida : condition-dependent remodelling of the RNA polymerase interactome",
       "date": "2026-11-17",
@@ -739,8 +739,8 @@
     {
       "id": "doi:10.64898/2026.11.13.765983",
       "aliases": [
-        "epmc:PPR:PPR1368633",
-        "doi:10.64898/2026.11.13.765983"
+        "doi:10.64898/2026.11.13.765983",
+        "epmc:PPR:PPR1368633"
       ],
       "title": "Expanded ME-model analysis capabilities enable genetic recoding, proteostasis, RNA decay, and cofactor essentiality in bacterial models",
       "date": "2026-11-16",
@@ -773,8 +773,8 @@
     {
       "id": "doi:10.1261/rna.081219.126",
       "aliases": [
-        "epmc:MED:43009282",
-        "doi:10.1261/rna.081219.126"
+        "doi:10.1261/rna.081219.126",
+        "epmc:MED:43009282"
       ],
       "title": "The leader-trailer helix of pre-16S rRNA increases the speed and efficiency of 30S subunit biogenesis in Escherichia coli.",
       "date": "2026-11-10",
@@ -804,8 +804,8 @@
     {
       "id": "doi:10.1021/acssynbio.6c00575",
       "aliases": [
-        "epmc:MED:43123966",
-        "doi:10.1021/acssynbio.6c00575"
+        "doi:10.1021/acssynbio.6c00575",
+        "epmc:MED:43123966"
       ],
       "title": "Transcription Terminators with Context-Dependent Promoter and Terminator Activities.",
       "date": "2026-11-03",
@@ -835,8 +835,8 @@
     {
       "id": "doi:10.3390/molecules31213949",
       "aliases": [
-        "epmc:MED:43029264",
-        "doi:10.3390/molecules31213949"
+        "doi:10.3390/molecules31213949",
+        "epmc:MED:43029264"
       ],
       "title": "Quinolone Antimicrobials: A Medicinal Chemistry Perspective on Structural Evolution, Pharmacology, and Computational Profiling.",
       "date": "2026-11-02",
@@ -869,8 +869,8 @@
     {
       "id": "doi:10.1093/jb/mvag077",
       "aliases": [
-        "epmc:MED:42963912",
-        "doi:10.1093/jb/mvag077"
+        "doi:10.1093/jb/mvag077",
+        "epmc:MED:42963912"
       ],
       "title": "RNA recognition and cleavage in archaeal ribosome biogenesis: insights from FAU-1.",
       "date": "2026-10-31",
@@ -899,8 +899,8 @@
     {
       "id": "doi:10.1128/mbio.02180-26",
       "aliases": [
-        "epmc:MED:42925041",
-        "doi:10.1128/mbio.02180-26"
+        "doi:10.1128/mbio.02180-26",
+        "epmc:MED:42925041"
       ],
       "title": "The core interaction network of transcription elongation factors is broadly maintained across diverse bacteria.",
       "date": "2026-10-23",
@@ -936,8 +936,8 @@
     {
       "id": "doi:10.1016/j.biosystems.2026.105985",
       "aliases": [
-        "epmc:MED:42906789",
-        "doi:10.1016/j.biosystems.2026.105985"
+        "doi:10.1016/j.biosystems.2026.105985",
+        "epmc:MED:42906789"
       ],
       "title": "Emergence of bimodal First Passage Time distributions from Transcription Translation Coupling.",
       "date": "2026-10-21",
@@ -967,8 +967,8 @@
     {
       "id": "doi:10.1073/pnas.2621525123",
       "aliases": [
-        "epmc:MED:42886713",
-        "doi:10.1073/pnas.2621525123"
+        "doi:10.1073/pnas.2621525123",
+        "epmc:MED:42886713"
       ],
       "title": "Dynamic partitioning shapes the in vivo organization of the <i>Escherichia coli</i> RNA degradosome.",
       "date": "2026-10-16",
@@ -1040,8 +1040,8 @@
     {
       "id": "doi:10.1016/j.jmb.2026.170068",
       "aliases": [
-        "epmc:MED:42869219",
-        "doi:10.1016/j.jmb.2026.170068"
+        "doi:10.1016/j.jmb.2026.170068",
+        "epmc:MED:42869219"
       ],
       "title": "Determinants of Etoposide Hypersensitivity Span All of the Top2 Alpha Catalytic Domains.",
       "date": "2026-10-13",
@@ -1079,8 +1079,8 @@
     {
       "id": "doi:10.1128/mbio.01705-26",
       "aliases": [
-        "epmc:MED:42852890",
-        "doi:10.1128/mbio.01705-26"
+        "doi:10.1128/mbio.01705-26",
+        "epmc:MED:42852890"
       ],
       "title": "BR-bodies link RNA homeostasis to stress tolerance and intracellular fitness in <i>Brucella</i>.",
       "date": "2026-10-09",
@@ -1161,8 +1161,8 @@
     {
       "id": "doi:10.1021/acssynbio.6c00389",
       "aliases": [
-        "epmc:MED:42916581",
-        "doi:10.1021/acssynbio.6c00389"
+        "doi:10.1021/acssynbio.6c00389",
+        "epmc:MED:42916581"
       ],
       "title": "Mining Phage Genomes for Regulatory Elements to Develop a SynBio Toolbox for Non-Model Pseudomonads.",
       "date": "2026-10-01",
@@ -1194,8 +1194,8 @@
     {
       "id": "doi:10.1016/j.isci.2026.117717",
       "aliases": [
-        "epmc:MED:42866694",
-        "doi:10.1016/j.isci.2026.117717"
+        "doi:10.1016/j.isci.2026.117717",
+        "epmc:MED:42866694"
       ],
       "title": "Decoding how RNase E membrane targeting controls RNA degradosome activity in <i>Pseudomonas aeruginosa</i>.",
       "date": "2026-10-01",
@@ -1309,8 +1309,8 @@
     {
       "id": "doi:10.64898/2026.09.05.749240",
       "aliases": [
-        "epmc:PPR:PPR1317701",
-        "doi:10.64898/2026.09.05.749240"
+        "doi:10.64898/2026.09.05.749240",
+        "epmc:PPR:PPR1317701"
       ],
       "title": "H-NS silences antiviral immunity through 3D chromatin compaction",
       "date": "2026-09-11",
@@ -1351,8 +1351,8 @@
     {
       "id": "doi:10.64898/2026.09.09.750377",
       "aliases": [
-        "epmc:PPR:PPR1317840",
-        "doi:10.64898/2026.09.09.750377"
+        "doi:10.64898/2026.09.09.750377",
+        "epmc:PPR:PPR1317840"
       ],
       "title": "Deep shifts in Evolutionary Rate Trajectories of Ancient Bacterial Genes",
       "date": "2026-09-10",
@@ -1385,8 +1385,8 @@
     {
       "id": "doi:10.1128/spectrum.02206-26",
       "aliases": [
-        "epmc:MED:42657898",
-        "doi:10.1128/spectrum.02206-26"
+        "doi:10.1128/spectrum.02206-26",
+        "epmc:MED:42657898"
       ],
       "title": "Coordinated topoisomerase function shapes the fluoroquinolone response of <i>Chlamydia trachomatis</i>.",
       "date": "2026-08-27",
@@ -1420,8 +1420,8 @@
     {
       "id": "doi:10.1038/s41467-026-76859-9",
       "aliases": [
-        "epmc:MED:42802233",
-        "doi:10.1038/s41467-026-76859-9"
+        "doi:10.1038/s41467-026-76859-9",
+        "epmc:MED:42802233"
       ],
       "title": "Bacterial ribonucleoprotein bodies maintain an acidic pH environment as a mechanism of enzyme regulation.",
       "date": "2026-08-27",
@@ -1461,8 +1461,8 @@
     {
       "id": "doi:10.64898/2026.08.13.744598",
       "aliases": [
-        "epmc:PPR:PPR1299147",
-        "doi:10.64898/2026.08.13.744598"
+        "doi:10.64898/2026.08.13.744598",
+        "epmc:PPR:PPR1299147"
       ],
       "title": "DNA gyrase in live bacteria forms liquid condensates through weak multivalent bonding of excess GyrB",
       "date": "2026-08-14",
@@ -1501,8 +1501,8 @@
     {
       "id": "doi:10.64898/2026.08.11.744331",
       "aliases": [
-        "epmc:PPR:PPR1297415",
-        "doi:10.64898/2026.08.11.744331"
+        "doi:10.64898/2026.08.11.744331",
+        "epmc:PPR:PPR1297415"
       ],
       "title": "The intrinsically disordered AR2 domain of RNase E binds mRNA translation initiation regions",
       "date": "2026-08-12",
@@ -1534,8 +1534,8 @@
     {
       "id": "doi:10.1073/pnas.2607774123",
       "aliases": [
-        "epmc:MED:42585009",
-        "doi:10.1073/pnas.2607774123"
+        "doi:10.1073/pnas.2607774123",
+        "epmc:MED:42585009"
       ],
       "title": "Hydrophobic unnatural base pair promotes trigger loop closure and catalysis in cellular RNA polymerase independent of hydrogen bonding.",
       "date": "2026-08-12",
@@ -1572,8 +1572,8 @@
     {
       "id": "doi:10.1093/nar/gkag801",
       "aliases": [
-        "epmc:MED:42581758",
-        "doi:10.1093/nar/gkag801"
+        "doi:10.1093/nar/gkag801",
+        "epmc:MED:42581758"
       ],
       "title": "RNase E resolves toxic condensates by counteracting phase separation of Type II RhlB helicases.",
       "date": "2026-08-01",
@@ -1607,8 +1607,8 @@
     {
       "id": "doi:10.64898/2026.07.20.739707",
       "aliases": [
-        "epmc:PPR:PPR1286469",
-        "doi:10.64898/2026.07.20.739707"
+        "doi:10.64898/2026.07.20.739707",
+        "epmc:PPR:PPR1286469"
       ],
       "title": "Single-molecule nanopore-tweezers analysis of transcription elongation by intact and “stalk-less” yeast RNA polymerase II",
       "date": "2026-07-22",
@@ -1643,8 +1643,8 @@
     {
       "id": "doi:10.64898/2026.07.20.739429",
       "aliases": [
-        "epmc:PPR:PPR1284191",
-        "doi:10.64898/2026.07.20.739429"
+        "doi:10.64898/2026.07.20.739429",
+        "epmc:PPR:PPR1284191"
       ],
       "title": "Chromosome topology gates productive RecA homology search",
       "date": "2026-07-20",
@@ -1678,8 +1678,8 @@
     {
       "id": "doi:10.64898/2026.07.11.737834",
       "aliases": [
-        "epmc:PPR:PPR1279209",
-        "doi:10.64898/2026.07.11.737834"
+        "doi:10.64898/2026.07.11.737834",
+        "epmc:PPR:PPR1279209"
       ],
       "title": "BR-bodies link RNA homeostasis to stress tolerance and intracellular fitness in Brucella",
       "date": "2026-07-13",
@@ -1716,8 +1716,8 @@
     {
       "id": "doi:10.64898/2026.07.10.737580",
       "aliases": [
-        "epmc:PPR:PPR1277212",
-        "doi:10.64898/2026.07.10.737580"
+        "doi:10.64898/2026.07.10.737580",
+        "epmc:PPR:PPR1277212"
       ],
       "title": "OLD sentinel: an abortive tRNase surveys phage replication and DNA defects in RecBCD-compromised cells",
       "date": "2026-07-10",
@@ -1765,8 +1765,8 @@
     {
       "id": "doi:10.1002/advs.76334",
       "aliases": [
-        "epmc:MED:42405926",
-        "doi:10.1002/advs.76334"
+        "doi:10.1002/advs.76334",
+        "epmc:MED:42405926"
       ],
       "title": "Single-Molecule Characterization of Bacterial Factor-Dependent Transcription Activation by Rob.",
       "date": "2026-07-06",
@@ -1802,8 +1802,8 @@
     {
       "id": "doi:10.1016/j.hlife.2026.06.005",
       "aliases": [
-        "epmc:MED:43195135",
-        "doi:10.1016/j.hlife.2026.06.005"
+        "doi:10.1016/j.hlife.2026.06.005",
+        "epmc:MED:43195135"
       ],
       "title": "Why do promising preclinical drugs fail in clinical trials? From a trade-off framework to higher-fidelity models.",
       "date": "2026-07-03",
@@ -1834,8 +1834,8 @@
     {
       "id": "doi:10.3389/fvets.2026.1857970",
       "aliases": [
-        "epmc:MED:42490906",
-        "doi:10.3389/fvets.2026.1857970"
+        "doi:10.3389/fvets.2026.1857970",
+        "epmc:MED:42490906"
       ],
       "title": "Case Report: Suspected hereditary spontaneous hydrocephalus in a Beagle pedigree.",
       "date": "2026-07-03",
@@ -1875,8 +1875,8 @@
     {
       "id": "doi:10.20944/preprints202607.0146.v1",
       "aliases": [
-        "epmc:PPR:PPR1272965",
-        "doi:10.20944/preprints202607.0146.v1"
+        "doi:10.20944/preprints202607.0146.v1",
+        "epmc:PPR:PPR1272965"
       ],
       "title": "Bicyclomycin Attenuates LPS‐Induced Pro‐Inflammatory Markers While Limiting IkB‐NFkB Pathway in Murine RAW264.7 Macrophages",
       "date": "2026-07-02",
@@ -1906,8 +1906,8 @@
     {
       "id": "doi:10.1073/pnas.2609228123",
       "aliases": [
-        "epmc:MED:42378287",
-        "doi:10.1073/pnas.2609228123"
+        "doi:10.1073/pnas.2609228123",
+        "epmc:MED:42378287"
       ],
       "title": "RNA polymerase inhibitors reveal active-site motions essential for the nucleotide addition cycle.",
       "date": "2026-06-30",
@@ -1995,8 +1995,8 @@
     {
       "id": "doi:10.3390/ani16131987",
       "aliases": [
-        "epmc:MED:42450693",
-        "doi:10.3390/ani16131987"
+        "doi:10.3390/ani16131987",
+        "epmc:MED:42450693"
       ],
       "title": "Integrative MRI and Genomics Analyses Prioritize <i>PACSIN1</i> as a Candidate Gene for Cerebellar Ataxia in Border Collies.",
       "date": "2026-06-27",
@@ -2030,8 +2030,8 @@
     {
       "id": "doi:10.1128/aem.00090-26",
       "aliases": [
-        "epmc:MED:42383759",
-        "doi:10.1128/aem.00090-26"
+        "doi:10.1128/aem.00090-26",
+        "epmc:MED:42383759"
       ],
       "title": "Synergistic and individual effects of RNase E, II, and R in the regulation of <i>Escherichia coli</i> growth and metabolism.",
       "date": "2026-06-26",
@@ -2065,8 +2065,8 @@
     {
       "id": "doi:10.64898/2026.06.19.733364",
       "aliases": [
-        "epmc:PPR:PPR1256447",
-        "doi:10.64898/2026.06.19.733364"
+        "doi:10.64898/2026.06.19.733364",
+        "epmc:PPR:PPR1256447"
       ],
       "title": "A nucleic acid host factor enables optimal phage replication in Escherichia coli",
       "date": "2026-06-19",
@@ -2100,8 +2100,8 @@
     {
       "id": "doi:10.1016/bs.mie.2026.05.043",
       "aliases": [
-        "epmc:MED:42778283",
-        "doi:10.1016/bs.mie.2026.05.043"
+        "doi:10.1016/bs.mie.2026.05.043",
+        "epmc:MED:42778283"
       ],
       "title": "Monitoring structural dynamics of nascent bacterial riboswitches responding to TPP within transcriptional complexes.",
       "date": "2026-06-17",
@@ -2134,8 +2134,8 @@
     {
       "id": "doi:10.64898/2026.06.16.732720",
       "aliases": [
-        "epmc:PPR:PPR1255323",
-        "doi:10.64898/2026.06.16.732720"
+        "doi:10.64898/2026.06.16.732720",
+        "epmc:PPR:PPR1255323"
       ],
       "title": "Molecular determinants of Hrp1–RNA recognition underlying yeast RNA Polymerase II transcription attenuation",
       "date": "2026-06-17",
@@ -2218,8 +2218,8 @@
     {
       "id": "doi:10.1038/s41587-026-03160-x",
       "aliases": [
-        "epmc:MED:42230991",
-        "doi:10.1038/s41587-026-03160-x"
+        "doi:10.1038/s41587-026-03160-x",
+        "epmc:MED:42230991"
       ],
       "title": "Programmable, multiplexed and orthogonal gene control in bacteria with attenuated Cas13d systems.",
       "date": "2026-06-02",
@@ -2254,8 +2254,8 @@
     {
       "id": "doi:10.1080/15476286.2026.2678028",
       "aliases": [
-        "epmc:MED:42167936",
-        "doi:10.1080/15476286.2026.2678028"
+        "doi:10.1080/15476286.2026.2678028",
+        "epmc:MED:42167936"
       ],
       "title": "Identification of proteins interacting with the N-terminal half of endoribonuclease RNase E in <i>Escherichia coli</i>.",
       "date": "2026-06-02",
@@ -2290,8 +2290,8 @@
     {
       "id": "doi:10.1093/nar/gkag583",
       "aliases": [
-        "epmc:MED:42268685",
-        "doi:10.1093/nar/gkag583"
+        "doi:10.1093/nar/gkag583",
+        "epmc:MED:42268685"
       ],
       "title": "Selective targeting of a histone-like silencer Sfx to the R6K conjugal transfer operon.",
       "date": "2026-06-01",
@@ -2334,8 +2334,8 @@
     {
       "id": "doi:10.64898/2026.05.29.728758",
       "aliases": [
-        "epmc:PPR:PPR1243580",
-        "doi:10.64898/2026.05.29.728758"
+        "doi:10.64898/2026.05.29.728758",
+        "epmc:PPR:PPR1243580"
       ],
       "title": "The defining features of intrinsic transcription terminators",
       "date": "2026-05-31",
@@ -2367,8 +2367,8 @@
     {
       "id": "doi:10.3390/genes17060621",
       "aliases": [
-        "epmc:MED:42353783",
-        "doi:10.3390/genes17060621"
+        "doi:10.3390/genes17060621",
+        "epmc:MED:42353783"
       ],
       "title": "The Roles of Molecular Chaperones Interacting with the σ<sup>70</sup> Factor in Global Transcription of the <i>Escherichia coli</i> Genome.",
       "date": "2026-05-29",
@@ -2400,8 +2400,8 @@
     {
       "id": "doi:10.3389/fcimb.2026.1813484",
       "aliases": [
-        "epmc:MED:42291312",
-        "doi:10.3389/fcimb.2026.1813484"
+        "doi:10.3389/fcimb.2026.1813484",
+        "epmc:MED:42291312"
       ],
       "title": "Combined transcriptomic and proteomic analyses define conserved host signatures during innate immune perturbations in DF-1 chicken fibroblasts.",
       "date": "2026-05-29",
@@ -2434,8 +2434,8 @@
     {
       "id": "doi:10.1155/crpe/8841595",
       "aliases": [
-        "epmc:MED:42255466",
-        "doi:10.1155/crpe/8841595"
+        "doi:10.1155/crpe/8841595",
+        "epmc:MED:42255466"
       ],
       "title": "Visual Dermatologic Case Report: Juvenile Xanthogranuloma of the Labia Majora in a Pediatric Patient.",
       "date": "2026-05-28",
@@ -2466,8 +2466,8 @@
     {
       "id": "doi:10.64898/2026.05.25.727690",
       "aliases": [
-        "epmc:PPR:PPR1240410",
-        "doi:10.64898/2026.05.25.727690"
+        "doi:10.64898/2026.05.25.727690",
+        "epmc:PPR:PPR1240410"
       ],
       "title": "Dynamic partitioning shapes the in vivo organization of the E. coli RNA degradosome",
       "date": "2026-05-26",
@@ -2500,8 +2500,8 @@
     {
       "id": "doi:10.1038/s41467-026-73393-6",
       "aliases": [
-        "epmc:MED:42177175",
-        "doi:10.1038/s41467-026-73393-6"
+        "doi:10.1038/s41467-026-73393-6",
+        "epmc:MED:42177175"
       ],
       "title": "Human RNA polymerase III termination favors decomposition over facilitated recycling.",
       "date": "2026-05-23",
@@ -2577,8 +2577,8 @@
     {
       "id": "doi:10.1128/msystems.01581-25",
       "aliases": [
-        "epmc:MED:42148773",
-        "doi:10.1128/msystems.01581-25"
+        "doi:10.1128/msystems.01581-25",
+        "epmc:MED:42148773"
       ],
       "title": "Canonical transcription termination mechanisms explain a minority of operons in cyanobacteria.",
       "date": "2026-05-18",
@@ -2613,8 +2613,8 @@
     {
       "id": "doi:10.64898/2026.05.17.725479",
       "aliases": [
-        "epmc:PPR:PPR1209666",
-        "doi:10.64898/2026.05.17.725479"
+        "doi:10.64898/2026.05.17.725479",
+        "epmc:PPR:PPR1209666"
       ],
       "title": "The ω subunit stabilizes transcribing RNA polymerase to balance processivity and collision resolution",
       "date": "2026-05-17",
@@ -2701,8 +2701,8 @@
     {
       "id": "doi:10.1038/s41419-026-08830-x",
       "aliases": [
-        "epmc:MED:42129145",
-        "doi:10.1038/s41419-026-08830-x"
+        "doi:10.1038/s41419-026-08830-x",
+        "epmc:MED:42129145"
       ],
       "title": "A human Staufen1 BAC transgenic mouse exhibits abnormal autophagy and neurodegeneration across the central nervous system.",
       "date": "2026-05-14",
@@ -2738,8 +2738,8 @@
     {
       "id": "doi:10.1038/s44318-026-00793-1",
       "aliases": [
-        "epmc:MED:42115746",
-        "doi:10.1038/s44318-026-00793-1"
+        "doi:10.1038/s44318-026-00793-1",
+        "epmc:MED:42115746"
       ],
       "title": "Short autoinhibitory sequences control phase separation of an essential bacterial transcription termination factor.",
       "date": "2026-05-11",
@@ -2774,8 +2774,8 @@
     {
       "id": "doi:10.64898/2026.05.08.723598",
       "aliases": [
-        "epmc:PPR:PPR1211056",
-        "doi:10.64898/2026.05.08.723598"
+        "doi:10.64898/2026.05.08.723598",
+        "epmc:PPR:PPR1211056"
       ],
       "title": "Structural and functional insights into the Rcs phosphorelay",
       "date": "2026-05-09",
@@ -2858,8 +2858,8 @@
     {
       "id": "doi:10.1183/13993003.01171-2025",
       "aliases": [
-        "epmc:MED:41381228",
-        "doi:10.1183/13993003.01171-2025"
+        "doi:10.1183/13993003.01171-2025",
+        "epmc:MED:41381228"
       ],
       "title": "Rescue of the CFTR chloride channel with nonsense mutations is markedly improved under inflammatory conditions.",
       "date": "2026-05-07",
@@ -2895,8 +2895,8 @@
     {
       "id": "doi:10.64898/2026.05.05.723076",
       "aliases": [
-        "epmc:PPR:PPR1211546",
-        "doi:10.64898/2026.05.05.723076"
+        "doi:10.64898/2026.05.05.723076",
+        "epmc:PPR:PPR1211546"
       ],
       "title": "Reh1 is Required for Nonfunctional 25S RNA Decay",
       "date": "2026-05-07",
@@ -2977,8 +2977,8 @@
     {
       "id": "doi:10.1093/nar/gkag407",
       "aliases": [
-        "epmc:MED:42087788",
-        "doi:10.1093/nar/gkag407"
+        "doi:10.1093/nar/gkag407",
+        "epmc:MED:42087788"
       ],
       "title": "Omnivore RNA pyrophosphatase: a versatile enzyme that efficiently removes diverse protecting groups from the 5' end of RNA.",
       "date": "2026-05-01",
@@ -3008,8 +3008,8 @@
     {
       "id": "doi:10.1158/1541-7786.mcr-26-0150",
       "aliases": [
-        "epmc:MED:42076940",
-        "doi:10.1158/1541-7786.mcr-26-0150"
+        "doi:10.1158/1541-7786.mcr-26-0150",
+        "epmc:MED:42076940"
       ],
       "title": "Correction: NP-ALT, a Liposomal:Peptide Drug, Blocks p27Kip1 Phosphorylation to Induce Oxidative Stress, Necroptosis, and Regression in Therapy-Resistant Breast Cancer Cells.",
       "date": "2026-05-01",
@@ -3051,8 +3051,8 @@
     {
       "id": "doi:10.1158/1541-7786.mcr-26-0146",
       "aliases": [
-        "epmc:MED:42076942",
-        "doi:10.1158/1541-7786.mcr-26-0146"
+        "doi:10.1158/1541-7786.mcr-26-0146",
+        "epmc:MED:42076942"
       ],
       "title": "Correction: Dual Inhibition of CDK4 and CDK2 via Targeting p27 Tyrosine Phosphorylation Induces a Potent and Durable Response in Breast Cancer Cells.",
       "date": "2026-05-01",
@@ -3085,8 +3085,8 @@
     {
       "id": "doi:10.1016/j.ard.2026.03.002",
       "aliases": [
-        "epmc:MED:42031645",
-        "doi:10.1016/j.ard.2026.03.002"
+        "doi:10.1016/j.ard.2026.03.002",
+        "epmc:MED:42031645"
       ],
       "title": "A pathogenic gut lipoglycan drives systemic thromboinflammation in lupus nephritis.",
       "date": "2026-04-23",
@@ -3131,8 +3131,8 @@
     {
       "id": "doi:10.1007/s12223-026-01457-7",
       "aliases": [
-        "epmc:MED:42008076",
-        "doi:10.1007/s12223-026-01457-7"
+        "doi:10.1007/s12223-026-01457-7",
+        "epmc:MED:42008076"
       ],
       "title": "Mesoporous and magnetic nanoparticle-based delivery of 1-hydroxyphenazine extracted from Pseudomonas aeruginosa enhances antimicrobial activity against different bacterial pathogens.",
       "date": "2026-04-20",
@@ -3163,8 +3163,8 @@
     {
       "id": "doi:10.64898/2026.04.06.716786",
       "aliases": [
-        "epmc:PPR:PPR1216131",
-        "doi:10.64898/2026.04.06.716786"
+        "doi:10.64898/2026.04.06.716786",
+        "epmc:PPR:PPR1216131"
       ],
       "title": "RNA polymerase inhibitors reveal active-site motions essential for the nucleotide-addition cycle",
       "date": "2026-04-07",
@@ -3202,8 +3202,8 @@
     {
       "id": "doi:10.1016/j.jmb.2026.169773",
       "aliases": [
-        "epmc:MED:41932493",
-        "doi:10.1016/j.jmb.2026.169773"
+        "doi:10.1016/j.jmb.2026.169773",
+        "epmc:MED:41932493"
       ],
       "title": "RFA1 Inhibits Rifampicin-resistant RNA Polymerase by a Similar Mechanism as Rifampicin.",
       "date": "2026-04-01",
@@ -3236,8 +3236,8 @@
     {
       "id": "doi:10.1016/j.jdcr.2026.03.053",
       "aliases": [
-        "epmc:MED:42125077",
-        "doi:10.1016/j.jdcr.2026.03.053"
+        "doi:10.1016/j.jdcr.2026.03.053",
+        "epmc:MED:42125077"
       ],
       "title": "Adenosine deaminase acting on RNA1 mutation in chilblain lupus treated with tofacitinib.",
       "date": "2026-03-30",
@@ -3272,8 +3272,8 @@
     {
       "id": "doi:10.1126/science.adv0134",
       "aliases": [
-        "epmc:MED:41411413",
-        "doi:10.1126/science.adv0134"
+        "doi:10.1126/science.adv0134",
+        "epmc:MED:41411413"
       ],
       "title": "Chromatin buffers torsional stress during transcription.",
       "date": "2026-03-26",
@@ -3316,8 +3316,8 @@
     {
       "id": "doi:10.64898/2026.03.23.713837",
       "aliases": [
-        "epmc:PPR:PPR1218186",
-        "doi:10.64898/2026.03.23.713837"
+        "doi:10.64898/2026.03.23.713837",
+        "epmc:PPR:PPR1218186"
       ],
       "title": "RNase E resolves toxic condensates by counteracting phase separation of Type II RhlB helicases",
       "date": "2026-03-25",
@@ -3351,8 +3351,8 @@
     {
       "id": "doi:10.64898/2026.03.25.714103",
       "aliases": [
-        "epmc:PPR:PPR1218184",
-        "doi:10.64898/2026.03.25.714103"
+        "doi:10.64898/2026.03.25.714103",
+        "epmc:PPR:PPR1218184"
       ],
       "title": "Intrinsic features of the RNase E membrane targeting sequence specify RNA degradosome organisation and activity",
       "date": "2026-03-25",
@@ -3385,8 +3385,8 @@
     {
       "id": "doi:10.1080/19490976.2026.2647532",
       "aliases": [
-        "epmc:MED:41873832",
-        "doi:10.1080/19490976.2026.2647532"
+        "doi:10.1080/19490976.2026.2647532",
+        "epmc:MED:41873832"
       ],
       "title": "<i>Porphyromonas gingivalis</i> secreted factors drive epithelial-mesenchymal transition (EMT) through gingipains and an H<sub><b>2</b></sub>S-mediated bacterial defense system.",
       "date": "2026-03-24",
@@ -3424,8 +3424,8 @@
     {
       "id": "doi:10.64898/2026.03.17.712431",
       "aliases": [
-        "epmc:PPR:PPR1219240",
-        "doi:10.64898/2026.03.17.712431"
+        "doi:10.64898/2026.03.17.712431",
+        "epmc:PPR:PPR1219240"
       ],
       "title": "Functional coupling between ribosomal RNA transcription and processing guided by stable transcription factor binding",
       "date": "2026-03-18",
@@ -3456,8 +3456,8 @@
     {
       "id": "doi:10.1016/j.crmeth.2026.101327",
       "aliases": [
-        "epmc:MED:41825450",
-        "doi:10.1016/j.crmeth.2026.101327"
+        "doi:10.1016/j.crmeth.2026.101327",
+        "epmc:MED:41825450"
       ],
       "title": "A streamlined, nanopore-compatible 5PSeq protocol for rapid phenotypic antimicrobial sensitivity testing.",
       "date": "2026-03-12",
@@ -3494,8 +3494,8 @@
     {
       "id": "doi:10.1097/dad.0000000000003257",
       "aliases": [
-        "epmc:MED:41785045",
-        "doi:10.1097/dad.0000000000003257"
+        "doi:10.1097/dad.0000000000003257",
+        "epmc:MED:41785045"
       ],
       "title": "A Case of Lepromatous Leprosy: Role of Additional Special Stains in Diagnosis.",
       "date": "2026-03-05",
@@ -3526,8 +3526,8 @@
     {
       "id": "doi:10.1038/s41586-026-10178-3",
       "aliases": [
-        "epmc:MED:41781609",
-        "doi:10.1038/s41586-026-10178-3"
+        "doi:10.1038/s41586-026-10178-3",
+        "epmc:MED:41781609"
       ],
       "title": "Structural basis of RNA-guided transcription by a dCas12f-σ<sup>E</sup>-RNAP complex.",
       "date": "2026-03-04",
@@ -3562,8 +3562,8 @@
     {
       "id": "doi:10.25251/27mhm173",
       "aliases": [
-        "epmc:MED:42246339",
-        "doi:10.25251/27mhm173"
+        "doi:10.25251/27mhm173",
+        "epmc:MED:42246339"
       ],
       "title": "Mindful approaches: Association between atopic dermatitis and autism spectrum disorder and use of visual storyboards.",
       "date": "2026-03-02",
@@ -3635,8 +3635,8 @@
     {
       "id": "doi:10.1128/jb.00588-25",
       "aliases": [
-        "epmc:MED:41738919",
-        "doi:10.1128/jb.00588-25"
+        "doi:10.1128/jb.00588-25",
+        "epmc:MED:41738919"
       ],
       "title": "Mike Cashel: magic spot magician.",
       "date": "2026-02-25",
@@ -3666,8 +3666,8 @@
     {
       "id": "doi:10.64898/2026.02.23.707533",
       "aliases": [
-        "epmc:PPR:PPR1222504",
-        "doi:10.64898/2026.02.23.707533"
+        "doi:10.64898/2026.02.23.707533",
+        "epmc:PPR:PPR1222504"
       ],
       "title": "Selective targeting of a histone-like silencer Sfx to the R6K conjugal transfer operon",
       "date": "2026-02-24",
@@ -3710,8 +3710,8 @@
     {
       "id": "doi:10.1128/jb.00441-25",
       "aliases": [
-        "epmc:MED:41700894",
-        "doi:10.1128/jb.00441-25"
+        "doi:10.1128/jb.00441-25",
+        "epmc:MED:41700894"
       ],
       "title": "Harnessing evolution: leveraging bacterial isoprenoid pathway diversity toward improved bioengineering strategies.",
       "date": "2026-02-17",
@@ -3743,8 +3743,8 @@
     {
       "id": "doi:10.1038/s41598-026-39491-7",
       "aliases": [
-        "epmc:MED:41688635",
-        "doi:10.1038/s41598-026-39491-7"
+        "doi:10.1038/s41598-026-39491-7",
+        "epmc:MED:41688635"
       ],
       "title": "Structural modeling and docking analysis of canonical and novel resistance-associated missense mutations in Sudanese Escherichia coli.",
       "date": "2026-02-13",
@@ -3783,8 +3783,8 @@
     {
       "id": "doi:10.1016/j.synbio.2026.01.020",
       "aliases": [
-        "epmc:MED:41717495",
-        "doi:10.1016/j.synbio.2026.01.020"
+        "doi:10.1016/j.synbio.2026.01.020",
+        "epmc:MED:41717495"
       ],
       "title": "Multi-omics analyses of evolved <i>Corynebacterium glutamicum</i> mutants reveal the molecular responses to formaldehyde stress.",
       "date": "2026-02-10",
@@ -3824,8 +3824,8 @@
     {
       "id": "doi:10.1038/s41467-026-69038-3",
       "aliases": [
-        "epmc:MED:41634047",
-        "doi:10.1038/s41467-026-69038-3"
+        "doi:10.1038/s41467-026-69038-3",
+        "epmc:MED:41634047"
       ],
       "title": "The bacterial RNA polymerase-associated CarD protein couples promoter activity to DNA supercoiling.",
       "date": "2026-02-03",
@@ -3856,8 +3856,8 @@
     {
       "id": "doi:10.64898/2026.01.30.702899",
       "aliases": [
-        "epmc:PPR:PPR1226758",
-        "doi:10.64898/2026.01.30.702899"
+        "doi:10.64898/2026.01.30.702899",
+        "epmc:PPR:PPR1226758"
       ],
       "title": "ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements",
       "date": "2026-02-02",
@@ -3909,8 +3909,8 @@
     {
       "id": "doi:10.1093/nar/gkag200",
       "aliases": [
-        "epmc:MED:41830327",
-        "doi:10.1093/nar/gkag200"
+        "doi:10.1093/nar/gkag200",
+        "epmc:MED:41830327"
       ],
       "title": "Mycobacterium tuberculosis MutT4/RppH is an RNA pyrophosphohydrolase that forms condensate-like bodies and impacts mRNA degradation.",
       "date": "2026-02-01",
@@ -3948,8 +3948,8 @@
     {
       "id": "doi:10.1099/mic.0.001667",
       "aliases": [
-        "epmc:MED:41686857",
-        "doi:10.1099/mic.0.001667"
+        "doi:10.1099/mic.0.001667",
+        "epmc:MED:41686857"
       ],
       "title": "Microbial Primer: Bacterial DNA supercoiling.",
       "date": "2026-02-01",
@@ -3978,8 +3978,8 @@
     {
       "id": "doi:10.1016/j.molcel.2026.01.028",
       "aliases": [
-        "epmc:MED:41720075",
-        "doi:10.1016/j.molcel.2026.01.028"
+        "doi:10.1016/j.molcel.2026.01.028",
+        "epmc:MED:41720075"
       ],
       "title": "Cell-free genomics reveals fundamental regulatory principles of the Mycobacterium tuberculosis transcription cycle.",
       "date": "2026-02-01",
@@ -4018,8 +4018,8 @@
     {
       "id": "doi:10.1371/journal.pcbi.1013898",
       "aliases": [
-        "epmc:MED:41592128",
-        "doi:10.1371/journal.pcbi.1013898"
+        "doi:10.1371/journal.pcbi.1013898",
+        "epmc:MED:41592128"
       ],
       "title": "Abundant positively-charged proteins underlie JCVI-Syn3A's expanded nucleoid and ribosome distribution.",
       "date": "2026-01-27",
@@ -4088,8 +4088,8 @@
     {
       "id": "doi:10.1016/bs.ctdb.2026.01.001",
       "aliases": [
-        "epmc:MED:42097817",
-        "doi:10.1016/bs.ctdb.2026.01.001"
+        "doi:10.1016/bs.ctdb.2026.01.001",
+        "epmc:MED:42097817"
       ],
       "title": "Protein synthesis during mouse spermatogenesis.",
       "date": "2026-01-22",
@@ -4121,8 +4121,8 @@
     {
       "id": "doi:10.1111/mmi.70051",
       "aliases": [
-        "epmc:MED:41559857",
-        "doi:10.1111/mmi.70051"
+        "doi:10.1111/mmi.70051",
+        "epmc:MED:41559857"
       ],
       "title": "Rop-Mediated Suppression of RpoS Production Increases Resistance to Nitric Oxide.",
       "date": "2026-01-20",
@@ -4154,8 +4154,8 @@
     {
       "id": "doi:10.1261/rna.080735.125",
       "aliases": [
-        "epmc:MED:41271433",
-        "doi:10.1261/rna.080735.125"
+        "doi:10.1261/rna.080735.125",
+        "epmc:MED:41271433"
       ],
       "title": "A <i>Mycobacterium tuberculosis</i> Mbox controls a conserved, small upstream ORF via a translational expression platform and Rho-dependent termination of transcription.",
       "date": "2026-01-16",
@@ -4188,8 +4188,8 @@
     {
       "id": "doi:10.1111/febs.70396",
       "aliases": [
-        "epmc:MED:41518044",
-        "doi:10.1111/febs.70396"
+        "doi:10.1111/febs.70396",
+        "epmc:MED:41518044"
       ],
       "title": "Bridging the gap: When transcription meets translation.",
       "date": "2026-01-10",
@@ -4219,8 +4219,8 @@
     {
       "id": "doi:10.1093/nar/gkag001",
       "aliases": [
-        "epmc:MED:41533562",
-        "doi:10.1093/nar/gkag001"
+        "doi:10.1093/nar/gkag001",
+        "epmc:MED:41533562"
       ],
       "title": "Single-molecule experiments reveal NusG displaces transcription initiation factor σ70 from mature elongation complexes.",
       "date": "2026-01-01",
@@ -4255,8 +4255,8 @@
     {
       "id": "doi:10.1097/dad.0000000000003105",
       "aliases": [
-        "epmc:MED:41459826",
-        "doi:10.1097/dad.0000000000003105"
+        "doi:10.1097/dad.0000000000003105",
+        "epmc:MED:41459826"
       ],
       "title": "Scaly Erythematous Cutaneous Eruption in a 70-Year-Old Woman With a History of Ovarian Cancer: Challenge.",
       "date": "2026-01-01",
@@ -4287,8 +4287,8 @@
     {
       "id": "doi:10.1097/dad.0000000000003106",
       "aliases": [
-        "epmc:MED:41459821",
-        "doi:10.1097/dad.0000000000003106"
+        "doi:10.1097/dad.0000000000003106",
+        "epmc:MED:41459821"
       ],
       "title": "Scaly Erythematous Cutaneous Eruption in a 70-Year-Old Woman With a History of Ovarian Cancer: Answer.",
       "date": "2026-01-01",
@@ -4319,8 +4319,8 @@
     {
       "id": "doi:10.1007/978-3-032-26629-3_8",
       "aliases": [
-        "epmc:MED:42334542",
-        "doi:10.1007/978-3-032-26629-3_8"
+        "doi:10.1007/978-3-032-26629-3_8",
+        "epmc:MED:42334542"
       ],
       "title": "Regulation of the Anti-termination RNA Transcription Complex by Lon-Mediated Lambda N Degradation.",
       "date": "2026-01-01",
@@ -4351,8 +4351,8 @@
     {
       "id": "doi:10.1007/978-1-0716-5304-3_18",
       "aliases": [
-        "epmc:MED:42420738",
-        "doi:10.1007/978-1-0716-5304-3_18"
+        "doi:10.1007/978-1-0716-5304-3_18",
+        "epmc:MED:42420738"
       ],
       "title": "Gene Expression Across Growth Stages (GEAGS): Modeling Circuit Dynamics in Batch Cultures.",
       "date": "2026-01-01",
@@ -4382,8 +4382,8 @@
     {
       "id": "doi:10.1093/nar/gkaf1459",
       "aliases": [
-        "epmc:MED:41505100",
-        "doi:10.1093/nar/gkaf1459"
+        "doi:10.1093/nar/gkaf1459",
+        "epmc:MED:41505100"
       ],
       "title": "Differential association of primary and alternative σ factors with RNA polymerase of Mycobacterium tuberculosis during transcription elongation.",
       "date": "2026-01-01",
@@ -4413,8 +4413,8 @@
     {
       "id": "doi:10.1038/s41586-025-09780-8",
       "aliases": [
-        "epmc:MED:41388205",
-        "doi:10.1038/s41586-025-09780-8"
+        "doi:10.1038/s41586-025-09780-8",
+        "epmc:MED:41388205"
       ],
       "title": "Author Correction: Unravelling cysteine-deficiency-associated rapid weight loss.",
       "date": "2026-01-01",
@@ -4459,8 +4459,8 @@
     {
       "id": "doi:10.64898/2025.12.25.696493",
       "aliases": [
-        "epmc:PPR:PPR1229686",
-        "doi:10.64898/2025.12.25.696493"
+        "doi:10.64898/2025.12.25.696493",
+        "epmc:PPR:PPR1229686"
       ],
       "title": "Intrinsic RNA hairpin-mediated transcription termination at high temperature in Thermus aquaticus",
       "date": "2025-12-25",
