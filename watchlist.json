@@ -4,106 +4,6 @@
   "retention_days": 730,
   "max_pages_per_query": 4,
   "authors": [
-  {
-    "id": "golding",
-    "name": "Ido Golding",
-    "group": "Transcription & RNA dynamics",
-    "surname": "Golding",
-    "initials": "I",
-    "europe_pmc_query": "AUTH:\"Golding I\"",
-    "openalex_id": "",
-    "orcid": "0000-0002-4308-4959"
-  },
-  {
-    "id": "duss",
-    "name": "Olivier Duss",
-    "group": "Transcription-translation coupling",
-    "surname": "Duss",
-    "initials": "O",
-    "europe_pmc_query": "AUTH:\"Duss O\"",
-    "openalex_id": "",
-    "orcid": "0000-0003-0929-3471"
-  },
-  {
-    "id": "nudler",
-    "name": "Evgeny Nudler",
-    "group": "Transcription & termination",
-    "surname": "Nudler",
-    "initials": "E",
-    "europe_pmc_query": "AUTH:\"Nudler E\"",
-    "openalex_id": "",
-    "orcid": "0000-0002-8811-3071"
-  },
-  {
-    "id": "dekker",
-    "name": "Cees Dekker",
-    "group": "DNA topology & single-molecule biophysics",
-    "surname": "Dekker",
-    "initials": "C",
-    "europe_pmc_query": "AUTH:\"Dekker C\"",
-    "openalex_id": "",
-    "orcid": "0000-0001-6273-071X"
-  },
-  {
-    "id": "shixin-liu",
-    "name": "Shixin Liu",
-    "group": "DNA topology & single-molecule biophysics",
-    "surname": "Liu",
-    "initials": "S",
-    "europe_pmc_query": "AUTH:\"Liu S\"",
-    "openalex_id": "",
-    "orcid": "0000-0003-4238-7066"
-  },
-  {
-    "id": "yan-zhang",
-    "name": "Yan Zhang",
-    "group": "RNA stability & decay",
-    "surname": "Zhang",
-    "initials": "Y",
-    "europe_pmc_query": "AUTH:\"Zhang Y\"",
-    "openalex_id": "",
-    "orcid": "0000-0001-5440-1414"
-  },
-  {
-    "id": "chou",
-    "name": "Tom Chou",
-    "group": "Stochastic modeling & TASEP",
-    "surname": "Chou",
-    "initials": "T",
-    "europe_pmc_query": "AUTH:\"Chou T\"",
-    "openalex_id": "",
-    "orcid": "0000-0003-0785-6349"
-  },
-  {
-    "id": "ribeiro",
-    "name": "André S. Ribeiro",
-    "group": "Stochastic modeling & TASEP",
-    "surname": "Ribeiro",
-    "initials": "AS",
-    "europe_pmc_query": "AUTH:\"Ribeiro AS\"",
-    "openalex_id": "",
-    "orcid": "0000-0002-7255-5211"
-  },
-  {
-    "id": "elcock",
-    "name": "Adrian H. Elcock",
-    "group": "Stochastic modeling & TASEP",
-    "surname": "Elcock",
-    "initials": "AH",
-    "europe_pmc_query": "AUTH:\"Elcock AH\"",
-    "openalex_id": "",
-    "orcid": "0000-0003-2820-1376"
-  },
-  {
-    "id": "gene-wei-li",
-    "name": "Gene-Wei Li",
-    "group": "Transcription & termination",
-    "surname": "Li",
-    "initials": "GW",
-    "europe_pmc_query": "AUTH:\"Li GW\"",
-    "openalex_id": "",
-    "orcid": "0000-0001-7036-8511"
-  },
     {
       "id": "landick",
       "name": "Robert Landick",
@@ -112,17 +12,8 @@
       "initials": "R",
       "europe_pmc_query": "AUTH:\"Landick R\"",
       "openalex_id": "",
-      "orcid": ""
-    },
-    {
-      "id": "nudler",
-      "name": "Evgeny Nudler",
-      "group": "Transcription & termination",
-      "surname": "Nudler",
-      "initials": "E",
-      "europe_pmc_query": "AUTH:\"Nudler E\"",
-      "openalex_id": "",
-      "orcid": ""
+      "orcid": "",
+      "collections": []
     },
     {
       "id": "jin",
@@ -132,7 +23,8 @@
       "initials": "DJ",
       "europe_pmc_query": "AUTH:\"Jin DJ\"",
       "openalex_id": "",
-      "orcid": ""
+      "orcid": "",
+      "collections": []
     },
     {
       "id": "belasco",
@@ -142,7 +34,8 @@
       "initials": "JG",
       "europe_pmc_query": "AUTH:\"Belasco JG\"",
       "openalex_id": "",
-      "orcid": ""
+      "orcid": "",
+      "collections": []
     },
     {
       "id": "gottesman",
@@ -152,7 +45,8 @@
       "initials": "S",
       "europe_pmc_query": "AUTH:\"Gottesman S\"",
       "openalex_id": "",
-      "orcid": ""
+      "orcid": "",
+      "collections": []
     },
     {
       "id": "kashlev",
@@ -162,7 +56,141 @@
       "initials": "M",
       "europe_pmc_query": "AUTH:\"Kashlev M\"",
       "openalex_id": "",
-      "orcid": ""
+      "orcid": "",
+      "collections": []
+    },
+    {
+      "id": "golding",
+      "name": "Ido Golding",
+      "group": "Transcription & RNA dynamics",
+      "surname": "Golding",
+      "initials": "I",
+      "europe_pmc_query": "AUTH:\"Golding I\"",
+      "openalex_id": "",
+      "orcid": "0000-0002-4308-4959",
+      "collections": [
+        "RNA Research"
+      ]
+    },
+    {
+      "id": "duss",
+      "name": "Olivier Duss",
+      "group": "Transcription-translation coupling",
+      "surname": "Duss",
+      "initials": "O",
+      "europe_pmc_query": "AUTH:\"Duss O\"",
+      "openalex_id": "",
+      "orcid": "0000-0003-0929-3471",
+      "collections": [
+        "RNA Research"
+      ]
+    },
+    {
+      "id": "nudler",
+      "name": "Evgeny Nudler",
+      "group": "Transcription & termination",
+      "surname": "Nudler",
+      "initials": "E",
+      "europe_pmc_query": "AUTH:\"Nudler E\"",
+      "openalex_id": "",
+      "orcid": "0000-0002-8811-3071",
+      "collections": [
+        "RNA Research"
+      ]
+    },
+    {
+      "id": "dekker",
+      "name": "Cees Dekker",
+      "group": "DNA topology & single-molecule biophysics",
+      "surname": "Dekker",
+      "initials": "C",
+      "europe_pmc_query": "AUTH:\"Dekker C\"",
+      "openalex_id": "",
+      "orcid": "0000-0001-6273-071X",
+      "collections": [
+        "RNA Research"
+      ]
+    },
+    {
+      "id": "shixin-liu",
+      "name": "Shixin Liu",
+      "group": "DNA topology & single-molecule biophysics",
+      "surname": "Liu",
+      "initials": "S",
+      "europe_pmc_query": "AUTH:\"Liu S\"",
+      "openalex_id": "",
+      "orcid": "0000-0003-4238-7066",
+      "collections": [
+        "RNA Research"
+      ]
+    },
+    {
+      "id": "yan-zhang",
+      "name": "Yan Zhang",
+      "group": "RNA stability & decay",
+      "surname": "Zhang",
+      "initials": "Y",
+      "europe_pmc_query": "AUTH:\"Zhang Y\"",
+      "openalex_id": "",
+      "orcid": "0000-0001-5440-1414",
+      "collections": [
+        "RNA Research"
+      ]
+    },
+    {
+      "id": "chou",
+      "name": "Tom Chou",
+      "group": "Stochastic modeling & TASEP",
+      "surname": "Chou",
+      "initials": "T",
+      "europe_pmc_query": "AUTH:\"Chou T\"",
+      "openalex_id": "",
+      "orcid": "0000-0003-0785-6349",
+      "collections": [
+        "RNA Research",
+        "TASEP & Modeling"
+      ]
+    },
+    {
+      "id": "ribeiro",
+      "name": "André S. Ribeiro",
+      "group": "Stochastic modeling & TASEP",
+      "surname": "Ribeiro",
+      "initials": "AS",
+      "europe_pmc_query": "AUTH:\"Ribeiro AS\"",
+      "openalex_id": "",
+      "orcid": "0000-0002-7255-5211",
+      "collections": [
+        "RNA Research",
+        "TASEP & Modeling"
+      ]
+    },
+    {
+      "id": "elcock",
+      "name": "Adrian H. Elcock",
+      "group": "Stochastic modeling & TASEP",
+      "surname": "Elcock",
+      "initials": "AH",
+      "europe_pmc_query": "AUTH:\"Elcock AH\"",
+      "openalex_id": "",
+      "orcid": "0000-0003-2820-1376",
+      "collections": [
+        "RNA Research",
+        "TASEP & Modeling"
+      ]
+    },
+    {
+      "id": "gene-wei-li",
+      "name": "Gene-Wei Li",
+      "group": "Transcription & termination",
+      "surname": "Li",
+      "initials": "GW",
+      "europe_pmc_query": "AUTH:\"Li GW\"",
+      "openalex_id": "",
+      "orcid": "0000-0001-7036-8511",
+      "collections": [
+        "RNA Research"
+      ]
     }
   ],
   "topics": [
