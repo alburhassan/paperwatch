@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:18:41.138243+00:00",
-  "last_success_at": "2026-12-20T05:18:41.138243+00:00",
+  "updated_at": "2026-12-20T12:37:21.437177+00:00",
+  "last_success_at": "2026-12-20T12:37:21.437177+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
@@ -9,8 +9,8 @@
     {
       "id": "doi:10.64898/2026.12.18.775077",
       "aliases": [
-        "epmc:PPR:PPR1397938",
-        "doi:10.64898/2026.12.18.775077"
+        "doi:10.64898/2026.12.18.775077",
+        "epmc:PPR:PPR1397938"
       ],
       "title": "Physiological state-dependent spatial organization of Rho in Escherichia coli",
       "date": "2026-12-18",
