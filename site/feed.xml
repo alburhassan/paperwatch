@@ -4,8 +4,16 @@
     <title>Paperwatch</title>
     <link>https://alburhassan.github.io/paperwatch</link>
     <description>Recent tracked research publications and preprints</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:11:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:18:41 +0000</lastBuildDate>
     <atom:link href="https://alburhassan.github.io/paperwatch/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Physiological state-dependent spatial organization of Rho in Escherichia coli</title>
+      <link>https://doi.org/10.64898/2026.12.18.775077</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.18.775077</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-12-18 · bioRxiv · Behera A, Sen R. Rho is an essential bacterial ATP-dependent RNA helicase that terminates transcription and contributes to transcriptional quality control and genome stability. Although these functions depend on access to RNA, how Rho is spatially organized within bacterial cells and whether its distribution responds to physiological changes remain poorly understood. Here, we investigate the intracellular distribution of functional…</description>
+      <category>preprint</category>
+    </item>
     <item>
       <title>A xylose-sensing regulatory circuit enables dual metabolic control of cellulosic isobutanol production in Zymomonas mobilis</title>
       <link>https://doi.org/10.21203/rs.3.rs-11948349/v1</link>
@@ -111,6 +119,14 @@
       <category>publication</category>
     </item>
     <item>
+      <title>Transcription Terminators with Context-Dependent Promoter and Terminator Activities.</title>
+      <link>https://doi.org/10.1021/acssynbio.6c00575</link>
+      <guid isPermaLink="false">doi:10.1021/acssynbio.6c00575</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-12-01 · ACS synthetic biology · Bao L, Forster AC. A dogma of RNA synthesis is that promoter activity and termination are unrelated processes governed by completely different DNA sequences. Serendipitously, we find that two class II (non-hairpin) terminators for bacteriophage T7 RNA polymerase (RNAP), the natural T7 concatemer junction (CJ) and the artificial vesicular stomatitis virus (VSV) terminator, are context-dependent strong promoters for Escherichia coli…</description>
+      <category>publication</category>
+    </item>
+    <item>
       <title>Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit.</title>
       <link>https://doi.org/10.1063/5.0358810</link>
       <guid isPermaLink="false">doi:10.1063/5.0358810</guid>
@@ -188,14 +204,6 @@
       <guid isPermaLink="false">doi:10.1261/rna.081219.126</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-11-10 · RNA (New York, N.Y.) · Warner BR, Fredrick K. Leader-trailer helices of precursor rRNAs are ubiquitous in bacteria and archaea and are crucial for ribosome biogenesis in Escherichia coli. Here, using an orthogonal ribosome system, we investigate whether an engineered protein-aptamer bridge can functionally substitute for the leader-trailer helix (hLT) of pre-16S rRNA in E. coli. We find that components of such a bridge, and even the 3' aptamer array component…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Transcription Terminators with Context-Dependent Promoter and Terminator Activities.</title>
-      <link>https://doi.org/10.1021/acssynbio.6c00575</link>
-      <guid isPermaLink="false">doi:10.1021/acssynbio.6c00575</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-11-03 · ACS synthetic biology · Bao L, Forster AC. A dogma of RNA synthesis is that promoter activity and termination are unrelated processes governed by completely different DNA sequences. Serendipitously, we find that two class II (non-hairpin) terminators for bacteriophage T7 RNA polymerase (RNAP), the natural T7 concatemer junction (CJ) and the artificial vesicular stomatitis virus (VSV) terminator, are context-dependent strong promoters for Escherichia coli…</description>
       <category>publication</category>
     </item>
     <item>
@@ -957,14 +965,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-03-18 · Nature cell biology · Hodgson RE, Huang WP, Lang R, Kumar V, An H, Stender EGP, Chalakova ZP, Driver MD, Sanchez Avila A, Ellis BCS, Day E, Rayment JA, Baeg K, Strange A, Moll T, Wright GSA, van Vugt JJFA, Allen SP, Locker N, Pitout I, Fletcher S, Onck PR, Duss O, Cooper-Knock J, Shelkovnikova TA. The paraspeckle is a disease-relevant biomolecular condensate assembled from long non-coding RNA (lncRNA) NEAT1_2 ribonucleoprotein particles. Paraspeckle biogenesis is suppressed in normal tissues, yet it can be rapidly upregulated under stress. Here we demonstrate that a neurodegeneration-linked RNA-binding protein TDP-43 inhibits NEAT1_2 ribonucleoprotein particle condensation into the paraspeckle, in a…</description>
       <category>publication</category>
-    </item>
-    <item>
-      <title>Functional coupling between ribosomal RNA transcription and processing guided by stable transcription factor binding</title>
-      <link>https://doi.org/10.64898/2026.03.17.712431</link>
-      <guid isPermaLink="false">doi:10.64898/2026.03.17.712431</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-18 · bioRxiv · Chaban A, Qureshi NS, Duss O. Summary Coordinating ribosomal RNA (rRNA) transcription, folding and processing is essential for bacterial ribosome assembly. Yet, the molecular mechanisms underlying this coordination remain poorly understood. Particularly, whether the rRNA transcription antitermination complex (rrnTAC: NusA, NusG, NusB, NusE, S4, SuhB) orchestrates this coordination remains unclear. Here, we develop a suite of multi-color…</description>
-      <category>preprint</category>
     </item>
   </channel>
 </rss>

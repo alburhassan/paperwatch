@@ -1,11 +1,42 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T22:11:41.451114+00:00",
-  "last_success_at": "2026-12-18T22:11:41.451114+00:00",
+  "updated_at": "2026-12-20T05:18:41.138243+00:00",
+  "last_success_at": "2026-12-20T05:18:41.138243+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
   "papers": [
+    {
+      "id": "doi:10.64898/2026.12.18.775077",
+      "aliases": [
+        "epmc:PPR:PPR1397938",
+        "doi:10.64898/2026.12.18.775077"
+      ],
+      "title": "Physiological state-dependent spatial organization of Rho in Escherichia coli",
+      "date": "2026-12-18",
+      "doi": "10.64898/2026.12.18.775077",
+      "url": "https://doi.org/10.64898/2026.12.18.775077",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Behera A",
+        "Sen R"
+      ],
+      "abstract": "Rho is an essential bacterial ATP-dependent RNA helicase that terminates transcription and contributes to transcriptional quality control and genome stability. Although these functions depend on access to RNA, how Rho is spatially organized within bacterial cells and whether its distribution responds to physiological changes remain poorly understood. Here, we investigate the intracellular distribution of functional…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnase",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-20"
+    },
     {
       "id": "doi:10.21203/rs.3.rs-11948349/v1",
       "aliases": [
@@ -472,6 +503,37 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "doi:10.1021/acssynbio.6c00575",
+      "aliases": [
+        "doi:10.1021/acssynbio.6c00575",
+        "epmc:MED:43123966"
+      ],
+      "title": "Transcription Terminators with Context-Dependent Promoter and Terminator Activities.",
+      "date": "2026-12-01",
+      "doi": "10.1021/acssynbio.6c00575",
+      "url": "https://doi.org/10.1021/acssynbio.6c00575",
+      "venue": "ACS synthetic biology",
+      "type": "publication",
+      "authors": [
+        "Bao L",
+        "Forster AC"
+      ],
+      "abstract": "A dogma of RNA synthesis is that promoter activity and termination are unrelated processes governed by completely different DNA sequences. Serendipitously, we find that two class II (non-hairpin) terminators for bacteriophage T7 RNA polymerase (RNAP), the natural T7 concatemer junction (CJ) and the artificial vesicular stomatitis virus (VSV) terminator, are context-dependent strong promoters for Escherichia coli…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "doi:10.1063/5.0358810",
       "aliases": [
         "doi:10.1063/5.0358810",
@@ -830,37 +892,6 @@
       "matches": [
         {
           "id": "rnase",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1021/acssynbio.6c00575",
-      "aliases": [
-        "doi:10.1021/acssynbio.6c00575",
-        "epmc:MED:43123966"
-      ],
-      "title": "Transcription Terminators with Context-Dependent Promoter and Terminator Activities.",
-      "date": "2026-11-03",
-      "doi": "10.1021/acssynbio.6c00575",
-      "url": "https://doi.org/10.1021/acssynbio.6c00575",
-      "venue": "ACS synthetic biology",
-      "type": "publication",
-      "authors": [
-        "Bao L",
-        "Forster AC"
-      ],
-      "abstract": "A dogma of RNA synthesis is that promoter activity and termination are unrelated processes governed by completely different DNA sequences. Serendipitously, we find that two class II (non-hairpin) terminators for bacteriophage T7 RNA polymerase (RNAP), the natural T7 concatemer junction (CJ) and the artificial vesicular stomatitis virus (VSV) terminator, are context-dependent strong promoters for Escherichia coli…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "rnap",
           "kind": "topic",
           "method": "keyword",
           "position": null
