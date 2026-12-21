@@ -1,10 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:46:10.873019+00:00",
-  "last_success_at": "2026-12-20T21:46:10.873019+00:00",
-  "queries_successful": 21,
+  "updated_at": "2026-12-21T05:54:12.633966+00:00",
+  "last_success_at": "2026-12-21T05:54:12.633966+00:00",
+  "queries_successful": 20,
   "queries_attempted": 21,
-  "warnings": [],
+  "warnings": [
+    "DNA topology (Europe PMC): HTTP 503; retained previous results."
+  ],
   "papers": [
     {
       "id": "doi:10.64898/2026.12.18.775077",
