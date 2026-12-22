@@ -4,8 +4,16 @@
     <title>Paperwatch</title>
     <link>https://alburhassan.github.io/paperwatch</link>
     <description>Recent tracked research publications and preprints</description>
-    <lastBuildDate>Tue, 22 Dec 2026 14:21:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:18:44 +0000</lastBuildDate>
     <atom:link href="https://alburhassan.github.io/paperwatch/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Non-Canonical Sok sRNA (SokX) Modulates Acid Stress Response in Escherichia coli.</title>
+      <link>https://doi.org/10.1093/femsle/fnag151</link>
+      <guid isPermaLink="false">doi:10.1093/femsle/fnag151</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-12-21 · FEMS microbiology letters · Thakur P, Dutta T. Small regulatory RNAs (sRNAs) are key modulators of bacterial stress adaptation, yet many remain functionally uncharacterized. In this study, we investigated the regulation and role of SokX, a 59-nucleotide non-canonical member of the Sok family, in Escherichia coli. Expression analysis revealed that SokX is growth phase-dependent and is strongly induced under acidic conditions. Regulatory studies demonstrated that…</description>
+      <category>publication</category>
+    </item>
     <item>
       <title>Physiological state-dependent spatial organization of Rho in Escherichia coli</title>
       <link>https://doi.org/10.64898/2026.12.18.775077</link>
@@ -956,14 +964,6 @@
       <guid isPermaLink="false">doi:10.1126/sciadv.aec4037</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-03-20 · Science advances · Gor K, Geissen EM, Duss O. RNA structure starts forming cotranscriptionally as the nascent RNA emerges from the RNA polymerase and is dynamically modulated by cellular factors. How individual RNA conformations, out of an ensemble of RNA molecules, relate to function is not well understood. Here, developing multicolor single-molecule fluorescence microscopy experiments, we track in real time nascent RNA structure formation, functionally…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Paraspeckle condensation is controlled via TDP-43 polymerization and linked to neuroprotection.</title>
-      <link>https://doi.org/10.1038/s41556-026-01895-y</link>
-      <guid isPermaLink="false">doi:10.1038/s41556-026-01895-y</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-18 · Nature cell biology · Hodgson RE, Huang WP, Lang R, Kumar V, An H, Stender EGP, Chalakova ZP, Driver MD, Sanchez Avila A, Ellis BCS, Day E, Rayment JA, Baeg K, Strange A, Moll T, Wright GSA, van Vugt JJFA, Allen SP, Locker N, Pitout I, Fletcher S, Onck PR, Duss O, Cooper-Knock J, Shelkovnikova TA. The paraspeckle is a disease-relevant biomolecular condensate assembled from long non-coding RNA (lncRNA) NEAT1_2 ribonucleoprotein particles. Paraspeckle biogenesis is suppressed in normal tissues, yet it can be rapidly upregulated under stress. Here we demonstrate that a neurodegeneration-linked RNA-binding protein TDP-43 inhibits NEAT1_2 ribonucleoprotein particle condensation into the paraspeckle, in a…</description>
       <category>publication</category>
     </item>
   </channel>
