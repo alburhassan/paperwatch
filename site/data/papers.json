@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T15:47:05.055930+00:00",
-  "last_success_at": "2026-12-21T15:47:05.055930+00:00",
+  "updated_at": "2026-12-22T00:48:35.863022+00:00",
+  "last_success_at": "2026-12-22T00:48:35.863022+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
@@ -56591,46 +56591,6 @@
       "matches": [
         {
           "id": "rnase",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1080/10409238.2016.1269717",
-      "aliases": [
-        "doi:10.1080/10409238.2016.1269717",
-        "epmc:MED:28006965"
-      ],
-      "title": "Nucleolus-like compartmentalization of the transcription machinery in fast-growing bacterial cells.",
-      "date": "2016-12-23",
-      "doi": "10.1080/10409238.2016.1269717",
-      "url": "https://doi.org/10.1080/10409238.2016.1269717",
-      "venue": "Critical reviews in biochemistry and molecular biology",
-      "type": "publication",
-      "authors": [
-        "Jin DJ",
-        "Mata Martin C",
-        "Sun Z",
-        "Cagliero C",
-        "Zhou YN"
-      ],
-      "abstract": "We have learned a great deal about RNA polymerase (RNA Pol), transcription factors, and the transcriptional regulation mechanisms in prokaryotes for specific genes, operons, or transcriptomes. However, we have only begun to understand how the transcription machinery is three-dimensionally (3D) organized into bacterial chromosome territories to orchestrate the transcription process and to maintain harmony with the…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "jin",
-          "kind": "author",
-          "method": "name",
-          "position": "first"
-        },
-        {
-          "id": "rnap",
           "kind": "topic",
           "method": "keyword",
           "position": null
