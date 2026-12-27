@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:03:21.042357+00:00",
-  "last_success_at": "2026-12-26T22:03:21.042357+00:00",
+  "updated_at": "2026-12-27T06:00:05.085840+00:00",
+  "last_success_at": "2026-12-27T06:00:05.085840+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
@@ -56584,38 +56584,6 @@
         "Lee K"
       ],
       "abstract": "RraA is a protein inhibitor of RNase E, which degrades and processes numerous RNAs in Escherichia coli. Streptomyces coelicolor also contains homologs of RNase E and RraA, RNase ES and RraAS1/RraAS2, respectively. Here, we report that, unlike other RraA homologs, RraAS1 directly interacts with the catalytic domain of RNase ES to exert its inhibitory effect. We further show that rraAS1 gene deletion in S. coelicolor…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "rnase",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1128/jb.00703-16",
-      "aliases": [
-        "doi:10.1128/jb.00703-16",
-        "epmc:MED:27821608"
-      ],
-      "title": "Role of RNase Y in Clostridium perfringens mRNA Decay and Processing.",
-      "date": "2016-12-28",
-      "doi": "10.1128/jb.00703-16",
-      "url": "https://doi.org/10.1128/jb.00703-16",
-      "venue": "Journal of bacteriology",
-      "type": "publication",
-      "authors": [
-        "Obana N",
-        "Nakamura K",
-        "Nomura N"
-      ],
-      "abstract": "RNase Y is a major endoribonuclease that plays a crucial role in mRNA degradation and processing. We study the role of RNase Y in the Gram-positive anaerobic pathogen Clostridium perfringens, which until now has not been well understood. Our study implies an important role for RNase Y-mediated RNA degradation and processing in virulence gene expression and the physiological development of the organism. We began by…",
       "sources": [
         "Europe PMC"
       ],
