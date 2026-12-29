@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T22:42:48.159955+00:00",
-  "last_success_at": "2026-12-28T22:42:48.159955+00:00",
+  "updated_at": "2026-12-29T07:24:36.366768+00:00",
+  "last_success_at": "2026-12-29T07:24:36.366768+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
@@ -56553,43 +56553,6 @@
       "matches": [
         {
           "id": "coupling",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1007/s12275-017-6518-0",
-      "aliases": [
-        "doi:10.1007/s12275-017-6518-0",
-        "epmc:MED:28035598"
-      ],
-      "title": "RraAS1 inhibits the ribonucleolytic activity of RNase ES by interacting with its catalytic domain in Streptomyces coelicolor.",
-      "date": "2016-12-30",
-      "doi": "10.1007/s12275-017-6518-0",
-      "url": "https://doi.org/10.1007/s12275-017-6518-0",
-      "venue": "Journal of microbiology (Seoul, Korea)",
-      "type": "publication",
-      "authors": [
-        "Seo S",
-        "Kim D",
-        "Song W",
-        "Heo J",
-        "Joo M",
-        "Lim Y",
-        "Yeom JH",
-        "Lee K"
-      ],
-      "abstract": "RraA is a protein inhibitor of RNase E, which degrades and processes numerous RNAs in Escherichia coli. Streptomyces coelicolor also contains homologs of RNase E and RraA, RNase ES and RraAS1/RraAS2, respectively. Here, we report that, unlike other RraA homologs, RraAS1 directly interacts with the catalytic domain of RNase ES to exert its inhibitory effect. We further show that rraAS1 gene deletion in S. coelicolor…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "rnase",
           "kind": "topic",
           "method": "keyword",
           "position": null
