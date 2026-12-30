@@ -4,8 +4,16 @@
     <title>Paperwatch</title>
     <link>https://alburhassan.github.io/paperwatch</link>
     <description>Recent tracked research publications and preprints</description>
-    <lastBuildDate>Wed, 30 Dec 2026 06:50:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:43:37 +0000</lastBuildDate>
     <atom:link href="https://alburhassan.github.io/paperwatch/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Physiological ramifications of Rho-dependent termination and its potential drug targets.</title>
+      <link>https://doi.org/10.1016/j.bbamcr.2026.120263</link>
+      <guid isPermaLink="false">doi:10.1016/j.bbamcr.2026.120263</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-12-29 · Biochimica et biophysica acta. Molecular cell research · Bhosale A, Sen R. The bacterial transcription terminator Rho has traditionally been recognized as a key mediator of Rho-dependent transcription termination, ensuring accurate termination and the maintenance of gene expression fidelity. However, recent advances have revealed that Rho functions far beyond its canonical role. This comprehensive review advances current knowledge on its diverse physiological and regulatory functions…</description>
+      <category>publication</category>
+    </item>
     <item>
       <title>A Non-Canonical Sok sRNA (SokX) Modulates Acid Stress Response in Escherichia coli.</title>
       <link>https://doi.org/10.1093/femsle/fnag151</link>
@@ -956,14 +964,6 @@
       <guid isPermaLink="false">doi:10.1080/19490976.2026.2647532</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-03-24 · Gut microbes · Kazelnik M, Masri R, Caspi M, Wittenstein A, Tsarfaty I, Borenstein E, Caller T, Shatalin K, Nudler E, Rosin-Arbesfeld R. Dysbiosis of the gut microbiota is strongly associated with a wide range of pathologies, including various types of cancer. Porphyromonas gingivalis (P. gingivalis), an oral bacterium, is implicated in the development of colorectal cancer (CRC), and although the exact mechanisms by which P. gingivalis contributes to CRC remain unclear, and emerging evidence suggests that various bacterial elements are involved in…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>Functional characterization of dynamic nascent RNA folding ensembles in real time.</title>
-      <link>https://doi.org/10.1126/sciadv.aec4037</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aec4037</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-20 · Science advances · Gor K, Geissen EM, Duss O. RNA structure starts forming cotranscriptionally as the nascent RNA emerges from the RNA polymerase and is dynamically modulated by cellular factors. How individual RNA conformations, out of an ensemble of RNA molecules, relate to function is not well understood. Here, developing multicolor single-molecule fluorescence microscopy experiments, we track in real time nascent RNA structure formation, functionally…</description>
       <category>publication</category>
     </item>
   </channel>

@@ -1,11 +1,54 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T06:50:06.281372+00:00",
-  "last_success_at": "2026-12-30T06:50:06.281372+00:00",
+  "updated_at": "2026-12-30T23:43:37.870404+00:00",
+  "last_success_at": "2026-12-30T23:43:37.870404+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
   "papers": [
+    {
+      "id": "doi:10.1016/j.bbamcr.2026.120263",
+      "aliases": [
+        "doi:10.1016/j.bbamcr.2026.120263",
+        "epmc:MED:43254131"
+      ],
+      "title": "Physiological ramifications of Rho-dependent termination and its potential drug targets.",
+      "date": "2026-12-29",
+      "doi": "10.1016/j.bbamcr.2026.120263",
+      "url": "https://doi.org/10.1016/j.bbamcr.2026.120263",
+      "venue": "Biochimica et biophysica acta. Molecular cell research",
+      "type": "publication",
+      "authors": [
+        "Bhosale A",
+        "Sen R"
+      ],
+      "abstract": "The bacterial transcription terminator Rho has traditionally been recognized as a key mediator of Rho-dependent transcription termination, ensuring accurate termination and the maintenance of gene expression fidelity. However, recent advances have revealed that Rho functions far beyond its canonical role. This comprehensive review advances current knowledge on its diverse physiological and regulatory functions…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "coupling",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-30"
+    },
     {
       "id": "doi:10.1093/femsle/fnag151",
       "aliases": [
