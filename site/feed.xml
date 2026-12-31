@@ -4,8 +4,16 @@
     <title>Paperwatch</title>
     <link>https://alburhassan.github.io/paperwatch</link>
     <description>Recent tracked research publications and preprints</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:43:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:50:49 +0000</lastBuildDate>
     <atom:link href="https://alburhassan.github.io/paperwatch/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Salt modulates RNA polymerase post-termination dynamics and Rho targeting during osmotic adaptation</title>
+      <link>https://doi.org/10.64898/2026.12.18.775388</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.18.775388</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2026-12-21 · bioRxiv · Lu C, Yi L, Wang C, Li Z, Ju X, Wang L. Transcriptional reprogramming is central to bacterial stress adaptation, yet whether stress-associated changes in intracellular ionic conditions directly modulate RNA polymerase (RNAP) behavior remains poorly understood. Using correlative single-molecule fluorescence and optical tweezers, we show that salt composition and concentration are key determinants of RNAP fate after transcription termination. Potassium…</description>
+      <category>preprint</category>
+    </item>
     <item>
       <title>Physiological ramifications of Rho-dependent termination and its potential drug targets.</title>
       <link>https://doi.org/10.1016/j.bbamcr.2026.120263</link>
@@ -957,14 +965,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-03-25 · bioRxiv · Geslain SAM, Allen GE, Geiser J, Redder P, Valentini M. In bacteria, transcription and RNA degradation are physically separated via segregation of the main ribonucleolytic machinery - the RNA degradosome - into phase-separated or membrane-anchored molecular assemblies driven by RNase E. Despite the widespread conservation of an amphipathic membrane anchor (MTS) in RNase E, the regulatory information embedded within this sequence and its biological importance remain…</description>
       <category>preprint</category>
-    </item>
-    <item>
-      <title>&lt;i&gt;Porphyromonas gingivalis&lt;/i&gt; secreted factors drive epithelial-mesenchymal transition (EMT) through gingipains and an H&lt;sub&gt;&lt;b&gt;2&lt;/b&gt;&lt;/sub&gt;S-mediated bacterial defense system.</title>
-      <link>https://doi.org/10.1080/19490976.2026.2647532</link>
-      <guid isPermaLink="false">doi:10.1080/19490976.2026.2647532</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-24 · Gut microbes · Kazelnik M, Masri R, Caspi M, Wittenstein A, Tsarfaty I, Borenstein E, Caller T, Shatalin K, Nudler E, Rosin-Arbesfeld R. Dysbiosis of the gut microbiota is strongly associated with a wide range of pathologies, including various types of cancer. Porphyromonas gingivalis (P. gingivalis), an oral bacterium, is implicated in the development of colorectal cancer (CRC), and although the exact mechanisms by which P. gingivalis contributes to CRC remain unclear, and emerging evidence suggests that various bacterial elements are involved in…</description>
-      <category>publication</category>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:43:37.870404+00:00",
-  "last_success_at": "2026-12-30T23:43:37.870404+00:00",
+  "updated_at": "2026-12-31T06:50:49.264043+00:00",
+  "last_success_at": "2026-12-31T06:50:49.264043+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
@@ -48,6 +48,47 @@
       ],
       "related": [],
       "first_seen": "2026-12-30"
+    },
+    {
+      "id": "doi:10.64898/2026.12.18.775388",
+      "aliases": [
+        "doi:10.64898/2026.12.18.775388",
+        "epmc:PPR:PPR1405994"
+      ],
+      "title": "Salt modulates RNA polymerase post-termination dynamics and Rho targeting during osmotic adaptation",
+      "date": "2026-12-21",
+      "doi": "10.64898/2026.12.18.775388",
+      "url": "https://doi.org/10.64898/2026.12.18.775388",
+      "venue": "bioRxiv",
+      "type": "preprint",
+      "authors": [
+        "Lu C",
+        "Yi L",
+        "Wang C",
+        "Li Z",
+        "Ju X",
+        "Wang L"
+      ],
+      "abstract": "Transcriptional reprogramming is central to bacterial stress adaptation, yet whether stress-associated changes in intracellular ionic conditions directly modulate RNA polymerase (RNAP) behavior remains poorly understood. Using correlative single-molecule fluorescence and optical tweezers, we show that salt composition and concentration are key determinants of RNAP fate after transcription termination. Potassium…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-31"
     },
     {
       "id": "doi:10.1093/femsle/fnag151",
@@ -56323,279 +56364,6 @@
       "matches": [
         {
           "id": "rnap",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1007/978-3-319-46503-6_9",
-      "aliases": [
-        "doi:10.1007/978-3-319-46503-6_9",
-        "epmc:MED:28271479"
-      ],
-      "title": "Structure and Function of RNA Polymerases and the Transcription Machineries.",
-      "date": "2017-01-01",
-      "doi": "10.1007/978-3-319-46503-6_9",
-      "url": "https://doi.org/10.1007/978-3-319-46503-6_9",
-      "venue": "Sub-cellular biochemistry",
-      "type": "publication",
-      "authors": [
-        "Griesenbeck J",
-        "Tschochner H",
-        "Grohmann D"
-      ],
-      "abstract": "In all living organisms, the flow of genetic information is a two-step process: first DNA is transcribed into RNA, which is subsequently used as template for protein synthesis during translation. In bacteria, archaea and eukaryotes, transcription is carried out by multi-subunit RNA polymerases (RNAPs) sharing a conserved architecture of the RNAP core. RNAPs catalyse the highly accurate polymerisation of RNA from NTP…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "rnap",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1016/j.molcel.2016.12.015",
-      "aliases": [
-        "doi:10.1016/j.molcel.2016.12.015",
-        "epmc:MED:28061331"
-      ],
-      "title": "Ribonuclease E: Chopping Knife and Sculpting Tool.",
-      "date": "2017-01-01",
-      "doi": "10.1016/j.molcel.2016.12.015",
-      "url": "https://doi.org/10.1016/j.molcel.2016.12.015",
-      "venue": "Molecular cell",
-      "type": "publication",
-      "authors": [
-        "Belasco JG"
-      ],
-      "abstract": "In this issue of Molecular Cell, Chao et al. (2017) investigate the important role of the low-specificity endonuclease RNase E in shaping the transcriptome of a bacterial pathogen by functioning as both a degradative enzyme and an RNA maturase.",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "belasco",
-          "kind": "author",
-          "method": "name",
-          "position": "sole"
-        },
-        {
-          "id": "rnase",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1523/jneurosci.1510-16.2016",
-      "aliases": [
-        "doi:10.1523/jneurosci.1510-16.2016",
-        "epmc:MED:28077713"
-      ],
-      "title": "Reversible Disruption of Neuronal Mitochondria by Ischemic and Traumatic Injury Revealed by Quantitative Two-Photon Imaging in the Neocortex of Anesthetized Mice.",
-      "date": "2017-01-01",
-      "doi": "10.1523/jneurosci.1510-16.2016",
-      "url": "https://doi.org/10.1523/jneurosci.1510-16.2016",
-      "venue": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
-      "type": "publication",
-      "authors": [
-        "Kislin M",
-        "Sword J",
-        "Fomitcheva IV",
-        "Croom D",
-        "Pryazhnikov E",
-        "Lihavainen E",
-        "Toptunov D",
-        "Rauvala H",
-        "Ribeiro AS",
-        "Khiroug L",
-        "Kirov SA"
-      ],
-      "abstract": "Mitochondria play a variety of functional roles in cortical neurons, from metabolic support and neuroprotection to the release of cytokines that trigger apoptosis. In dendrites, mitochondrial structure is closely linked to their function, and fragmentation (fission) of the normally elongated mitochondria indicates loss of their function under pathological conditions, such as stroke and brain trauma. Using in vivo…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "ribeiro",
-          "kind": "author",
-          "method": "id",
-          "position": "middle"
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1007/978-1-4939-6421-5_15",
-      "aliases": [
-        "doi:10.1007/978-1-4939-6421-5_15",
-        "epmc:MED:27844437"
-      ],
-      "title": "Observing Single RNA Polymerase Molecules Down to Base-Pair Resolution.",
-      "date": "2017-01-01",
-      "doi": "10.1007/978-1-4939-6421-5_15",
-      "url": "https://doi.org/10.1007/978-1-4939-6421-5_15",
-      "venue": "Methods in molecular biology (Clifton, N.J.)",
-      "type": "publication",
-      "authors": [
-        "Chakraborty A",
-        "Meng CA",
-        "Block SM"
-      ],
-      "abstract": "During transcriptional elongation, RNA polymerases (RNAP) employ a stepping mechanism to translocate along the DNA template while synthesizing RNA. Optical trapping assays permit the progress of single molecules of RNA polymerase to be monitored in real time, at resolutions down to the level of individual base pairs. Additionally, optical trapping assays permit the application of exquisitely controlled, external…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "rnap",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1007/978-1-4939-7098-8_2",
-      "aliases": [
-        "doi:10.1007/978-1-4939-7098-8_2",
-        "epmc:MED:28842872"
-      ],
-      "title": "Measuring In Vivo Supercoil Dynamics and Transcription Elongation Rates in Bacterial Chromosomes.",
-      "date": "2017-01-01",
-      "doi": "10.1007/978-1-4939-7098-8_2",
-      "url": "https://doi.org/10.1007/978-1-4939-7098-8_2",
-      "venue": "Methods in molecular biology (Clifton, N.J.)",
-      "type": "publication",
-      "authors": [
-        "Patrick Higgins N"
-      ],
-      "abstract": "DNA gyrase is the only topoisomerase that can catalytically introduce negative supercoils into covalently closed DNA. The enzyme plays a critical role in many phases of DNA biochemistry. There are only a few methods that allow one to measure supercoiling in chromosomal DNA and analyze the role of gyrase in transcription and its interaction with the other three bacterial topoisomerases. Here, we provide molecular…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "topology",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1016/j.molcel.2016.11.002",
-      "aliases": [
-        "doi:10.1016/j.molcel.2016.11.002",
-        "epmc:MED:28061332"
-      ],
-      "title": "In Vivo Cleavage Map Illuminates the Central Role of RNase E in Coding and Non-coding RNA Pathways.",
-      "date": "2017-01-01",
-      "doi": "10.1016/j.molcel.2016.11.002",
-      "url": "https://doi.org/10.1016/j.molcel.2016.11.002",
-      "venue": "Molecular cell",
-      "type": "publication",
-      "authors": [
-        "Chao Y",
-        "Li L",
-        "Girodat D",
-        "Förstner KU",
-        "Said N",
-        "Corcoran C",
-        "Śmiga M",
-        "Papenfort K",
-        "Reinhardt R",
-        "Wieden HJ",
-        "Luisi BF",
-        "Vogel J"
-      ],
-      "abstract": "Understanding RNA processing and turnover requires knowledge of cleavages by major endoribonucleases within a living cell. We have employed TIER-seq (transiently inactivating an endoribonuclease followed by RNA-seq) to profile cleavage products of the essential endoribonuclease RNase E in Salmonella enterica. A dominating cleavage signature is the location of a uridine two nucleotides downstream in a single-stranded…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "rnase",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1007/978-1-4939-7138-1_6",
-      "aliases": [
-        "doi:10.1007/978-1-4939-7138-1_6",
-        "epmc:MED:28730434"
-      ],
-      "title": "Cotranscriptional Production of Chemically Modified RNA Nanoparticles.",
-      "date": "2017-01-01",
-      "doi": "10.1007/978-1-4939-7138-1_6",
-      "url": "https://doi.org/10.1007/978-1-4939-7138-1_6",
-      "venue": "Methods in molecular biology (Clifton, N.J.)",
-      "type": "publication",
-      "authors": [
-        "Kireeva ML",
-        "Afonin KA",
-        "Shapiro BA",
-        "Kashlev M"
-      ],
-      "abstract": "RNA nanoparticles consisting of multiple RNA strands of different sequences forming various three-dimensional structures emerge as promising carriers of siRNAs, RNA aptamers, and ribozymes. In vitro transcription of a mixture of dsDNA templates encoding all the subunits of the RNA nanoparticle may result in cotranscriptional self-assembly of the nanoparticle. Based on our experience with production of RNA nanorings,…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "kashlev",
-          "kind": "author",
-          "method": "name",
-          "position": "last"
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "epmc:ETH:748120",
-      "aliases": [
-        "epmc:ETH:748120"
-      ],
-      "title": "Control of gene expression through coupling of transcription and translation",
-      "date": "2017-01-01",
-      "doi": "",
-      "url": "https://europepmc.org/article/ETH/748120",
-      "venue": "University of Newcastle upon Tyne",
-      "type": "publication",
-      "authors": [
-        "Stevenson-Jones FR"
-      ],
-      "abstract": "Transcription and translation form the basis of gene expression in all cells. In prokaryotes they are linked both spatially and temporally as the ribosomes begin translation of the RNA before the RNAP has finished transcribing the entire region, a process known as coupling. Interplay between the two machineries is highly complex and plays an important role in gene expression. To date, most of the studies into…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "coupling",
           "kind": "topic",
           "method": "keyword",
           "position": null
