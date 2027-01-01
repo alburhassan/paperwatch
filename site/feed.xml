@@ -4,8 +4,32 @@
     <title>Paperwatch</title>
     <link>https://alburhassan.github.io/paperwatch</link>
     <description>Recent tracked research publications and preprints</description>
-    <lastBuildDate>Thu, 31 Dec 2026 19:58:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:15:36 +0000</lastBuildDate>
     <atom:link href="https://alburhassan.github.io/paperwatch/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Measuring the Affinity of the Bacterial Rho Helicase for RNA Using a Double-Membrane Slot-Blot Filtration Assay.</title>
+      <link>https://doi.org/10.1007/978-1-0716-5571-9_13</link>
+      <guid isPermaLink="false">doi:10.1007/978-1-0716-5571-9_13</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Published 2027-01-01 · Methods in molecular biology (Clifton, N.J.) · Do TD, Boudvillain M, Delaleau M. Quantitating the binding of oligomeric proteins to RNA is not always straightforward with standard biochemical approaches such as the Electrophoretic Mobility Shift Assay (EMSA). Here, we detail how we use a simple, alternative approach based on sample filtering through stacked nitrocellulose and positively charged nylon membranes to measure the affinity of the hexameric transcription termination factor Rho for RNA.…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Global Identification of RNA Helicase Substrates from Large Nucleic Acid Sequence Libraries Using Helicase-SELEX.</title>
+      <link>https://doi.org/10.1007/978-1-0716-5571-9_8</link>
+      <guid isPermaLink="false">doi:10.1007/978-1-0716-5571-9_8</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Published 2027-01-01 · Methods in molecular biology (Clifton, N.J.) · Black JC, Do TD, Sama B, Eveno E, Delaleau M, Boudvillain M. In many instances, the RNA sequences or motifs that constitute optimal or physiological substrates for a given RNA helicase are unknown or difficult to identify. In this chapter, we describe a recent methodology, Helicase-induced Selection of Ligands by Exponential enrichment (Helicase-SELEX), which allows the global identification of catalytically productive substrates for a RNA helicase from a large library of…</description>
+      <category>publication</category>
+    </item>
+    <item>
+      <title>Fast Analysis of RNA from Transcription and Rho-Dependent Termination Assays Using Automated Capillary Electrophoresis.</title>
+      <link>https://doi.org/10.1007/978-1-0716-5571-9_22</link>
+      <guid isPermaLink="false">doi:10.1007/978-1-0716-5571-9_22</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Published 2027-01-01 · Methods in molecular biology (Clifton, N.J.) · Pino-Peco G, Brodolin K. Conventional analysis of RNA products synthesized by bacterial RNA polymerase (RNAP) in in vitro transcription assays relies on radioactive labeling, followed by separation of labeled RNAs by denaturing urea-polyacrylamide gel electrophoresis (PAGE). This approach provides excellent resolution across a wide range of RNA lengths (from 2 nt to several hundred nucleotides), but the use of radioisotopes requires…</description>
+      <category>publication</category>
+    </item>
     <item>
       <title>Salt modulates RNA polymerase post-termination dynamics and Rho targeting during osmotic adaptation</title>
       <link>https://doi.org/10.64898/2026.12.18.775388</link>
@@ -37,6 +61,14 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-12-18 · bioRxiv · Behera A, Sen R. Rho is an essential bacterial ATP-dependent RNA helicase that terminates transcription and contributes to transcriptional quality control and genome stability. Although these functions depend on access to RNA, how Rho is spatially organized within bacterial cells and whether its distribution responds to physiological changes remain poorly understood. Here, we investigate the intracellular distribution of functional…</description>
       <category>preprint</category>
+    </item>
+    <item>
+      <title>The omega subunit of RNA polymerase modulates sensitivity to Rho-dependent transcription termination in Escherichia coli.</title>
+      <link>https://doi.org/10.1042/bcj20260473</link>
+      <guid isPermaLink="false">doi:10.1042/bcj20260473</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Published 2027-01-01 · The Biochemical journal · Khatri A, Sen R. The bacterial RNA-dependent ATPase Rho mediates transcription termination. While the RNA polymerase (RNAP) omega (ω)-subunit participates in the assembly of the RNAP core complex, its precise role(s) during transcription remains elusive. Structural data of the pre-termination elongation complex bound to Rho revealed a close spatial proximity between Rho and the ω-subunit. To investigate the involvement of the…</description>
+      <category>publication</category>
     </item>
     <item>
       <title>A xylose-sensing regulatory circuit enables dual metabolic control of cellulosic isobutanol production in Zymomonas mobilis</title>
@@ -109,14 +141,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-12-04 · bioRxiv · Sass TH, Wimer E, Dominguez ED, Murtha LA, Sutera VA, Lovett ST. The DNA damage response of bacteria allows them to persist in unfavorable environments, including in human hosts. The SOS response of Escherichia coli, controlled by LexA and RecA proteins, is a well-studied stress response involving over 40 genes that promotes survival, acquisition of antibiotic resistance and spread of virulence factors. We identify here through RNA Seq experiments a new member of this response,…</description>
       <category>preprint</category>
-    </item>
-    <item>
-      <title>The omega subunit of RNA polymerase modulates sensitivity to Rho-dependent transcription termination in Escherichia coli.</title>
-      <link>https://doi.org/10.1042/bcj20260473</link>
-      <guid isPermaLink="false">doi:10.1042/bcj20260473</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-12-04 · The Biochemical journal · Khatri A, Sen R. The bacterial RNA-dependent ATPase Rho mediates transcription termination. While the RNA polymerase (RNAP) omega (ω)-subunit participates in the assembly of the RNAP core complex, its precise role(s) during transcription remains elusive. Structural data of the pre-termination elongation complex bound to Rho revealed a close spatial proximity between Rho and the ω-subunit. To investigate the involvement of the…</description>
-      <category>publication</category>
     </item>
     <item>
       <title>Phase Separation Under Constraint: How Biomolecular Condensates Organize and Actuate Bacterial Cells</title>
@@ -941,30 +965,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Published 2026-03-30 · JAAD case reports · Velaoras AT, Iqbal S, Silberzweig A, Frasier K, Gottesman SP, Magro CM, Shaigany S. </description>
       <category>publication</category>
-    </item>
-    <item>
-      <title>Chromatin buffers torsional stress during transcription.</title>
-      <link>https://doi.org/10.1126/science.adv0134</link>
-      <guid isPermaLink="false">doi:10.1126/science.adv0134</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-26 · Science (New York, N.Y.) · Qian J, Lubkowska L, Zhang S, Tan C, Hong Y, Jia X, Fulbright RM, Inman JT, Kay TM, Jeong J, Hauk G, Gotte D, Berger JM, Kashlev M, Wang MD. During eukaryotic transcription, RNA polymerase II (Pol II) must overcome nucleosome obstacles and, because of DNA's helical structure, must also rotate relative to DNA, which generates torsional stress. However, there is limited understanding of how Pol II transcribes through nucleosomes while supercoiling DNA. In this work, we determined that Pol II generates a torque of 9 piconewton-nanometers (pN·nm) alone and…</description>
-      <category>publication</category>
-    </item>
-    <item>
-      <title>RNase E resolves toxic condensates by counteracting phase separation of Type II RhlB helicases</title>
-      <link>https://doi.org/10.64898/2026.03.23.713837</link>
-      <guid isPermaLink="false">doi:10.64898/2026.03.23.713837</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-25 · bioRxiv · Stéphane H, Geiser J, Vadas O, Guex-Crosier S, Gonzalez D, Valentini M. In many Proteobacteria, the RNA helicase RhlB is a component of the RNA degradosome, a multi-protein complex involved in RNA processing and degradation. Within this complex, RhlB interacts with the scaffold endoribonuclease RNase E. In Escherichia coli , allosteric activation of RhlB by RNase E has defined the current paradigm for RhlB regulation. Here we identify a distinct clade of RhlB helicases, exemplified by…</description>
-      <category>preprint</category>
-    </item>
-    <item>
-      <title>Intrinsic features of the RNase E membrane targeting sequence specify RNA degradosome organisation and activity</title>
-      <link>https://doi.org/10.64898/2026.03.25.714103</link>
-      <guid isPermaLink="false">doi:10.64898/2026.03.25.714103</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Published 2026-03-25 · bioRxiv · Geslain SAM, Allen GE, Geiser J, Redder P, Valentini M. In bacteria, transcription and RNA degradation are physically separated via segregation of the main ribonucleolytic machinery - the RNA degradosome - into phase-separated or membrane-anchored molecular assemblies driven by RNase E. Despite the widespread conservation of an amphipathic membrane anchor (MTS) in RNase E, the regulatory information embedded within this sequence and its biological importance remain…</description>
-      <category>preprint</category>
     </item>
   </channel>
 </rss>

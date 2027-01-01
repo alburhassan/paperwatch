@@ -1,11 +1,146 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:58:59.443445+00:00",
-  "last_success_at": "2026-12-31T19:58:59.443445+00:00",
+  "updated_at": "2027-01-01T07:15:36.545454+00:00",
+  "last_success_at": "2027-01-01T07:15:36.545454+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
   "papers": [
+    {
+      "id": "doi:10.1042/bcj20260473",
+      "aliases": [
+        "doi:10.1042/bcj20260473",
+        "epmc:MED:43136945"
+      ],
+      "title": "The omega subunit of RNA polymerase modulates sensitivity to Rho-dependent transcription termination in Escherichia coli.",
+      "date": "2027-01-01",
+      "doi": "10.1042/bcj20260473",
+      "url": "https://doi.org/10.1042/bcj20260473",
+      "venue": "The Biochemical journal",
+      "type": "publication",
+      "authors": [
+        "Khatri A",
+        "Sen R"
+      ],
+      "abstract": "The bacterial RNA-dependent ATPase Rho mediates transcription termination. While the RNA polymerase (RNAP) omega (ω)-subunit participates in the assembly of the RNAP core complex, its precise role(s) during transcription remains elusive. Structural data of the pre-termination elongation complex bound to Rho revealed a close spatial proximity between Rho and the ω-subunit. To investigate the involvement of the…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5571-9_13",
+      "aliases": [
+        "epmc:MED:42862234",
+        "doi:10.1007/978-1-0716-5571-9_13"
+      ],
+      "title": "Measuring the Affinity of the Bacterial Rho Helicase for RNA Using a Double-Membrane Slot-Blot Filtration Assay.",
+      "date": "2027-01-01",
+      "doi": "10.1007/978-1-0716-5571-9_13",
+      "url": "https://doi.org/10.1007/978-1-0716-5571-9_13",
+      "venue": "Methods in molecular biology (Clifton, N.J.)",
+      "type": "publication",
+      "authors": [
+        "Do TD",
+        "Boudvillain M",
+        "Delaleau M"
+      ],
+      "abstract": "Quantitating the binding of oligomeric proteins to RNA is not always straightforward with standard biochemical approaches such as the Electrophoretic Mobility Shift Assay (EMSA). Here, we detail how we use a simple, alternative approach based on sample filtering through stacked nitrocellulose and positively charged nylon membranes to measure the affinity of the hexameric transcription termination factor Rho for RNA.…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5571-9_8",
+      "aliases": [
+        "epmc:MED:42862229",
+        "doi:10.1007/978-1-0716-5571-9_8"
+      ],
+      "title": "Global Identification of RNA Helicase Substrates from Large Nucleic Acid Sequence Libraries Using Helicase-SELEX.",
+      "date": "2027-01-01",
+      "doi": "10.1007/978-1-0716-5571-9_8",
+      "url": "https://doi.org/10.1007/978-1-0716-5571-9_8",
+      "venue": "Methods in molecular biology (Clifton, N.J.)",
+      "type": "publication",
+      "authors": [
+        "Black JC",
+        "Do TD",
+        "Sama B",
+        "Eveno E",
+        "Delaleau M",
+        "Boudvillain M"
+      ],
+      "abstract": "In many instances, the RNA sequences or motifs that constitute optimal or physiological substrates for a given RNA helicase are unknown or difficult to identify. In this chapter, we describe a recent methodology, Helicase-induced Selection of Ligands by Exponential enrichment (Helicase-SELEX), which allows the global identification of catalytically productive substrates for a RNA helicase from a large library of…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5571-9_22",
+      "aliases": [
+        "doi:10.1007/978-1-0716-5571-9_22",
+        "epmc:MED:42862243"
+      ],
+      "title": "Fast Analysis of RNA from Transcription and Rho-Dependent Termination Assays Using Automated Capillary Electrophoresis.",
+      "date": "2027-01-01",
+      "doi": "10.1007/978-1-0716-5571-9_22",
+      "url": "https://doi.org/10.1007/978-1-0716-5571-9_22",
+      "venue": "Methods in molecular biology (Clifton, N.J.)",
+      "type": "publication",
+      "authors": [
+        "Pino-Peco G",
+        "Brodolin K"
+      ],
+      "abstract": "Conventional analysis of RNA products synthesized by bacterial RNA polymerase (RNAP) in in vitro transcription assays relies on radioactive labeling, followed by separation of labeled RNAs by denaturing urea-polyacrylamide gel electrophoresis (PAGE). This approach provides excellent resolution across a wide range of RNA lengths (from 2 nt to several hundred nucleotides), but the use of radioisotopes requires…",
+      "sources": [
+        "Europe PMC"
+      ],
+      "matches": [
+        {
+          "id": "rho",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        },
+        {
+          "id": "rnap",
+          "kind": "topic",
+          "method": "keyword",
+          "position": null
+        }
+      ],
+      "related": [],
+      "first_seen": "2027-01-01"
+    },
     {
       "id": "doi:10.1016/j.bbamcr.2026.120263",
       "aliases": [
@@ -476,37 +611,6 @@
       "matches": [
         {
           "id": "topology",
-          "kind": "topic",
-          "method": "keyword",
-          "position": null
-        }
-      ],
-      "related": [],
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "doi:10.1042/bcj20260473",
-      "aliases": [
-        "doi:10.1042/bcj20260473",
-        "epmc:MED:43136945"
-      ],
-      "title": "The omega subunit of RNA polymerase modulates sensitivity to Rho-dependent transcription termination in Escherichia coli.",
-      "date": "2026-12-04",
-      "doi": "10.1042/bcj20260473",
-      "url": "https://doi.org/10.1042/bcj20260473",
-      "venue": "The Biochemical journal",
-      "type": "publication",
-      "authors": [
-        "Khatri A",
-        "Sen R"
-      ],
-      "abstract": "The bacterial RNA-dependent ATPase Rho mediates transcription termination. While the RNA polymerase (RNAP) omega (ω)-subunit participates in the assembly of the RNAP core complex, its precise role(s) during transcription remains elusive. Structural data of the pre-termination elongation complex bound to Rho revealed a close spatial proximity between Rho and the ω-subunit. To investigate the involvement of the…",
-      "sources": [
-        "Europe PMC"
-      ],
-      "matches": [
-        {
-          "id": "rnap",
           "kind": "topic",
           "method": "keyword",
           "position": null
