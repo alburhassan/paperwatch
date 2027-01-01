@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T07:15:36.545454+00:00",
-  "last_success_at": "2027-01-01T07:15:36.545454+00:00",
+  "updated_at": "2027-01-01T20:03:36.885367+00:00",
+  "last_success_at": "2027-01-01T20:03:36.885367+00:00",
   "queries_successful": 21,
   "queries_attempted": 21,
   "warnings": [],
@@ -40,8 +40,8 @@
     {
       "id": "doi:10.1007/978-1-0716-5571-9_13",
       "aliases": [
-        "epmc:MED:42862234",
-        "doi:10.1007/978-1-0716-5571-9_13"
+        "doi:10.1007/978-1-0716-5571-9_13",
+        "epmc:MED:42862234"
       ],
       "title": "Measuring the Affinity of the Bacterial Rho Helicase for RNA Using a Double-Membrane Slot-Blot Filtration Assay.",
       "date": "2027-01-01",
@@ -72,8 +72,8 @@
     {
       "id": "doi:10.1007/978-1-0716-5571-9_8",
       "aliases": [
-        "epmc:MED:42862229",
-        "doi:10.1007/978-1-0716-5571-9_8"
+        "doi:10.1007/978-1-0716-5571-9_8",
+        "epmc:MED:42862229"
       ],
       "title": "Global Identification of RNA Helicase Substrates from Large Nucleic Acid Sequence Libraries Using Helicase-SELEX.",
       "date": "2027-01-01",
